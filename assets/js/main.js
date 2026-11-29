@@ -340,6 +340,19 @@ var products = [
     "url": "/planners/offline-ai-business-copilot/",
     "m1": "#EDE6D4",
     "m2": "#DCE5D5"
+  },
+  {
+    "title": "SaaS Expense Audit OS",
+    "desc": "Track software subscriptions, unused seats, renewal deadlines and SaaS budgets in an offline planner. Try the sample workspace before checkout opens.",
+    "price": 11.99,
+    "img": "/images/products/saas-expense-audit-os/feature.webp",
+    "url": "/planners/saas-expense-audit-os/",
+    "cat": "Digital Planners",
+    "video": "",
+    "buyUrl": "",
+    "m1": "#E5EDF2",
+    "m2": "#D8E5E8",
+    "directoryOnly": true
   }
 ];
 var posts = [
