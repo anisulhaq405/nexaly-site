@@ -4263,7 +4263,7 @@
     },
     "https://nexalyplanner.com/planners/saas-expense-audit-os/|pinterest": {
       "revision": "07b9e40c0ee142a25f6ffe4a90c52af7939c8fddb13073c96f8c49e91867eb4d",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-11-29T13:40:18.032111+00:00"
     }
   },
