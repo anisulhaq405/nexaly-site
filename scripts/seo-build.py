@@ -251,8 +251,12 @@ def build(check=False, updated_on=None, updated_pages=()):
                         if s.get('@type')=='Product' and isinstance(s.get('offers'),dict):price=price or s['offers'].get('price')
                     except (ValueError,AttributeError):pass
                 if price is None or price=='':raise ValueError(f'{path}: product needs its real price in Product offers or product:price:amount')
-                checkout=next(e['attrs']['href'] for e in doc.find('a') if urlsplit(e['attrs'].get('href','')).hostname=='buy.polar.sh')
+                checkout=next((e['attrs']['href'] for e in doc.find('a') if urlsplit(e['attrs'].get('href','')).hostname=='buy.polar.sh'),'')
                 p={'title':title,'desc':desc,'price':float(price),'img':image,'url':relative,'cat':doc.meta('nexaly:category') or 'Products','video':'','buyUrl':checkout,'m1':'#E5EDF2','m2':'#D8E5E8'}
+            if doc.meta('nexaly:listing')=='directory' and doc.meta('nexaly:checkout')=='pending':
+                p['directoryOnly']=True
+            else:
+                p.pop('directoryOnly',None)
             products.append(p)
         elif re.fullmatch(r'journal/[^/]+/index.html',path):
             p=dict(old_posts.get(relative,{}));p.update(url=relative)
@@ -280,10 +284,11 @@ def build(check=False, updated_on=None, updated_pages=()):
             href = link['attrs'].get('href', '')
             if re.fullmatch(r'/tools/[^/]+/', href) and SITE + href in public_urls:
                 free_tools.add(href)
+    home_products = [p for p in products if not p.get('directoryOnly')]
     homepage = files['index.html']
     for ident, count, noun in (
         ('home-free-planner-count', len(free_tools), 'planner'),
-        ('home-product-count', len(products), 'product'),
+        ('home-product-count', len(home_products), 'product'),
     ):
         label = f'View all {count} {noun}{"s" if count != 1 else ""}'
         homepage = replace_inner(homepage, ident, label)
@@ -293,7 +298,7 @@ def build(check=False, updated_on=None, updated_pages=()):
         tools, 'search-status', f'{len(free_tools)} planner{"s" if len(free_tools) != 1 else ""}'
     )
     # Preserve merchandising order; new entries appear first.
-    products.sort(key=lambda p:(p['url'] in old_products,list(old_products).index(p['url']) if p['url'] in old_products else p['url']))
+    products.sort(key=lambda p:(bool(p.get('directoryOnly')),p['url'] in old_products,list(old_products).index(p['url']) if p['url'] in old_products else p['url']))
     posts.sort(key=lambda p:(0 if known is not None and SITE+p['url'] not in known else 1, list(old_posts).index(p['url']) if p['url'] in old_posts else len(old_posts)))
     for p in posts:p.pop('_order',None)
     js=re.sub(r'var products = \[[\s\S]*?\];\s*var posts = ',lambda m:'var products = '+json.dumps(products,ensure_ascii=False,indent=2)+';\nvar posts = ',js,count=1)
@@ -317,8 +322,13 @@ def build(check=False, updated_on=None, updated_pages=()):
     # Bust the cache on pages that render changing catalogues on load.
     # Other pages receive shared script updates through normal JS revalidation.
     version=hashlib.sha256(js.encode()).hexdigest()[:12]
+    # Planned listings follow the regular catalogue so the home carousel can
+    # keep the same assets when only a checkout-pending listing is added.
+    home_js=re.sub(r'var products = \[.*?\];\s*var posts = ',lambda m:'var products = '+json.dumps([p for p in products if not p.get('directoryOnly')],ensure_ascii=False,indent=2)+';\nvar posts = ',js,count=1,flags=re.S)
+    home_version=hashlib.sha256(home_js.encode()).hexdigest()[:12]
     for path in ('index.html','planners/index.html','planners/digital-planners/index.html'):
-        files[path]=re.sub(r'(/assets/js/main\.js)(?:\?[^"\s>]*)?',lambda m:m[1]+'?v='+version,files[path])
+        page_version=home_version if path=='index.html' else version
+        files[path]=re.sub(r'(/assets/js/main\.js)(?:\?[^"\s>]*)?',lambda m:m[1]+'?v='+page_version,files[path])
     files['assets/js/main.js']=js
     # Preserve the full CSS cascade while avoiding a blocking homepage round trip.
     # Other pages continue to use the shared, cacheable stylesheet.
