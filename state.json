@@ -4308,7 +4308,7 @@
     },
     "https://nexalyplanner.com/guides/client-capacity-and-revenue-planner/|youtube": {
       "revision": "52b4821481ca74f8508e5fa82861e8a60baa089b2deb67f04968f0992ac27b3e",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-11-30T06:05:33.962849+00:00"
     }
   },
