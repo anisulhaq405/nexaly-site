@@ -4345,6 +4345,11 @@
       "revision": "965e377d3383eefb31b12cadc3f112e601f87226493221adfb7d09ab4df32e8e",
       "status": "needs_review",
       "attemptedAt": "2026-11-30T06:06:11.253198+00:00"
+    },
+    "https://nexalyplanner.com/guides/saas-expense-audit-os/|youtube": {
+      "revision": "965e377d3383eefb31b12cadc3f112e601f87226493221adfb7d09ab4df32e8e",
+      "status": "attempting",
+      "attemptedAt": "2026-11-30T06:06:15.705556+00:00"
     }
   },
   "firstTestCompleted": true
