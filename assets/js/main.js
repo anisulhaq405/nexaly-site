@@ -357,6 +357,33 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/cornell-notes-example/",
+    "title": "Cornell Notes Example: Filled Biology Notes and Recall Cues",
+    "excerpt": "See a filled Cornell notes page for diffusion and osmosis. Turn class notes into testable cues, check your answers and write a short summary.",
+    "img": "/images/journal/student-planner-guide-20260915.jpg",
+    "alt": "Editorial illustration of a student organizing coursework and study sessions",
+    "tag": "Planning Guides",
+    "date": "Dec 1, 2026"
+  },
+  {
+    "url": "/journal/memorization-review-schedule-example/",
+    "title": "Memorization Review Schedule: A 7-Day Spaced Practice Example",
+    "excerpt": "Plan four short recall sessions across seven days. Use a worked example to track missed answers and decide what to review next.",
+    "img": "/assets/img/resource-previews/study-guide-template.webp",
+    "alt": "NexalyPlanner study guide worksheet preview",
+    "tag": "Planning Guides",
+    "date": "Dec 1, 2026"
+  },
+  {
+    "url": "/journal/procrastination-task-start-plan/",
+    "title": "Procrastination Task Start Plan: A Five-Minute Worked Example",
+    "excerpt": "Turn a task you keep postponing into one visible first action, a short work block and a written restart point. Includes a filled assignment example.",
+    "img": "/assets/img/tools/executive-function-task-breakdown-cover-1200.webp",
+    "alt": "Executive Function Task Breakdown Planner workflow preview",
+    "tag": "Planning Guides",
+    "date": "Dec 1, 2026"
+  },
+  {
     "url": "/journal/accounts-receivable-aging-report-example/",
     "title": "Accounts Receivable Aging Report Example",
     "excerpt": "Follow a fictional invoice ledger across two dates to see how partial payments and aging buckets affect open receivables.",
@@ -1682,7 +1709,7 @@ var posts = [
   {
     "tag": "Study Schedule",
     "title": "Exam Study Schedule Template: Plan the Weeks Before Finals",
-    "date": "Updated Oct 31, 2026 · 5 min",
+    "date": "Updated Dec 1, 2026 · 5 min",
     "url": "/journal/exam-study-schedule-template/",
     "img": "/images/journal/exam-prep-20260915.jpg",
     "alt": "Study desk with a planning notebook, textbooks and a clock under the heading Plan Your Exam Prep",
