@@ -4373,7 +4373,7 @@
     },
     "https://nexalyplanner.com/journal/memorization-review-schedule-example/|facebook": {
       "revision": "eaaa4efda4696a4b126aecad45ceed87af32f06a3d66f83f785aac64cc740993",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-03T01:01:47.441184+00:00"
     }
   },
