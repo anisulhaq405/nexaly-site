@@ -4380,6 +4380,11 @@
       "revision": "eaaa4efda4696a4b126aecad45ceed87af32f06a3d66f83f785aac64cc740993",
       "status": "needs_review",
       "attemptedAt": "2026-12-03T01:01:50.498973+00:00"
+    },
+    "https://nexalyplanner.com/journal/memorization-review-schedule-example/|pinterest": {
+      "revision": "eaaa4efda4696a4b126aecad45ceed87af32f06a3d66f83f785aac64cc740993",
+      "status": "attempting",
+      "attemptedAt": "2026-12-03T01:01:53.483859+00:00"
     }
   },
   "firstTestCompleted": true
