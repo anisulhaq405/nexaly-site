@@ -4390,6 +4390,11 @@
       "revision": "eaaa4efda4696a4b126aecad45ceed87af32f06a3d66f83f785aac64cc740993",
       "status": "needs_review",
       "attemptedAt": "2026-12-03T01:01:56.621952+00:00"
+    },
+    "https://nexalyplanner.com/journal/procrastination-task-start-plan/|facebook": {
+      "revision": "a39ba7f5ed2142b087a9c5337f6c865f452b7bf6853fe84c1927663b2100faae",
+      "status": "attempting",
+      "attemptedAt": "2026-12-03T01:02:04.363945+00:00"
     }
   },
   "firstTestCompleted": true
