@@ -360,28 +360,28 @@ var posts = [
     "url": "/journal/cornell-notes-example/",
     "title": "Cornell Notes Example: Filled Biology Notes and Recall Cues",
     "excerpt": "See a filled Cornell notes page for diffusion and osmosis. Turn class notes into testable cues, check your answers and write a short summary.",
-    "img": "/images/journal/student-planner-guide-20260915.jpg",
-    "alt": "Editorial illustration of a student organizing coursework and study sessions",
+    "img": "/images/journal/cornell-notes-example-20261203.webp",
+    "alt": "Illustrated Cornell notes example with a recall cue and a model answer about osmosis",
     "tag": "Planning Guides",
-    "date": "Dec 1, 2026"
+    "date": "Updated Dec 3, 2026"
   },
   {
     "url": "/journal/memorization-review-schedule-example/",
     "title": "Memorization Review Schedule: A 7-Day Spaced Practice Example",
     "excerpt": "Plan four short recall sessions across seven days. Use a worked example to track missed answers and decide what to review next.",
-    "img": "/assets/img/resource-previews/study-guide-template.webp",
-    "alt": "NexalyPlanner study guide worksheet preview",
+    "img": "/images/journal/memorization-review-schedule-example-20261203.webp",
+    "alt": "Illustrated seven-day review plan with recall on days 1, 2, 4 and 7",
     "tag": "Planning Guides",
-    "date": "Dec 1, 2026"
+    "date": "Updated Dec 3, 2026"
   },
   {
     "url": "/journal/procrastination-task-start-plan/",
     "title": "Procrastination Task Start Plan: A Five-Minute Worked Example",
     "excerpt": "Turn a task you keep postponing into one visible first action, a short work block and a written restart point. Includes a filled assignment example.",
-    "img": "/assets/img/tools/executive-function-task-breakdown-cover-1200.webp",
-    "alt": "Executive Function Task Breakdown Planner workflow preview",
+    "img": "/images/journal/procrastination-task-start-plan-20261203.webp",
+    "alt": "Illustrated five-minute task-start checklist showing a first action and a restart cue",
     "tag": "Planning Guides",
-    "date": "Dec 1, 2026"
+    "date": "Updated Dec 3, 2026"
   },
   {
     "url": "/journal/accounts-receivable-aging-report-example/",
