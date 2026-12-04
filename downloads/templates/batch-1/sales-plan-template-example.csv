@@ -1,0 +1,7 @@
+﻿Period or activity,Input or metric,Value,Source or action
+Monthly revenue target,Target USD,12000,Owner-approved target
+Average deal value,USD per won deal,1500,Use comparable realized deals
+Wins required,Whole deals,8,Round target / value up
+Qualified opportunity win rate,Percent,25,Use a comparable cohort
+Qualified opportunities needed,Whole deals,32,Round wins / win rate up
+Delivery capacity,New clients,6,Resolve 2-client capacity gap

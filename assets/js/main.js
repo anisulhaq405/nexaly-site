@@ -357,6 +357,24 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/customer-acquisition-plan-example/",
+    "title": "Customer Acquisition Plan Example for a Small Business",
+    "excerpt": "Compare two customer acquisition channels using the same lead definition, spend window, conversion rate and delivery capacity.",
+    "img": "/images/journal/customer-acquisition-plan-example-20261204.webp",
+    "alt": "Owner comparing two groups of customer inquiry cards",
+    "tag": "Planning Guides",
+    "date": "Dec 4, 2026"
+  },
+  {
+    "url": "/journal/revenue-growth-plan-example/",
+    "title": "Revenue Growth Plan Example with a Price and Volume Bridge",
+    "excerpt": "Build a revenue growth plan from a measured baseline. Reconcile price and volume effects and check delivery capacity with a worked example.",
+    "img": "/images/journal/revenue-growth-plan-example-20261204.webp",
+    "alt": "Owner comparing invoices and order quantities with a calculator",
+    "tag": "Planning Guides",
+    "date": "Dec 4, 2026"
+  },
+  {
     "url": "/journal/cornell-notes-example/",
     "title": "Cornell Notes Example: Filled Biology Notes and Recall Cues",
     "excerpt": "See a filled Cornell notes page for diffusion and osmosis. Turn class notes into testable cues, check your answers and write a short summary.",
@@ -395,29 +413,29 @@ var posts = [
   {
     "url": "/journal/business-plan-executive-summary-example/",
     "title": "Business Plan Executive Summary Example: Write a Clear One-Page Case",
-    "excerpt": "Write a business-plan executive summary with an original catering example, reconciled funding figures, evidence labels and a copyable outline.",
+    "excerpt": "See a filled business plan executive summary, then check that its funding ask, evidence and capacity assumptions match the full plan.",
     "img": "/images/journal/business-plan-executive-summary-example-20261119.webp",
     "alt": "Business Plan Executive Summary Example: Write a Clear One-Page Case — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/business-plan-market-analysis/",
     "title": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example",
-    "excerpt": "Build a market analysis from a defined buyer, dated evidence and a capacity-limited sales model. Includes an original service-market example and research table.",
+    "excerpt": "Build a business plan market analysis from buyer interviews, comparable competitor quotes and a measured sales test. Includes a worked example.",
     "img": "/images/journal/business-plan-market-analysis-20261119.webp",
     "alt": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/business-plan-software-comparison/",
     "title": "Business Plan Software Comparison: Forecasting, Exports and Practical Fit",
-    "excerpt": "Compare LivePlan, Upmetrics and a manual planning workflow using provider documentation, evidence limits and a practical acceptance test before subscribing.",
+    "excerpt": "Compare business plan software by forecast controls, export usability, offline access and assumption transparency using a repeatable trial scenario.",
     "img": "/images/journal/business-plan-software-comparison-20261119.webp",
     "alt": "Business Plan Software Comparison: Forecasting, Exports and Practical Fit — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/catering-business-plan/",
@@ -782,20 +800,20 @@ var posts = [
   {
     "url": "/journal/business-plan-for-a-loan/",
     "title": "Business Plan for a Loan: Funding Uses, Cash & Repayment",
-    "excerpt": "Prepare a lender-facing business plan with a reconciled funding request, evidence register, cash timing and repayment downside. Includes a fictional equipment-finance case.",
+    "excerpt": "Prepare a lender-facing business plan with a traceable funding request, a cash schedule and a late-collection scenario that tests repayment capacity.",
     "img": "/images/journal/business-plan-for-a-loan-20261106.webp",
     "alt": "Workshop owner comparing a supplier quote, cash forecast papers and a calculator",
     "tag": "Planning Guides",
-    "date": "Updated Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/business-plan-guide/",
     "title": "Business Plan Guide: From Evidence to a Working Cash and Capacity Plan",
-    "excerpt": "Write a useful business plan by connecting customer evidence, an operating model, capacity, cash, funding and review actions. Includes an original workflow and linked examples.",
+    "excerpt": "Write a business plan that links customer evidence, delivery capacity, cash forecasts and funding needs. Includes a worked plan and an appendix checklist.",
     "img": "/images/journal/business-plan-guide-20261106.webp",
     "alt": "Overhead planning notebook, calculator and objects representing several small business models",
     "tag": "Planning Guides",
-    "date": "Updated Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/farm-business-plan/",
@@ -854,11 +872,11 @@ var posts = [
   {
     "url": "/journal/business-plan-examples/",
     "title": "Business Plan Examples: Choose a Model, Then Test Its Numbers",
-    "excerpt": "Browse original small-business plan examples by operating model. Compare stock, hours, cash and risks, then adapt the right example with a free template.",
+    "excerpt": "Find worked business plan examples by business type and decision, with links to funding, sales and cash projection templates.",
     "img": "/images/journal/business-plan-examples-20261105.webp?v=2cf59a912774",
     "alt": "Planning binder with separate retail, service and equipment-rental planning objects",
     "tag": "Planning Guides",
-    "date": "Updated Nov 19, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/crm-for-solopreneurs/",
@@ -980,11 +998,11 @@ var posts = [
   {
     "url": "/journal/small-business-balance-sheet-template/",
     "title": "Small Business Balance Sheet Template With a Filled Example",
-    "excerpt": "Download a small business balance sheet template in Excel with a blank sheet, filled $15,000 example, balance check, printable PDF and clear instructions.",
+    "excerpt": "Use a small-business balance sheet template and check that assets, liabilities and equity reconcile. See how a credit sale and collection flow through the statements.",
     "img": "/images/journal/small-business-balance-sheet-cover-20261023.webp?v=20261023",
     "alt": "Small-business financial records, laptop and calculator on a workshop office desk",
     "tag": "Planning Guides",
-    "date": "Updated Nov 18, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/inventory-count-sheet/",
@@ -1322,11 +1340,11 @@ var posts = [
   {
     "url": "/journal/one-page-marketing-plan-example/",
     "title": "One-Page Marketing Plan Template With a Worked $600 Budget",
-    "excerpt": "Write a one-page marketing plan with a worked $600 budget, campaign calendar, contribution check and unique-customer attribution example.",
+    "excerpt": "Use a one-page marketing plan example to define an offer, a test budget, an acquisition threshold and a dated review rule.",
     "img": "/images/journal/one-page-marketing-plan-example-v2.jpg",
     "alt": "Boutique marketing plan with audience, offer, channels, budget and calendar under One-Page Marketing Plan",
     "tag": "Planning Guides",
-    "date": "Updated Nov 12, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/retail-store-business-plan-example/",
