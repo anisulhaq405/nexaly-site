@@ -1299,7 +1299,7 @@ var posts = [
     "img": "/images/journal/cash-flow-forecast-template-example-v2.jpg",
     "alt": "Shop owner reviewing a 13-week cash flow chart and invoices under 13-Week Cash Flow",
     "tag": "Planning Guides",
-    "date": "Updated Nov 27, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/equipment-rental-business-plan-example/",
@@ -1569,7 +1569,7 @@ var posts = [
     "img": "/images/journal/adhd-planner-for-adults-20260915.jpg",
     "alt": "Adult using a short visual daily plan, capture inbox and focus timer under the heading ADHD Planner That Sticks",
     "tag": "Planning Guides",
-    "date": "Updated Oct 30, 2026"
+    "date": "Updated Dec 4, 2026"
   },
   {
     "url": "/journal/business-planner-weekly-review/",
@@ -1619,7 +1619,7 @@ var posts = [
   {
     "tag": "Digital Planners",
     "title": "Offline Digital Planners: How to Choose, Test and Back Up",
-    "date": "Updated Nov 26, 2026 · 6 min",
+    "date": "Updated Dec 4, 2026 · 6 min",
     "url": "/journal/offline-digital-planners-guide/",
     "img": "/images/products/ai-student-planner/ai-student-planner-dashboard-analytics.jpg",
     "alt": "offline digital planner dashboard with study time, tasks, streaks and analytics",
@@ -1646,7 +1646,7 @@ var posts = [
   {
     "tag": "Inventory Software",
     "title": "Inventory Software Without a Subscription: What to Check Before Buying",
-    "date": "Updated Nov 27, 2026 · 5 min",
+    "date": "Updated Dec 4, 2026 · 5 min",
     "url": "/journal/inventory-software-without-subscription/",
     "img": "/images/journal/inventory-software-buying-checklist.png",
     "alt": "Inventory software buying checklist covering sale and return tests, backup recovery and license costs",
@@ -1709,7 +1709,7 @@ var posts = [
   {
     "tag": "Study Schedule",
     "title": "Exam Study Schedule Template: Plan the Weeks Before Finals",
-    "date": "Updated Dec 1, 2026 · 5 min",
+    "date": "Updated Dec 4, 2026 · 5 min",
     "url": "/journal/exam-study-schedule-template/",
     "img": "/images/journal/exam-prep-20260915.jpg",
     "alt": "Study desk with a planning notebook, textbooks and a clock under the heading Plan Your Exam Prep",
