@@ -4414,6 +4414,11 @@
       "revision": "1b6ab2106539f143812bb590eee67e267718f692d03d1babee5012f522839fd7",
       "status": "needs_review",
       "attemptedAt": "2026-12-05T06:04:22.720182+00:00"
+    },
+    "https://nexalyplanner.com/journal/revenue-growth-plan-example/|facebook": {
+      "revision": "ab9ba4e025e727ed13a412252186db0ba25719cb8e51ccf270e070a959d9bad6",
+      "status": "attempting",
+      "attemptedAt": "2026-12-05T06:04:29.080798+00:00"
     }
   },
   "firstTestCompleted": true
