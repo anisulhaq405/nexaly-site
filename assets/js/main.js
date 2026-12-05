@@ -357,6 +357,24 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/measurable-goal-setting-examples/",
+    "title": "Measurable Goal-Setting Examples for Work and Study",
+    "excerpt": "Turn vague goals into measurable outcomes with a baseline, target, deadline and a repeatable review step.",
+    "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
+    "alt": "Hand marking progress in a paper checklist",
+    "tag": "Planning Guides",
+    "date": "Dec 5, 2026"
+  },
+  {
+    "url": "/journal/planner-format-comparison/",
+    "title": "Planner Format Comparison: Paper, PDF and Browser",
+    "excerpt": "Compare paper, fillable PDFs and browser planners by editing, portability, reminders and backups, using the same weekly planning task.",
+    "img": "/images/journal/planner-format-comparison-20261205.webp",
+    "alt": "Paper planner, tablet and laptop side by side",
+    "tag": "Planning Guides",
+    "date": "Dec 5, 2026"
+  },
+  {
     "url": "/journal/customer-acquisition-plan-example/",
     "title": "Customer Acquisition Plan Example for a Small Business",
     "excerpt": "Compare two customer acquisition channels using the same lead definition, spend window, conversion rate and delivery capacity.",
@@ -989,11 +1007,11 @@ var posts = [
   {
     "url": "/journal/planner-sizes-chart-printable-inserts/",
     "title": "Planner Sizes Chart: A5, Half Letter, A4 & Inserts",
-    "excerpt": "Compare planner sizes in inches and mm: A5 vs Half Letter, A4 vs US Letter, B5, Personal and 7×9 inserts. Print at actual size and check binder fit.",
+    "excerpt": "Compare printable planner sizes and choose practical margins for punched or bound inserts. Test a single page before printing the full planner.",
     "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
     "alt": "A5 planner example beside a tablet, illustrating one format in a full planner sizes comparison",
     "tag": "Planning Guides",
-    "date": "Updated Nov 14, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/small-business-balance-sheet-template/",
@@ -1385,11 +1403,11 @@ var posts = [
   {
     "url": "/journal/academic-planner-school-year/",
     "title": "Academic Planner: What It Is and How to Plan a School Year",
-    "excerpt": "Learn what an academic planner includes, map term dates to weekly work, and use a dated example to check deadlines, study time and submission evidence.",
+    "excerpt": "Set up a school-year academic planner for assignments, class dates and review routines, with elementary and middle-school examples.",
     "img": "/images/journal/academic-planner-school-year-text-20260926.jpg",
     "alt": "Academic Planner: Plan Your School Year headline beside monthly and weekly planner pages on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Oct 30, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
@@ -1511,11 +1529,11 @@ var posts = [
   {
     "url": "/journal/weekly-planner-2026-free-templates/",
     "title": "Free Weekly Planner Template: Undated Printable PDF",
-    "excerpt": "Download a free undated weekly planner PDF with Monday-Sunday space, priorities, next actions and notes. Includes a worked week and print setup.",
+    "excerpt": "Choose a weekly planner layout for fixed events, priorities and follow-up. Compare dated and undated layouts and plan a weekly review.",
     "img": "/images/journal/weekly-planner-2026-free-templates-20260918.jpg",
     "alt": "Open 2026 weekly planner showing priorities, appointments, daily tasks, and a short weekly review",
     "tag": "Planning Guides",
-    "date": "Updated Oct 24, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/a5-planner-sizes-layouts-digital-options/",
@@ -1538,11 +1556,11 @@ var posts = [
   {
     "url": "/journal/daily-planner-complete-guide/",
     "title": "Daily Planner Template: Free PDF and Practical Planning Guide",
-    "excerpt": "Download a free daily planner template with blank and filled PDF pages. Plan fixed commitments, realistic time blocks, priorities and a daily review.",
+    "excerpt": "Build a daily planner around fixed commitments, flexible work and transition time. Follow a worked example and choose a layout you can reuse.",
     "img": "/assets/img/journal-responsive/daily-planner-complete-guide-1280.webp",
     "alt": "Open daily planner with three priorities, fixed appointments, time blocks, and an end-of-day review",
     "tag": "Planning Guides",
-    "date": "Updated Nov 14, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/day-planner-vs-daily-planner/",
@@ -1556,29 +1574,29 @@ var posts = [
   {
     "url": "/journal/hourly-planner-best-free-digital-layouts/",
     "title": "Hourly Planner: Daily Time Blocks and Weekly Layouts",
-    "excerpt": "Choose an hourly planner for appointments, focused work or overnight shifts. Compare formats and check a worked schedule for overlaps, breaks and buffer time.",
+    "excerpt": "Choose an hourly planner layout and calculate how much usable time remains between appointments, buffers and focused work.",
     "img": "/assets/img/journal-responsive/hourly-planner-best-free-digital-layouts-1280.webp",
     "alt": "Open hourly planner showing time blocks, priorities, and buffer space on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/monthly-planner-free-templates/",
     "title": "Monthly Planner Template: Free PDF and Setup Examples",
-    "excerpt": "Download a free undated monthly planner template. Place dates correctly, plan realistic goals and connect your monthly view to weekly and daily actions.",
+    "excerpt": "Choose a free monthly planner layout for reminders, deadlines and multiday events. Review grid size and print fit before setting up the month.",
     "img": "/assets/img/journal-responsive/monthly-planner-free-templates-1280.webp",
     "alt": "Open monthly planner with commitments, goals, project milestones, and review notes arranged across one calendar spread.",
     "tag": "Planning Guides",
-    "date": "Updated Nov 14, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/minimalist-planner/",
     "title": "Minimalist Planner: Why Less Structure Works Better",
-    "excerpt": "Learn how a minimalist planner works, who benefits, what to include, and how to set up a simple paper, PDF, offline, or digital planner layout.",
+    "excerpt": "Create a minimalist planner with a short task list, time anchors and a single next action. See how to keep a daily page readable.",
     "img": "/images/journal/minimalist-planner-20260918.jpg",
     "alt": "Open minimalist planner with three priorities, a short schedule, and a notes area on a clean desk",
     "tag": "Planning Guides",
-    "date": "Updated Oct 24, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/adhd-planner-for-adults/",
@@ -1601,11 +1619,11 @@ var posts = [
   {
     "url": "/journal/student-planner-guide/",
     "title": "Student Planner Guide: Organize Classes, Assignments and Exams",
-    "excerpt": "Connect classes, assignments, exams and study sessions. Follow a dated deadline-change example and a practical weekly student planning review.",
+    "excerpt": "Set up a student planner for classes, assignments, exam preparation and weekly review with a measurable study-goal example.",
     "img": "/images/journal/student-planner-guide-20260915.jpg",
     "alt": "College student organizing classes, assignments, exams and focus sessions under the heading Build a Student Planner",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 5, 2026"
   },
   {
     "url": "/journal/supplier-quote-comparison/",
@@ -1637,11 +1655,11 @@ var posts = [
   {
     "tag": "Digital Planners",
     "title": "Offline Digital Planners: How to Choose, Test and Back Up",
-    "date": "Updated Dec 4, 2026 · 6 min",
+    "date": "Updated Dec 5, 2026 · 6 min",
     "url": "/journal/offline-digital-planners-guide/",
     "img": "/images/products/ai-student-planner/ai-student-planner-dashboard-analytics.jpg",
     "alt": "offline digital planner dashboard with study time, tasks, streaks and analytics",
-    "excerpt": "Compare offline HTML, PDF and installed planners. Learn how to test offline access, verify saved records and restore a backup before moving devices."
+    "excerpt": "Compare offline digital planners, browser tools and editable PDFs. Test offline access, local saving, exports and backup before relying on a planner."
   },
   {
     "tag": "No Subscription",
@@ -1727,11 +1745,11 @@ var posts = [
   {
     "tag": "Study Schedule",
     "title": "Exam Study Schedule Template: Plan the Weeks Before Finals",
-    "date": "Updated Dec 4, 2026 · 5 min",
+    "date": "Updated Dec 5, 2026 · 5 min",
     "url": "/journal/exam-study-schedule-template/",
     "img": "/images/journal/exam-prep-20260915.jpg",
     "alt": "Study desk with a planning notebook, textbooks and a clock under the heading Plan Your Exam Prep",
-    "excerpt": "Build an exam study schedule from verified dates, remaining practice and usable time. Includes a deadline-first capacity example and realistic recovery checks."
+    "excerpt": "Use a worked exam study schedule to plan practice, retrieval and error review before the exam. Adjust the plan when a study block goes missing."
   },
   {
     "url": "/journal/how-to-run-a-one-person-business-with-ai/",
