@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 from collections import deque
 from decimal import Decimal as D
+from datetime import date
 import json,re
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
@@ -49,7 +50,11 @@ for u in targets:
  s=(ROOT/urlsplit(u).path.lstrip('/')/'index.html').read_text()
  if before[u].get('published'):assert f'content="{before[u]["published"]}"' in s,u
 for path in json.loads((ROOT/'docs/verification/2026-11-14-indexing-edited.json').read_text()):
- s=(ROOT/path).read_text();assert '<meta property="article:modified_time" content="2026-11-14"' in s,path
+ s=(ROOT/path).read_text()
+ modified=re.search(r'<meta property="article:modified_time" content="(\d{4}-\d{2}-\d{2})"',s)
+ assert modified and date.fromisoformat(modified[1])>=date(2026,11,14),path
+ url=SITE+'/'+path.removesuffix('index.html')
+ assert '<loc>'+url+'</loc><lastmod>'+modified[1]+'</lastmod>' in sitemap,path
 assert '<loc>'+SITE+'/tools/homeschool-budget-planner/</loc><lastmod>2026-11-14</lastmod>' in sitemap
 # Intentional exclusions remain excluded; asset directories aren't put in sitemap.
 for u in [x['url'] for x in observations['urls'] if x['issue'].startswith('Excluded')]:

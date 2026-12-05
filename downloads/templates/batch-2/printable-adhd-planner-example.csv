@@ -1,0 +1,8 @@
+﻿Section,Filled example
+Fixed anchor,Appointment at 10:00
+Priority,Send the project quote
+First action,Open last month’s quote at 09:05
+Usable slot,09:00–09:40
+Transition buffer,10 minutes
+Fallback,List three cost inputs in five minutes
+Restart cue,Review after lunch at 13:15

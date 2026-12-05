@@ -1,0 +1,4 @@
+﻿Task,Next observable action,Due date,Minutes,Status
+Send quote,Open last quote and enter quantities,2026-12-07,25,Ready
+Check delivery,Ask vendor for the revised date,2026-12-08,5,Waiting
+File receipts,Move December receipts to one folder,2026-12-09,15,Ready
