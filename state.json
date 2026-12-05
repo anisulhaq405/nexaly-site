@@ -4459,6 +4459,11 @@
       "revision": "f4818925ec6f9b463607d416ec89018066bf4d773aec462f255c0d1ffd25e693",
       "status": "needs_review",
       "attemptedAt": "2026-12-05T09:44:32.534488+00:00"
+    },
+    "https://nexalyplanner.com/journal/planner-format-comparison/|instagram": {
+      "revision": "f4818925ec6f9b463607d416ec89018066bf4d773aec462f255c0d1ffd25e693",
+      "status": "attempting",
+      "attemptedAt": "2026-12-05T09:44:36.614261+00:00"
     }
   },
   "firstTestCompleted": true
