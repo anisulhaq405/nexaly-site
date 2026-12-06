@@ -1970,8 +1970,9 @@
       "attemptedAt": "2026-10-10T03:35:08.729839+00:00"
     },
     "https://nexalyplanner.com/planners/offline-ai-business-copilot/|facebook": {
-      "revision": "04068002c984417bea849f7af3b7e17b7a97a0636e72092558855355d10bd7c3",
-      "status": "baseline"
+      "revision": "3bf7cf6d13925b9159fe85cfcc04c771aa47c3cda03c78e9acc728d0a1d6b2a4",
+      "status": "attempting",
+      "attemptedAt": "2026-12-06T15:27:40.357770+00:00"
     },
     "https://nexalyplanner.com/planners/offline-ai-business-copilot/|instagram": {
       "revision": "04068002c984417bea849f7af3b7e17b7a97a0636e72092558855355d10bd7c3",
