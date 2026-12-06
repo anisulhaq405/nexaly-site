@@ -1,0 +1,7 @@
+﻿Section,Agreed detail,Owner or approver
+Purpose,Make the first service booking easier,Sponsor
+In scope,One public booking form and confirmation email,Lead
+Out of scope,Payment collection and account migration,Sponsor
+Acceptance,Five test requests produce five matching confirmations,QA lead
+Decision rights,Sponsor approves scope changes,Sponsor
+Approval,Review and confirm scope on December 7,Sponsor

@@ -1,0 +1,5 @@
+﻿ID,Task,Predecessor ID,Start,Finish,Owner
+A,Confirm scope,,2026-12-07,2026-12-08,Lead
+B,Draft layout,A,2026-12-09,2026-12-11,Designer
+C,Collect content,A,2026-12-09,2026-12-10,Editor
+D,Review draft,"B, C",2026-12-14,2026-12-14,Lead

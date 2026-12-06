@@ -357,6 +357,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/personal-mission-statement-examples/",
+    "title": "Personal Mission Statement Examples for Work and Life",
+    "excerpt": "Write a personal mission statement using three practical examples, a short drafting exercise and a weekly test.",
+    "img": "/images/journal/personal-mission-statement-examples-20261206.webp",
+    "alt": "Hands drafting a statement in a notebook",
+    "tag": "Planning Guides",
+    "date": "Dec 6, 2026"
+  },
+  {
     "url": "/journal/measurable-goal-setting-examples/",
     "title": "Measurable Goal-Setting Examples for Work and Study",
     "excerpt": "Turn vague goals into measurable outcomes with a baseline, target, deadline and a repeatable review step.",
@@ -476,11 +485,11 @@ var posts = [
   {
     "url": "/journal/restaurant-business-plan/",
     "title": "Restaurant Business Plan: Covers, Menu Costs and Cash Example",
-    "excerpt": "Plan a restaurant with dining covers, average check, food costs, labor and a dated cash review. Includes a transparent base case and downside calculation.",
+    "excerpt": "Create a restaurant business plan using covers, average checks, staffing and a worked lunch-and-dinner scenario.",
     "img": "/images/journal/restaurant-business-plan-20261119.webp",
     "alt": "Restaurant Business Plan: Covers, Menu Costs and Cash Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 19, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/cost-of-goods-sold-example/",
@@ -773,11 +782,11 @@ var posts = [
   {
     "url": "/journal/insurance-agency-business-plan/",
     "title": "Insurance Agency Business Plan: Policies, Renewals & Cash",
-    "excerpt": "Build an insurance agency business plan that separates premium volume, earned agency income, renewal cohorts, service capacity and commission cash. Includes a fictional example.",
+    "excerpt": "Write an insurance agency business plan with quote-to-bind assumptions, renewal cohorts, operating capacity and cash scenarios.",
     "img": "/images/journal/insurance-agency-business-plan-20261107.webp",
     "alt": "Insurance agency owner reviewing anonymous policy folders and a calculator",
     "tag": "Planning Guides",
-    "date": "Nov 7, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/record-label-business-plan/",
@@ -845,11 +854,11 @@ var posts = [
   {
     "url": "/journal/nonprofit-business-plan/",
     "title": "Nonprofit Business Plan: Mission, Funding & Delivery Capacity",
-    "excerpt": "Plan a nonprofit program with measurable outputs, restricted and unrestricted cash, volunteer capacity and a realistic funding gap. Includes an original worked example.",
+    "excerpt": "Build a nonprofit business plan with a program budget, funding assumptions, delivery milestones and a worked funding example.",
     "img": "/images/journal/nonprofit-business-plan-20261106.webp",
     "alt": "Community coordinator reviewing budget papers in a neighborhood food packing workspace",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/real-estate-business-plan/",
@@ -953,11 +962,11 @@ var posts = [
   {
     "url": "/journal/ecommerce-business-plan/",
     "title": "Ecommerce Business Plan: Orders, Returns & Cash Example",
-    "excerpt": "Build an ecommerce business plan around conversion, fulfillment, returns, contribution and payment timing. Follow a reconciled 120-order example.",
+    "excerpt": "Build an ecommerce business plan with a worked sales and returns scenario, inventory assumptions and cash planning.",
     "img": "/images/journal/ecommerce-business-plan-20261104.webp?v=ba274c6d4283",
     "alt": "Ecommerce owner inspecting a returned garment beside separate stock and shipping containers",
     "tag": "Planning Guides",
-    "date": "Nov 4, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/fashion-line-business-plan/",
@@ -980,11 +989,11 @@ var posts = [
   {
     "url": "/journal/project-management-dashboard/",
     "title": "Project Management Dashboard: Budget, Capacity & Delivery",
-    "excerpt": "Create a project management dashboard with weighted progress, forecast cost, role capacity and delivery dates. Includes a reconciled project example.",
+    "excerpt": "Build a project management dashboard with current delivery status, milestone dates, blockers, owners and decisions you can trace.",
     "img": "/images/journal/project-management-dashboard-20261104.webp?v=5225b98cfc4d",
     "alt": "Project coordinator reviewing a physical task board with color-coded cards",
     "tag": "Planning Guides",
-    "date": "Nov 4, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/recruitment-company-business-plan/",
@@ -1133,11 +1142,11 @@ var posts = [
   {
     "url": "/journal/it-consulting-business-plan-retainer-capacity/",
     "title": "IT Consulting Business Plan: Retainer Hours and Capacity",
-    "excerpt": "Write an IT consulting business plan with a clear support boundary, retainer-hour budget and delivery-capacity example using existing free worksheets.",
+    "excerpt": "Plan an IT consulting business with retainer capacity, escalation buffers and a worked delivery-hours scenario.",
     "img": "/assets/img/workflows/it-consulting-business-plan-retainer-capacity-cover-v3.webp",
     "alt": "IT Consulting Business Plan: Retainer Hours and Capacity editorial planning illustration",
     "tag": "Planning Guides",
-    "date": "Updated Nov 19, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/monthly-teacher-planner-lesson-preparation/",
@@ -1169,11 +1178,11 @@ var posts = [
   {
     "url": "/journal/trucking-company-business-plan-trip-cost/",
     "title": "Trucking Company Business Plan: Total-Mile Cost Example",
-    "excerpt": "Use a trucking business plan example to separate loaded and empty miles, fuel, maintenance allowances and payment timing with a free trip worksheet.",
+    "excerpt": "Build a trucking company business plan with loaded and empty miles, a worked fuel calculation and trip cash timing.",
     "img": "/assets/img/workflows/trucking-company-business-plan-trip-cost-cover-v3.webp",
     "alt": "Trucking Company Business Plan: Total-Mile Cost Example editorial planning illustration",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/track-partial-shipments-backorders/",
@@ -1367,11 +1376,11 @@ var posts = [
   {
     "url": "/journal/retail-store-business-plan-example/",
     "title": "Retail Store Business Plan Example: A Boutique’s First 90 Days",
-    "excerpt": "Use a retail business plan example to connect opening inventory, sales, refunds and cash. Includes a 90-day boutique plan and a reconciled return scenario.",
+    "excerpt": "Use a retail store business plan example with sales, gross profit, opening stock and inventory replenishment assumptions.",
     "img": "/images/journal/retail-store-business-plan-example-v2.jpg",
     "alt": "Boutique owner assembling clothing stock, size plan, shipping supplies and a sales forecast under Retail Business Plan",
     "tag": "Planning Guides",
-    "date": "Updated Nov 19, 2026"
+    "date": "Updated Dec 6, 2026"
   },
   {
     "url": "/journal/saas-business-plan-template-example/",
