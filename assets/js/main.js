@@ -16,7 +16,7 @@ var products = [
     "img": "/images/products/contribution-margin-and-product-mix-planner/feature.jpg",
     "thumb": "/images/products/contribution-margin-and-product-mix-planner/feature-thumb.webp",
     "video": "",
-    "buyUrl": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7",
     "url": "/planners/contribution-margin-and-product-mix-planner/",
     "m1": "#ebdff1",
     "m2": "#cce6db"
@@ -29,7 +29,7 @@ var products = [
     "img": "/images/products/client-capacity-and-revenue-planner/feature.jpg",
     "thumb": "/images/products/client-capacity-and-revenue-planner/feature-thumb.webp",
     "video": "",
-    "buyUrl": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S",
     "url": "/planners/client-capacity-and-revenue-planner/",
     "m1": "#e3efe5",
     "m2": "#c5ded0"
@@ -42,7 +42,7 @@ var products = [
     "img": "/images/products/accounts-receivable-risk-and-collections-os/feature.jpg",
     "thumb": "/images/products/accounts-receivable-risk-and-collections-os/feature-thumb.webp",
     "video": "",
-    "buyUrl": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9",
     "url": "/planners/accounts-receivable-risk-and-collections-os/",
     "m1": "#EEE5ED",
     "m2": "#D9C5D5"
@@ -55,7 +55,7 @@ var products = [
     "img": "/images/products/owner-pay-planner/feature.jpg",
     "thumb": "/images/products/owner-pay-planner/feature-thumb.webp",
     "video": "",
-    "buyUrl": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx",
     "url": "/planners/owner-pay-and-draw-planner/",
     "m1": "#E9E3F6",
     "m2": "#D5C8EB"
@@ -351,8 +351,7 @@ var products = [
     "video": "",
     "buyUrl": "",
     "m1": "#E5EDF2",
-    "m2": "#D8E5E8",
-    "directoryOnly": true
+    "m2": "#D8E5E8"
   }
 ];
 var posts = [

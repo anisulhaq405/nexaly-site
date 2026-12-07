@@ -33,6 +33,13 @@
     "demos/vendorpulse-os/index.html": "91ac733d085d12fe99bf49be0d84f47982b0d75e98200b6fce920798e72076d4"
   },
   "products": {
+    "planners/accounts-receivable-risk-and-collections-os/index.html": {
+      "checkout": [
+        "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9"
+      ],
+      "core": "f95628dcead1c1d649b3c5edc2f68db2e29292b2f3928b0d92ad303239f6c92f",
+      "prices": []
+    },
     "planners/adhd-digital-planner/index.html": {
       "checkout": [
         "https://buy.polar.sh/polar_cl_le5cjYcPCBuMbje2Eol7ZrFw3kMLefDdiUVZF2lTFMS"
@@ -126,6 +133,13 @@
       "core": "d44e450dc866018718f1a5f274823d5e89439dbed0fc141e4c7e9fb5681a576f",
       "prices": []
     },
+    "planners/client-capacity-and-revenue-planner/index.html": {
+      "checkout": [
+        "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S"
+      ],
+      "core": "16fe7d711bed5378b9b96d18b8714d278cf9ea2b53f83e6f92e22799c5eb0c3c",
+      "prices": []
+    },
     "planners/consignclear-os/index.html": {
       "checkout": [
         "https://buy.polar.sh/polar_cl_D85h1GBWaERI0fcegEhl8vY6snPNJmMpzA5Yp1Nvl1Y"
@@ -144,6 +158,13 @@
           "USD"
         ]
       ]
+    },
+    "planners/contribution-margin-and-product-mix-planner/index.html": {
+      "checkout": [
+        "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7"
+      ],
+      "core": "16daec7b4b59e1353108e465ad2d535d7f9babf9d5ffdcbc8e79bf036935ef0b",
+      "prices": []
     },
     "planners/digital-homeschool-planner/index.html": {
       "checkout": [
@@ -180,6 +201,13 @@
           "USD"
         ]
       ]
+    },
+    "planners/owner-pay-and-draw-planner/index.html": {
+      "checkout": [
+        "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx"
+      ],
+      "core": "84ac3a01577a83e5eaec7c7e790f16c62300346c5f3961e465f8e4a7d3ea2607",
+      "prices": []
     },
     "planners/owneros-core/index.html": {
       "checkout": [
@@ -228,6 +256,13 @@
           "USD"
         ]
       ]
+    },
+    "planners/saas-expense-audit-os/index.html": {
+      "checkout": [
+        "https://buy.polar.sh/polar_cl_SHwJL6VlylLLOwOm7iZmAqCH376qXTWr0DhJd3LMIZm"
+      ],
+      "core": "7f649d8bdc8db0e65921aae62cbbc78b15575046188d3356fde4ae1cd185bff7",
+      "prices": []
     },
     "planners/sales-management-system/index.html": {
       "checkout": [
