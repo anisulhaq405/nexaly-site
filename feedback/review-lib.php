@@ -2,6 +2,11 @@
 declare(strict_types=1);
 
 const NEXALY_PRODUCTS = [
+    'accounts-receivable-risk-and-collections-os' => 'Accounts Receivable Risk and Collections OS',
+    'owner-pay-and-draw-planner' => 'Owner Pay and Draw Planner',
+    'client-capacity-and-revenue-planner' => 'Client Capacity and Revenue Planner',
+    'contribution-margin-and-product-mix-planner' => 'Contribution Margin and Product Mix Planner',
+    'saas-expense-audit-os' => 'SaaS Expense Audit OS',
     'agency-client-profitability-capacity-os' => 'Agency Client Profitability & Capacity OS',
     'business-runway-burn-rate-os' => 'Business Runway & Burn Rate OS',
     'cashflow-13-os' => 'Cashflow-13 OS',
