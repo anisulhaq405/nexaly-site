@@ -372,7 +372,7 @@ var posts = [
     "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
     "alt": "Hand marking progress in a paper checklist",
     "tag": "Planning Guides",
-    "date": "Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/planner-format-comparison/",
@@ -381,7 +381,7 @@ var posts = [
     "img": "/images/journal/planner-format-comparison-20261205.webp",
     "alt": "Paper planner, tablet and laptop side by side",
     "tag": "Planning Guides",
-    "date": "Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/customer-acquisition-plan-example/",
@@ -1020,7 +1020,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
     "alt": "A5 planner example beside a tablet, illustrating one format in a full planner sizes comparison",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/small-business-balance-sheet-template/",
@@ -1416,7 +1416,7 @@ var posts = [
     "img": "/images/journal/academic-planner-school-year-text-20260926.jpg",
     "alt": "Academic Planner: Plan Your School Year headline beside monthly and weekly planner pages on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
@@ -1542,7 +1542,7 @@ var posts = [
     "img": "/images/journal/weekly-planner-2026-free-templates-20260918.jpg",
     "alt": "Open 2026 weekly planner showing priorities, appointments, daily tasks, and a short weekly review",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/a5-planner-sizes-layouts-digital-options/",
@@ -1569,7 +1569,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/daily-planner-complete-guide-1280.webp",
     "alt": "Open daily planner with three priorities, fixed appointments, time blocks, and an end-of-day review",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/day-planner-vs-daily-planner/",
@@ -1587,7 +1587,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/hourly-planner-best-free-digital-layouts-1280.webp",
     "alt": "Open hourly planner showing time blocks, priorities, and buffer space on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/monthly-planner-free-templates/",
@@ -1596,7 +1596,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/monthly-planner-free-templates-1280.webp",
     "alt": "Open monthly planner with commitments, goals, project milestones, and review notes arranged across one calendar spread.",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/minimalist-planner/",
@@ -1605,7 +1605,7 @@ var posts = [
     "img": "/images/journal/minimalist-planner-20260918.jpg",
     "alt": "Open minimalist planner with three priorities, a short schedule, and a notes area on a clean desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/adhd-planner-for-adults/",
@@ -1632,7 +1632,7 @@ var posts = [
     "img": "/images/journal/student-planner-guide-20260915.jpg",
     "alt": "College student organizing classes, assignments, exams and focus sessions under the heading Build a Student Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 5, 2026"
+    "date": "Updated Dec 7, 2026"
   },
   {
     "url": "/journal/supplier-quote-comparison/",
@@ -1664,7 +1664,7 @@ var posts = [
   {
     "tag": "Digital Planners",
     "title": "Offline Digital Planners: How to Choose, Test and Back Up",
-    "date": "Updated Dec 5, 2026 · 6 min",
+    "date": "Updated Dec 7, 2026 · 6 min",
     "url": "/journal/offline-digital-planners-guide/",
     "img": "/images/products/ai-student-planner/ai-student-planner-dashboard-analytics.jpg",
     "alt": "offline digital planner dashboard with study time, tasks, streaks and analytics",
@@ -1754,7 +1754,7 @@ var posts = [
   {
     "tag": "Study Schedule",
     "title": "Exam Study Schedule Template: Plan the Weeks Before Finals",
-    "date": "Updated Dec 5, 2026 · 5 min",
+    "date": "Updated Dec 7, 2026 · 5 min",
     "url": "/journal/exam-study-schedule-template/",
     "img": "/images/journal/exam-prep-20260915.jpg",
     "alt": "Study desk with a planning notebook, textbooks and a clock under the heading Plan Your Exam Prep",
