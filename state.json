@@ -3814,10 +3814,9 @@
       "publishedAt": "2026-12-09T22:55:02.837995+00:00"
     },
     "https://nexalyplanner.com/journal/cost-of-goods-sold-example/|facebook": {
-      "revision": "7ae95d6bbaa8a0fc5a8837e5e9a2f99ba37e056919424cf6811b9bb5a2a56cc9",
-      "status": "published",
-      "postId": "1308942472292403_122121585381409632",
-      "publishedAt": "2026-11-25T08:00:00.114416+00:00"
+      "revision": "77a6d777f27d481eb025da7e9c15296d754741594f601f506d7255a5a1bb5c27",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T22:55:07.860607+00:00"
     },
     "https://nexalyplanner.com/journal/cost-of-goods-sold-example/|instagram": {
       "revision": "7ae95d6bbaa8a0fc5a8837e5e9a2f99ba37e056919424cf6811b9bb5a2a56cc9",
