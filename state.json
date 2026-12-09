@@ -1762,8 +1762,9 @@
       "publishedAt": "2026-12-09T17:34:56.450241+00:00"
     },
     "https://nexalyplanner.com/planners/agency-client-profitability-capacity-os/|pinterest": {
-      "revision": "7daee20456d28aeddc9e0c9c56ac8860c45e780b5fdedfc62c7c691fb1e944fc",
-      "status": "baseline"
+      "revision": "1eac1fc06cf9e063de6b9a38702fe71a095c94165b90db25687397f4ebd989ee",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T17:34:58.352072+00:00"
     },
     "https://nexalyplanner.com/planners/agency-client-profitability-capacity-os/|youtube": {
       "revision": "7daee20456d28aeddc9e0c9c56ac8860c45e780b5fdedfc62c7c691fb1e944fc",
