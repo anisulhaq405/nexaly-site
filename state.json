@@ -4618,6 +4618,11 @@
       "status": "published",
       "postId": "WwKVQDAXjLw",
       "publishedAt": "2026-12-09T22:39:13.436639+00:00"
+    },
+    "https://nexalyplanner.com/journal/weekly-planner-2027/|facebook": {
+      "revision": "60c830a2d76a4c360c384623d30685ea48dda2c7e421edff302fb0fe642f0d64",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T22:39:19.796707+00:00"
     }
   },
   "firstTestCompleted": true
