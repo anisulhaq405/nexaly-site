@@ -1870,10 +1870,9 @@
       "publishedAt": "2026-12-09T22:49:01.615826+00:00"
     },
     "https://nexalyplanner.com/planners/calibratrack-os/|pinterest": {
-      "revision": "862ba547ae093030d5a3f6be10a85233b097783c9345c0e8258b8a89e1767dcf",
-      "status": "published",
-      "postId": "1106196727264759190",
-      "publishedAt": "2026-12-09T22:28:31.188825+00:00"
+      "revision": "9ab14f162275b28d58b5462f81ed6a96aa8d68ddb2bb9f1c69dd72c725477a49",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T22:49:03.089394+00:00"
     },
     "https://nexalyplanner.com/planners/calibratrack-os/|youtube": {
       "revision": "862ba547ae093030d5a3f6be10a85233b097783c9345c0e8258b8a89e1767dcf",
