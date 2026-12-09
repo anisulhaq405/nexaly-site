@@ -2073,8 +2073,9 @@
     },
     "https://nexalyplanner.com/planners/renewguard-os/|youtube": {
       "revision": "1fc346fd5c5fd167b1eeca1632f14a789ce23cb81d6c32ee05cc4b0348b071f7",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:39:22.101844+00:00"
+      "status": "published",
+      "postId": "GABGOvKABpM",
+      "publishedAt": "2026-12-09T17:39:27.442260+00:00"
     },
     "https://nexalyplanner.com/planners/rentflow-os/|facebook": {
       "revision": "a0b8a2f6b87c561cfa9e3e6edea0d1bbb7fa29a773d06ed091220f4fcb14b626",
