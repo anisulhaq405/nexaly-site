@@ -4651,8 +4651,9 @@
     },
     "https://nexalyplanner.com/journal/consignment-software-small-shops/|instagram": {
       "revision": "927d452aab0cdfed73d22ec3326355daf477084136c56eae446e71f3b28e079b",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T22:48:01.585521+00:00"
+      "status": "published",
+      "postId": "18665326006031774",
+      "publishedAt": "2026-12-09T22:48:18.555651+00:00"
     }
   },
   "firstTestCompleted": true
