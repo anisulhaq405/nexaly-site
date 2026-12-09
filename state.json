@@ -4570,6 +4570,11 @@
       "status": "published",
       "postId": "VXeyAJ-BqKU",
       "publishedAt": "2026-12-06T15:27:08.823693+00:00"
+    },
+    "https://nexalyplanner.com/guides/owner-pay-and-draw-planner/|facebook": {
+      "revision": "f7264bca1f25711a87916049f18a59de0ae98a77bd2366bb3bcf861b48b23c3e",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T17:50:55.757956+00:00"
     }
   },
   "firstTestCompleted": true
