@@ -2096,8 +2096,9 @@
       "publishedAt": "2026-12-09T17:40:15.561109+00:00"
     },
     "https://nexalyplanner.com/planners/rentflow-os/|youtube": {
-      "revision": "a0b8a2f6b87c561cfa9e3e6edea0d1bbb7fa29a773d06ed091220f4fcb14b626",
-      "status": "baseline"
+      "revision": "7cb685c8299d558c1935e77623f2da9b62c20d2bb0a309614bf23783df9b1de0",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T17:40:17.421387+00:00"
     },
     "https://nexalyplanner.com/planners/repairbench-os/|facebook": {
       "revision": "9c07e42130626b80256e07f54f0d2e76030de062b37d35e336386a6ae2220bc5",
