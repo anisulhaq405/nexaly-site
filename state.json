@@ -2121,8 +2121,9 @@
     },
     "https://nexalyplanner.com/planners/repairbench-os/|youtube": {
       "revision": "5a6fc545e649467ab6daa0ed99651093ed8dbc9fecabcc60e12f7e92b6c8521f",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:41:08.199635+00:00"
+      "status": "published",
+      "postId": "6z5_AkkmRfA",
+      "publishedAt": "2026-12-09T17:41:13.186461+00:00"
     },
     "https://nexalyplanner.com/planners/sales-management-system/|facebook": {
       "revision": "2c04512b8807eed87783485583091cbe69a79bbf055ab9154647643fd16d1a0c",
