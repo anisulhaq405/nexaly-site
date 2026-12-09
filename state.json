@@ -1813,8 +1813,9 @@
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|youtube": {
       "revision": "a7537fd7ebab7a50b67081ba457c90618744fb13cc83deae15f60e3fe51a511a",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:35:56.249272+00:00"
+      "status": "published",
+      "postId": "B9UTPge2XY8",
+      "publishedAt": "2026-12-09T17:36:01.510729+00:00"
     },
     "https://nexalyplanner.com/planners/boutique-business-planner/|facebook": {
       "revision": "4250e6bb9ad2499fee5bfea06f6c5256cd024a4b74593b3048b9f0adee597275",
