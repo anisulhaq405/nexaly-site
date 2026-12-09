@@ -3916,10 +3916,9 @@
       "publishedAt": "2026-12-09T22:56:03.890602+00:00"
     },
     "https://nexalyplanner.com/journal/hr-automation-guide/|instagram": {
-      "revision": "c539c076471190e4806cd8e7b5e2a5e2c1a90c7ff893983ba4bae03367c2510c",
-      "status": "published",
-      "postId": "18120492646995472",
-      "publishedAt": "2026-11-25T08:03:05.330891+00:00"
+      "revision": "a9a13121844ca92e625a8d8d679d065f89e61f63527b4a2b213016e55985aba6",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T22:56:05.225845+00:00"
     },
     "https://nexalyplanner.com/journal/hr-automation-guide/|pinterest": {
       "revision": "c539c076471190e4806cd8e7b5e2a5e2c1a90c7ff893983ba4bae03367c2510c",
