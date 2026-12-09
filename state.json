@@ -1895,8 +1895,9 @@
     },
     "https://nexalyplanner.com/planners/caregiver-planner-aging-parents/|pinterest": {
       "revision": "d9bf21c89f21fb155aa593e7b492559b68aa34d9440d2db785257cb0b6c60bd3",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:37:35.304755+00:00"
+      "status": "published",
+      "postId": "1106196727264740632",
+      "publishedAt": "2026-12-09T17:37:39.216046+00:00"
     },
     "https://nexalyplanner.com/planners/caregiver-planner-aging-parents/|youtube": {
       "revision": "3434466a59fc810b273f35b6e91ae8409e043b2325fc59d57b0f7ff436bd7834",
