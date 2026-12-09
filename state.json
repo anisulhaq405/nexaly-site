@@ -1965,8 +1965,9 @@
     },
     "https://nexalyplanner.com/planners/content-marketing-planner/|youtube": {
       "revision": "977f6648ebb71b94e11c259fa489c7383ac0d52b759a79c9a15f6751a6165445",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:38:32.542110+00:00"
+      "status": "published",
+      "postId": "AYxWfIKUONM",
+      "publishedAt": "2026-12-09T17:38:37.376603+00:00"
     },
     "https://nexalyplanner.com/planners/digital-homeschool-planner/|facebook": {
       "revision": "80b87c2fdddba8dad08588c8ad880dddbdd4b9742cbb22274c34a4ac9de1018a",
