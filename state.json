@@ -3211,8 +3211,9 @@
     },
     "https://nexalyplanner.com/journal/bakery-business-plan/|facebook": {
       "revision": "a761eb6da50a87b6ba24a96acf4f5ef9e2897095321e591a297cb41b078c9851",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T22:53:42.201326+00:00"
+      "status": "published",
+      "postId": "1308942472292403_122123814273409632",
+      "publishedAt": "2026-12-09T22:53:52.309379+00:00"
     },
     "https://nexalyplanner.com/journal/bakery-business-plan/|instagram": {
       "revision": "f8e064397befef9f6bc33a9308a07c8eefa14a2531f50bef7712ca023391ba99",
