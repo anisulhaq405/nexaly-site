@@ -1877,8 +1877,9 @@
     },
     "https://nexalyplanner.com/planners/calibratrack-os/|youtube": {
       "revision": "dec59af4d64fd06a7268acbd3a245a30a039578fbf2edf174bd19c4206dce557",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:36:49.319026+00:00"
+      "status": "published",
+      "postId": "Gb7Tc2WuCQo",
+      "publishedAt": "2026-12-09T17:36:54.086641+00:00"
     },
     "https://nexalyplanner.com/planners/caregiver-planner-aging-parents/|facebook": {
       "revision": "3434466a59fc810b273f35b6e91ae8409e043b2325fc59d57b0f7ff436bd7834",
