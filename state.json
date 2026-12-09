@@ -3929,8 +3929,9 @@
     },
     "https://nexalyplanner.com/journal/hr-automation-guide/|youtube": {
       "revision": "a9a13121844ca92e625a8d8d679d065f89e61f63527b4a2b213016e55985aba6",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T22:56:27.280935+00:00"
+      "status": "published",
+      "postId": "OmjsRFUxT2E",
+      "publishedAt": "2026-12-09T22:56:31.696118+00:00"
     },
     "https://nexalyplanner.com/journal/kpi-dashboard-guide/|facebook": {
       "revision": "20c73de09fd7ad45d8fdea256063107f91a629458e3d009ee6372f4dcdeb64a4",
