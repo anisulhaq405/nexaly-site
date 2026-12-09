@@ -120,6 +120,27 @@ def ensure_global_navigation(source):
             nav = nav.replace('<a href="/journal/">Journal</a>', '<a href="/journal/">Journal</a>\n      <a href="/guides/">Product Guides</a>', 1)
         return nav
     return re.sub(r'<nav\b.*?</nav>', update, source, flags=re.S)
+def has_product_schema(doc):
+    """True when a hand-written (non-generated) JSON-LD block already describes the Product."""
+    for element in doc.find('script',type='application/ld+json'):
+        if element['attrs'].get('id')=='nexaly-seo':continue
+        try:data=json.loads(doc.inner(element))
+        except ValueError:continue
+        nodes=data.get('@graph',[]) if isinstance(data,dict) and '@graph' in data else (data if isinstance(data,list) else [data])
+        if any(isinstance(node,dict) and node.get('@type')=='Product' for node in nodes):return True
+    return False
+def product_node(doc,url,source,name,desc,org_id):
+    """Product + Offer built only from facts already visible on the page (price meta, image, checkout link)."""
+    price=doc.meta('product:price:amount')
+    if not price:raise ValueError(f'{url}: product page needs product:price:amount for Product schema')
+    image=doc.meta('og:image') or SITE+'/images/og-default.jpg'
+    live=re.search(r'https://buy\.polar\.sh/[A-Za-z0-9_]+',source) is not None
+    offer={'@type':'Offer','url':url,'price':price,'priceCurrency':doc.meta('product:price:currency') or 'USD',
+           'availability':'https://schema.org/InStock' if live else 'https://schema.org/PreOrder',
+           'itemCondition':'https://schema.org/NewCondition','seller':{'@type':'Organization','@id':org_id,'name':'Nexaly Planner','url':SITE+'/'}}
+    return {'@type':'Product','@id':url+'#product','name':name,'description':desc,'image':image,
+            'url':url,'brand':{'@type':'Brand','name':'Nexaly Planner'},'category':doc.meta('nexaly:category') or 'Digital planners',
+            'offers':offer}
 def metadata(source,url):
     doc=Document(source)
     heads=doc.find('head');titles=[e for e in doc.find('title') if heads and e['start'] < heads[0]['end']];h1=doc.find('h1')
@@ -180,6 +201,9 @@ def metadata(source,url):
         if published:article['datePublished']=published[:10]
         if modified:article['dateModified']=modified[:10]
         graph.append(article)
+    product_page=re.fullmatch(SITE+r'/planners/([^/]+)/',url)
+    if product_page and product_page.group(1) not in ('digital-planners','business-operating-systems') and not has_product_schema(doc):
+        graph.append(product_node(doc,url,source,plain(doc.inner(h1[0])),desc,org_id))
     if url==SITE+'/':
         graph.extend([
             {'@type':'WebSite','@id':SITE+'/#website','url':SITE+'/','name':'Nexaly Planner','publisher':{'@id':org_id}},

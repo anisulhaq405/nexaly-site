@@ -1926,7 +1926,12 @@ function buyProduct(){var p=products[curP];if(p&&p.buyUrl){window.open(p.buyUrl,
     '/planners/repairbench-os/':'https://buy.polar.sh/polar_cl_LDfhqo384rYgSE1QMxqnNVTvf9jqYVQqYfUiL4Yx0Ps',
     '/planners/sales-management-system/':'https://buy.polar.sh/polar_cl_Mceh5y8KTYDhF2t5A1mLySmps5evEe1BRIecN2aE0dz',
     '/planners/small-business-planner-2026-2028/':'https://buy.polar.sh/polar_cl_7WUb0TgGBCv1JRqUwYsiuJZfyKS8US7dKJrhW4DXoKF',
-    '/planners/vendorpulse-os/':'https://buy.polar.sh/polar_cl_MBJG9jLafpaZRIxWPco8gJKVNvcAyCwPJOBdI0eIqrG'
+    '/planners/vendorpulse-os/':'https://buy.polar.sh/polar_cl_MBJG9jLafpaZRIxWPco8gJKVNvcAyCwPJOBdI0eIqrG',
+    '/planners/owner-pay-and-draw-planner/':'https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx',
+    '/planners/client-capacity-and-revenue-planner/':'https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S',
+    '/planners/contribution-margin-and-product-mix-planner/':'https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7',
+    '/planners/accounts-receivable-risk-and-collections-os/':'https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9',
+    '/planners/saas-expense-audit-os/':'https://buy.polar.sh/polar_cl_SHwJL6VlylLLOwOm7iZmAqCH376qXTWr0DhJd3LMIZm'
   };
   var escHtml=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
   var modal=document.createElement('div');
