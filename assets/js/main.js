@@ -497,7 +497,7 @@ var posts = [
     "img": "/images/journal/cost-of-goods-sold-example-feature-20261118-v2.webp",
     "alt": "Retailer checking product stock and purchase records in a sunlit stockroom",
     "tag": "Planning Guides",
-    "date": "Nov 18, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/laundromat-business-plan/",
@@ -524,7 +524,7 @@ var posts = [
     "img": "/images/journal/operating-cash-flow-example-feature-20261118-v2.webp",
     "alt": "Business owner reviewing customer receipts and supplier payments beside a calendar",
     "tag": "Planning Guides",
-    "date": "Nov 18, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/owner-draw-cash-planning/",
@@ -754,11 +754,11 @@ var posts = [
   {
     "url": "/journal/bakery-business-plan/",
     "title": "Bakery Business Plan: Example, Costs & Break-Even",
-    "excerpt": "Build a bakery business plan with a practical outline, startup-cost checklist, batch and labor limits, waste-adjusted break-even and weekly cash examples.",
+    "excerpt": "Free bakery business plan outline with a filled example: startup costs, batch pricing, waste-adjusted break-even and weekly cash. Copy the sections into your plan.",
     "img": "/images/journal/bakery-business-plan-20261107.webp",
     "alt": "Bakery owner reviewing a paper batch sheet and calculator beside bread trays",
     "tag": "Planning Guides",
-    "date": "Updated Nov 16, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/consulting-business-plan/",
@@ -929,7 +929,7 @@ var posts = [
     "img": "/images/journal/farmers-market-business-plan-20261105.webp?v=bc74bb7a376e",
     "alt": "Produce vendor arranging vegetable crates at a morning farmers market",
     "tag": "Planning Guides",
-    "date": "Nov 5, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/landscape-business-plan/",
@@ -1069,7 +1069,7 @@ var posts = [
   {
     "tag": "Order Tracking",
     "title": "Small Business Order Tracking: Free Template and Worked Examples",
-    "date": "Updated Oct 30, 2026 · 5 min",
+    "date": "Updated Dec 9, 2026 · 5 min",
     "url": "/journal/track-small-business-orders/",
     "img": "/images/journal/track-small-business-orders-cover-20261015.webp",
     "alt": "Small business order tracker cover showing parcels, an order checklist and a packing workspace",
@@ -1613,7 +1613,7 @@ var posts = [
     "img": "/images/journal/adhd-planner-for-adults-20260915.jpg",
     "alt": "Adult using a short visual daily plan, capture inbox and focus timer under the heading ADHD Planner That Sticks",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/business-planner-weekly-review/",
@@ -1654,7 +1654,7 @@ var posts = [
   {
     "tag": "Small Business Software",
     "title": "The Best Offline Small Business Software in 2026 (No Subscription)",
-    "date": "Updated Oct 24, 2026 · 7 min",
+    "date": "Updated Dec 9, 2026 · 7 min",
     "url": "/journal/best-offline-small-business-software/",
     "img": "/images/products/repairbench-os/repairbench-os-owner-dashboard.jpg",
     "alt": "offline small business software dashboard showing revenue, gross profit and a job pipeline",
