@@ -403,6 +403,15 @@ def build(check=False, updated_on=None, updated_pages=()):
     else:robots+='\nSitemap: '+SITE+'/sitemap.xml\n'
     files['robots.txt']=robots
     files['assets/seo-pages.json']=json.dumps(sorted(public),indent=2)+'\n'
+    # Header search covers free planners and product guides too (loaded on demand by main.js).
+    search_index=[]
+    for u in sorted(public):
+        rel=u[len(SITE):]
+        kind='Free planner' if re.fullmatch(r'/tools/[^/]+/',rel) else 'Product guide' if re.fullmatch(r'/guides/[^/]+/',rel) else None
+        if not kind:continue
+        d=Document(files[rel.strip('/')+'/index.html']);img=d.meta('og:image') or '/images/og-default.jpg'
+        search_index.append({'title':plain(d.inner(d.find('h1')[0])),'desc':d.meta('description'),'url':rel,'img':img.removeprefix(SITE),'kind':kind})
+    files['assets/search-index.json']=json.dumps(search_index,ensure_ascii=False,separators=(',',':'))+'\n'
     ET.fromstring(files['sitemap.xml'])
     warnings=validate({p:s for p,s in files.items() if p.endswith('index.html')}, ROOT, Document, {'products':products,'posts':posts}, generated=True)
     changes=[p for p,s in files.items() if not (ROOT/p).exists() or (ROOT/p).read_text()!=s]
