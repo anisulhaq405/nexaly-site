@@ -31,7 +31,7 @@ assert (D(42-4)/120*100).quantize(D('.01'),rounding=ROUND_HALF_UP)==D('31.67')
 assert 2*3+2==8 and 2*(3+1)+2==10 and 10-7==3 and ((3+5)//6)*6==6 and 6*22==132
 # Publication date, established intent and image are retained; no sideways tables introduced.
 assert 'article:published_time" content="2026-09-29"' in s
-assert 'article:modified_time" content="2026-11-13"' in s
+assert 'article:modified_time" content="2026-12-09"' in s
 assert '<table' not in s[s.index('<article'):s.index('</article>')]
 assert 'how-much-inventory-start-boutique-20260929.webp' in s
 nodes=[json.loads(t)for t in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>',s,re.S)]

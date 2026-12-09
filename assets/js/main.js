@@ -461,7 +461,7 @@ var posts = [
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
-    "date": "Nov 27, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/business-plan-executive-summary-example/",
@@ -470,7 +470,7 @@ var posts = [
     "img": "/images/journal/business-plan-executive-summary-example-20261119.webp",
     "alt": "Business Plan Executive Summary Example: Write a Clear One-Page Case — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/business-plan-market-analysis/",
@@ -479,7 +479,7 @@ var posts = [
     "img": "/images/journal/business-plan-market-analysis-20261119.webp",
     "alt": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/business-plan-software-comparison/",
@@ -497,7 +497,7 @@ var posts = [
     "img": "/images/journal/catering-business-plan-20261119.webp",
     "alt": "Catering Business Plan: Event Costs, Deposits and Capacity Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 19, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/marketing-agency-business-plan/",
@@ -533,7 +533,7 @@ var posts = [
     "img": "/images/journal/laundromat-business-plan-feature-20261118-v2.webp",
     "alt": "Laundromat owner planning beside washing machines, a clipboard and tablet",
     "tag": "Planning Guides",
-    "date": "Nov 18, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/nonprofit-dashboard-example/",
@@ -605,7 +605,7 @@ var posts = [
     "img": "/images/journal/hr-automation-guide-20261117.webp",
     "alt": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 17, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/kpi-dashboard-guide/",
@@ -1352,7 +1352,7 @@ var posts = [
     "img": "/images/journal/how-much-inventory-start-boutique-20260929.webp",
     "alt": "Boutique owner planning an opening clothing assortment by size and purchase budget",
     "tag": "Planning Guides",
-    "date": "Updated Nov 13, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/how-to-track-consignment-inventory/",
