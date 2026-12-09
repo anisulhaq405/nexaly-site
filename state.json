@@ -1859,8 +1859,9 @@
     },
     "https://nexalyplanner.com/planners/calibratrack-os/|facebook": {
       "revision": "dec59af4d64fd06a7268acbd3a245a30a039578fbf2edf174bd19c4206dce557",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:36:08.796545+00:00"
+      "status": "published",
+      "postId": "1308942472292403_122123791029409632",
+      "publishedAt": "2026-12-09T17:36:19.114560+00:00"
     },
     "https://nexalyplanner.com/planners/calibratrack-os/|instagram": {
       "revision": "a34d13166918e4c981bd2bfbc4327dbfddee803a9f7abda358abb4bcd205c091",
