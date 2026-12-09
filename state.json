@@ -3229,8 +3229,9 @@
     },
     "https://nexalyplanner.com/journal/bakery-business-plan/|youtube": {
       "revision": "a761eb6da50a87b6ba24a96acf4f5ef9e2897095321e591a297cb41b078c9851",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T22:54:15.500903+00:00"
+      "status": "published",
+      "postId": "tgBONp_5ztY",
+      "publishedAt": "2026-12-09T22:54:19.307844+00:00"
     },
     "https://nexalyplanner.com/journal/consulting-business-plan/|facebook": {
       "revision": "227eaa65e746050c26ca62d80a4caacf36a6434d54e2cf6c4fd7f521339db535",
