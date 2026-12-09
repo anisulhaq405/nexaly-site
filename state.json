@@ -1794,8 +1794,9 @@
       "attemptedAt": "2026-10-27T09:51:11.948359+00:00"
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|facebook": {
-      "revision": "4c8d2ed59320250658124fc5b2aa7bcc7b969cecbc1cf90051720553d907d2c3",
-      "status": "baseline"
+      "revision": "a7537fd7ebab7a50b67081ba457c90618744fb13cc83deae15f60e3fe51a511a",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T17:35:18.716417+00:00"
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|instagram": {
       "revision": "4c8d2ed59320250658124fc5b2aa7bcc7b969cecbc1cf90051720553d907d2c3",
