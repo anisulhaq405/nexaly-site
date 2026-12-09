@@ -3228,10 +3228,9 @@
       "publishedAt": "2026-12-09T22:27:45.707397+00:00"
     },
     "https://nexalyplanner.com/journal/bakery-business-plan/|youtube": {
-      "revision": "80de80bf362a41b2746f7cf34caf4f206245712a0f7c01151e7ebb08e1484419",
-      "status": "published",
-      "postId": "DdT6h7V-q_M",
-      "publishedAt": "2026-11-25T07:54:50.242640+00:00"
+      "revision": "f8e064397befef9f6bc33a9308a07c8eefa14a2531f50bef7712ca023391ba99",
+      "status": "attempting",
+      "attemptedAt": "2026-12-09T22:27:47.382622+00:00"
     },
     "https://nexalyplanner.com/journal/consulting-business-plan/|facebook": {
       "revision": "227eaa65e746050c26ca62d80a4caacf36a6434d54e2cf6c4fd7f521339db535",
