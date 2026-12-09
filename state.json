@@ -1959,8 +1959,9 @@
     },
     "https://nexalyplanner.com/planners/content-marketing-planner/|pinterest": {
       "revision": "977f6648ebb71b94e11c259fa489c7383ac0d52b759a79c9a15f6751a6165445",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:38:27.130860+00:00"
+      "status": "published",
+      "postId": "1106196727264740690",
+      "publishedAt": "2026-12-09T17:38:30.792152+00:00"
     },
     "https://nexalyplanner.com/planners/content-marketing-planner/|youtube": {
       "revision": "ca0857232ffd23aa49fbd2b0384099d5c1f84f9e898ec8a7f13da9b20d3c3039",
