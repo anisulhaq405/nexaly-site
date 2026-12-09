@@ -141,6 +141,22 @@ def product_node(doc,url,source,name,desc,org_id):
     return {'@type':'Product','@id':url+'#product','name':name,'description':desc,'image':image,
             'url':url,'brand':{'@type':'Brand','name':'Nexaly Planner'},'category':doc.meta('nexaly:category') or 'Digital planners',
             'offers':offer}
+def has_faq_schema(doc):
+    """True when a hand-written JSON-LD block already contains a FAQPage."""
+    for element in doc.find('script',type='application/ld+json'):
+        if element['attrs'].get('id')=='nexaly-seo':continue
+        try:data=json.loads(doc.inner(element))
+        except ValueError:continue
+        nodes=data.get('@graph',[]) if isinstance(data,dict) and '@graph' in data else (data if isinstance(data,list) else [data])
+        if any(isinstance(node,dict) and node.get('@type')=='FAQPage' for node in nodes):return True
+    return False
+def product_faq(source):
+    """FAQPage entries built only from the visible product-page question block."""
+    block=re.search(r'<div class="pd-faq">(.*?)</div>',source,re.S)
+    if not block:return []
+    pairs=re.findall(r'<details>\s*<summary>(.*?)</summary>(.*?)</details>',block.group(1),re.S)
+    clean=lambda x:' '.join(plain(x).split())
+    return [{'@type':'Question','name':clean(q),'acceptedAnswer':{'@type':'Answer','text':clean(a)}} for q,a in pairs if clean(q) and clean(a)]
 def metadata(source,url):
     doc=Document(source)
     heads=doc.find('head');titles=[e for e in doc.find('title') if heads and e['start'] < heads[0]['end']];h1=doc.find('h1')
@@ -204,10 +220,13 @@ def metadata(source,url):
     product_page=re.fullmatch(SITE+r'/planners/([^/]+)/',url)
     if product_page and product_page.group(1) not in ('digital-planners','business-operating-systems') and not has_product_schema(doc):
         graph.append(product_node(doc,url,source,plain(doc.inner(h1[0])),desc,org_id))
+    if product_page and not has_faq_schema(doc):
+        faq=product_faq(source)
+        if faq:graph.append({'@type':'FAQPage','@id':url+'#faq','mainEntity':faq})
     if url==SITE+'/':
         graph.extend([
-            {'@type':'WebSite','@id':SITE+'/#website','url':SITE+'/','name':'Nexaly Planner','publisher':{'@id':org_id}},
-            {'@type':'Organization','@id':org_id,'name':'Nexaly Planner','url':SITE+'/','logo':{'@type':'ImageObject','url':SITE+'/assets/img/logo-mark.png'},'sameAs':['https://www.instagram.com/nexalyplanner/','https://www.facebook.com/NexalyPlanner','https://www.tiktok.com/@nexalyplanner1','https://www.pinterest.com/NexalyPlanner/','https://x.com/Nexalyplanner','https://www.youtube.com/@NexalyPlanner']}
+            {'@type':'WebSite','@id':SITE+'/#website','url':SITE+'/','name':'Nexaly Planner','alternateName':['NexalyPlanner','Nexaly'],'publisher':{'@id':org_id}},
+            {'@type':'Organization','@id':org_id,'name':'Nexaly Planner','alternateName':['NexalyPlanner','Nexaly'],'url':SITE+'/','logo':{'@type':'ImageObject','url':SITE+'/assets/img/logo-mark.png'},'sameAs':['https://www.instagram.com/nexalyplanner/','https://www.facebook.com/NexalyPlanner','https://www.tiktok.com/@nexalyplanner1','https://www.pinterest.com/NexalyPlanner/','https://x.com/Nexalyplanner','https://www.youtube.com/@NexalyPlanner']}
         ])
     if url==SITE+'/refund/':
         # Google's organization-level Option B links to the actual policy.
