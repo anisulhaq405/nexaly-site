@@ -356,6 +356,33 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/2026-monthly-planner-free-layouts/",
+    "title": "2026 Monthly Planner: Free Layouts and Where to Get One",
+    "excerpt": "Find a 2026 monthly planner layout, compare free and paid formats, and learn how to set up a realistic month with a worked example.",
+    "img": "/images/journal/2026-monthly-planner-free-layouts-20260918.jpg",
+    "alt": "Open 2026 monthly planner showing a dated calendar grid, priorities, deadlines, and notes on a desk",
+    "tag": "Planning Guides",
+    "date": "Updated Dec 9, 2026"
+  },
+  {
+    "url": "/journal/monthly-planner-2027/",
+    "title": "2027 Monthly Planner: Free Printable PDF with US Holidays",
+    "excerpt": "Free 2027 monthly planner PDF: 12 dated Sunday-first months, a year-at-a-glance page and US federal holidays marked. Includes key 2027 dates and a worked January setup.",
+    "img": "/images/journal/monthly-planner-2027-20261209.jpg",
+    "alt": "2027 year-at-a-glance page from the free monthly planner PDF with US federal holidays shaded",
+    "tag": "Planning Guides",
+    "date": "Dec 9, 2026"
+  },
+  {
+    "url": "/journal/weekly-planner-2027/",
+    "title": "2027 Weekly Planner: Free Printable PDF, All 53 Weeks Dated",
+    "excerpt": "Free 2027 weekly planner PDF with 53 dated Sunday-to-Saturday weeks, top-3 outcomes, carry-forward and review boxes, and US federal holidays printed on their dates.",
+    "img": "/images/journal/weekly-planner-2027-20261209.jpg",
+    "alt": "Dated week from the free 2027 weekly planner PDF with seven day columns, top outcomes and review boxes",
+    "tag": "Planning Guides",
+    "date": "Dec 9, 2026"
+  },
+  {
     "url": "/journal/personal-mission-statement-examples/",
     "title": "Personal Mission Statement Examples for Work and Life",
     "excerpt": "Write a personal mission statement using three practical examples, a short drafting exercise and a weekly test.",
@@ -1481,15 +1508,6 @@ var posts = [
     "date": "Updated Nov 10, 2026"
   },
   {
-    "url": "/journal/2026-monthly-planner-free-layouts/",
-    "title": "2026 Monthly Planner: Free Layouts and Where to Get One",
-    "excerpt": "Find a 2026 monthly planner layout, compare free and paid formats, and learn how to set up a realistic month with a worked example.",
-    "img": "/images/journal/2026-monthly-planner-free-layouts-20260918.jpg",
-    "alt": "Open 2026 monthly planner showing a dated calendar grid, priorities, deadlines, and notes on a desk",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
     "url": "/journal/best-2026-planners-digital-printable-options/",
     "title": "2026 Planner Formats: Digital, Printable or Paper?",
     "excerpt": "Compare paper, printable PDF, annotated PDF and browser planner formats for 2026. Use a one-week test to check editing, offline access and backups.",
@@ -1514,7 +1532,7 @@ var posts = [
     "img": "/images/journal/monthly-planner-2026-best-layouts-20260918.jpg",
     "alt": "Open monthly planner 2026 showing a calendar grid, priorities, and notes for a realistic March planning example",
     "tag": "Planning Guides",
-    "date": "Updated Oct 24, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/planner-2026-what-to-look-for/",
@@ -1541,7 +1559,7 @@ var posts = [
     "img": "/images/journal/weekly-planner-2026-free-templates-20260918.jpg",
     "alt": "Open 2026 weekly planner showing priorities, appointments, daily tasks, and a short weekly review",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/a5-planner-sizes-layouts-digital-options/",
