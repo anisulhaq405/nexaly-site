@@ -1901,8 +1901,9 @@
     },
     "https://nexalyplanner.com/planners/caregiver-planner-aging-parents/|youtube": {
       "revision": "d9bf21c89f21fb155aa593e7b492559b68aa34d9440d2db785257cb0b6c60bd3",
-      "status": "attempting",
-      "attemptedAt": "2026-12-09T17:37:41.585914+00:00"
+      "status": "published",
+      "postId": "5EEAdn4boqE",
+      "publishedAt": "2026-12-09T17:37:46.817640+00:00"
     },
     "https://nexalyplanner.com/planners/cashflow-13-os/|facebook": {
       "revision": "7dda643bce207c4cfc792a3f85d83969d174bb259e86944103eca1173d2c0ea3",
