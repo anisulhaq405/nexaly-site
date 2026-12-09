@@ -1361,7 +1361,7 @@ var posts = [
     "img": "/images/journal/how-to-track-consignment-inventory-20260929.webp",
     "alt": "Tagged consignment items and owner records prepared for a payout review",
     "tag": "Planning Guides",
-    "date": "Updated Nov 4, 2026"
+    "date": "Updated Dec 9, 2026"
   },
   {
     "url": "/journal/cash-flow-forecast-template-example/",
@@ -1785,6 +1785,15 @@ var posts = [
     "alt": "A solo business owner at a laptop with conceptual AI panels for research, writing, support and business records",
     "tag": "Planning Guides",
     "date": "Updated Nov 5, 2026"
+  },
+  {
+    "url": "/journal/consignment-software-small-shops/",
+    "title": "Consignment Software for Small Shops: What to Compare in 2026",
+    "excerpt": "Compare consignment software for small resale shops: spreadsheets, offline apps, cloud systems and POS add-ons, plus the features that prevent payout disputes and a 5-step test.",
+    "img": "/images/journal/consignment-software-small-shops-20261209.jpg",
+    "alt": "Resale boutique counter with a tablet showing ownership-aware consignment inventory",
+    "tag": "Planning Guides",
+    "date": "Dec 9, 2026"
   }
 ];
 var heartSvg = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.6-9.3-8.4C1 9.5 2.4 6 5.6 6c1.9 0 3.2 1.1 4.4 2.6C11.2 7.1 12.5 6 14.4 6c3.2 0 4.6 3.5 2.9 6.6C19 16.4 12 21 12 21z"/></svg>';
