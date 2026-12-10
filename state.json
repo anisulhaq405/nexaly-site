@@ -3174,10 +3174,9 @@
       "publishedAt": "2026-12-10T18:21:24.395366+00:00"
     },
     "https://nexalyplanner.com/journal/security-business-plan/|pinterest": {
-      "revision": "d2d20177aa0fc3c87848725f4313f99aeda9d5211cb2168a4cc12fd42ab7c7a7",
-      "status": "published",
-      "postId": "1106196727262029445",
-      "publishedAt": "2026-11-06T06:10:05.029564+00:00"
+      "revision": "d28d3ca160b3b7dcd4ffb0cdede21a52e247274248d07135dbfcc14268b87f3b",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:21:26.188487+00:00"
     },
     "https://nexalyplanner.com/journal/security-business-plan/|youtube": {
       "revision": "d2d20177aa0fc3c87848725f4313f99aeda9d5211cb2168a4cc12fd42ab7c7a7",
