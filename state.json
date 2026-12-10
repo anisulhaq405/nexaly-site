@@ -3582,10 +3582,9 @@
       "publishedAt": "2026-12-10T18:42:02.826956+00:00"
     },
     "https://nexalyplanner.com/journal/email-marketing-automation/|pinterest": {
-      "revision": "7bd8c12a0d5318864432bab80548b25f6b6477d4ca49d2011c49a9da7e9b4aa3",
-      "status": "published",
-      "postId": "1106196727262539475",
-      "publishedAt": "2026-11-12T12:02:58.194293+00:00"
+      "revision": "065ba519d6028231d94f1153e9ad2a00665c8ebc12ed9ed42923610f17c9dec8",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:42:04.717471+00:00"
     },
     "https://nexalyplanner.com/journal/email-marketing-automation/|youtube": {
       "revision": "7bd8c12a0d5318864432bab80548b25f6b6477d4ca49d2011c49a9da7e9b4aa3",
