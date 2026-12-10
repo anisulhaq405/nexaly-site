@@ -4603,8 +4603,9 @@
     },
     "https://nexalyplanner.com/journal/monthly-planner-2027/|instagram": {
       "revision": "e818e43e9f12c136fd001f7bc5af9dbe87451e90efcc9b06a9d8cbf093b5ae26",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T06:28:20.685902+00:00"
+      "status": "published",
+      "postId": "18135747725489702",
+      "publishedAt": "2026-12-10T06:28:38.059317+00:00"
     },
     "https://nexalyplanner.com/journal/monthly-planner-2027/|pinterest": {
       "revision": "375669dfd4bf841823dc3ccabfaf5f0122c1a43f5d6948da742220a88710a247",
