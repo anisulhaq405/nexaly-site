@@ -3851,8 +3851,9 @@
     },
     "https://nexalyplanner.com/journal/crm-dashboard-example/|pinterest": {
       "revision": "45a2e824ff19e263d008b02b49575c6dfecaff762d2f00afea8f9ba0fd916acc",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:40:04.731846+00:00"
+      "status": "published",
+      "postId": "1106196727264821100",
+      "publishedAt": "2026-12-10T18:40:08.787725+00:00"
     },
     "https://nexalyplanner.com/journal/crm-dashboard-example/|youtube": {
       "revision": "cea8843a44041dd613ea6391f4b9825b10031761807a5365201f7a293fd33196",
