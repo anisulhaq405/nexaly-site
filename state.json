@@ -3838,10 +3838,9 @@
       "publishedAt": "2026-12-09T22:55:48.947109+00:00"
     },
     "https://nexalyplanner.com/journal/crm-dashboard-example/|facebook": {
-      "revision": "cea8843a44041dd613ea6391f4b9825b10031761807a5365201f7a293fd33196",
-      "status": "published",
-      "postId": "1308942472292403_122121585645409632",
-      "publishedAt": "2026-11-25T08:00:42.621200+00:00"
+      "revision": "ae1beaca074a040beb59768342b0e399ff7f289ffb72295dcf51216efdf8a3f8",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:15:58.186838+00:00"
     },
     "https://nexalyplanner.com/journal/crm-dashboard-example/|instagram": {
       "revision": "cea8843a44041dd613ea6391f4b9825b10031761807a5365201f7a293fd33196",
