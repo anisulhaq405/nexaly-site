@@ -2040,7 +2040,7 @@
     },
     "https://nexalyplanner.com/planners/renewguard-os/|facebook": {
       "revision": "1f1c549cb877c6b248b1df1258690bbf697de99f15f814496adfd4802234bb6a",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-10T18:51:51.761845+00:00"
     },
     "https://nexalyplanner.com/planners/renewguard-os/|instagram": {
