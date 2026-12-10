@@ -3385,8 +3385,9 @@
     },
     "https://nexalyplanner.com/journal/ai-content-tool-comparison/|instagram": {
       "revision": "b82312be6f40d150e720d0e27e3321af82de37b15fc6e4673d5fbbffeb4ed70c",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:34:32.757339+00:00"
+      "status": "published",
+      "postId": "18150300526600079",
+      "publishedAt": "2026-12-10T18:34:43.522342+00:00"
     },
     "https://nexalyplanner.com/journal/ai-content-tool-comparison/|pinterest": {
       "revision": "80edb332639bf894dd210a71328b6bd2447d11274309388c3b7c702150a51a0a",
