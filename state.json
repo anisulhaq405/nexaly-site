@@ -3103,8 +3103,9 @@
     },
     "https://nexalyplanner.com/journal/farm-business-plan/|pinterest": {
       "revision": "b051796ba33d5ff53f47ed852c8bec9a70d41c0d864dd7c5a3af89c7290c7aae",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:17:42.479909+00:00"
+      "status": "published",
+      "postId": "1106196727264819482",
+      "publishedAt": "2026-12-10T18:17:45.390106+00:00"
     },
     "https://nexalyplanner.com/journal/farm-business-plan/|youtube": {
       "revision": "bc6424f255664c90172871c5aa2cb782c2101b0b31248121b4c05b1120cf0d6b",
