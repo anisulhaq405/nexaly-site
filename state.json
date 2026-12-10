@@ -2092,7 +2092,7 @@
     },
     "https://nexalyplanner.com/planners/repairbench-os/|pinterest": {
       "revision": "39e4ae7dfe36e75eac22c920d74bcc5168677724ba6e4f582ad3eb7ba636083d",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-10T18:52:30.634594+00:00"
     },
     "https://nexalyplanner.com/planners/repairbench-os/|youtube": {
