@@ -3553,8 +3553,9 @@
     },
     "https://nexalyplanner.com/journal/customer-service-automation/|instagram": {
       "revision": "c752d27cb430e6154366a3b7b92d8a6a66e31143ebb5d9be9d1c26717baf8e5f",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:40:49.598466+00:00"
+      "status": "published",
+      "postId": "18081312116777124",
+      "publishedAt": "2026-12-10T18:41:01.304966+00:00"
     },
     "https://nexalyplanner.com/journal/customer-service-automation/|pinterest": {
       "revision": "9d07ad3bcdf9da1628623d1dd49919fbe2864bc7216dfb61db4871e1bbbd5f34",
