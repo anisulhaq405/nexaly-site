@@ -4626,10 +4626,9 @@
       "publishedAt": "2026-12-10T18:23:03.238908+00:00"
     },
     "https://nexalyplanner.com/journal/weekly-planner-2027/|instagram": {
-      "revision": "bb28aa6f8c38e147c477aae0996145bba052a4e5f63ee9452180f3912d58440c",
-      "status": "published",
-      "postId": "18123193226050427",
-      "publishedAt": "2026-12-10T06:29:24.297922+00:00"
+      "revision": "b7a42e70427fe978a2ef9225ffc2cb163288712b84ed4da1a27a419312da0cea",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:23:04.812438+00:00"
     },
     "https://nexalyplanner.com/journal/weekly-planner-2027/|pinterest": {
       "revision": "bb28aa6f8c38e147c477aae0996145bba052a4e5f63ee9452180f3912d58440c",
