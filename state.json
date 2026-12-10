@@ -3330,10 +3330,9 @@
       "publishedAt": "2026-11-07T06:59:45.226604+00:00"
     },
     "https://nexalyplanner.com/journal/spa-business-plan/|facebook": {
-      "revision": "88f31ae9777c932b3521684d9528f2c586436a846942e4a8d03ff7956e2559cf",
-      "status": "published",
-      "postId": "1308942472292403_122119668813409632",
-      "publishedAt": "2026-11-12T12:08:49.767919+00:00"
+      "revision": "8fc545c02ccd16dbfda82c407fdaf0c930584a50500bd79b71956bedbf6adcd1",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:21:59.145263+00:00"
     },
     "https://nexalyplanner.com/journal/spa-business-plan/|instagram": {
       "revision": "88f31ae9777c932b3521684d9528f2c586436a846942e4a8d03ff7956e2559cf",
