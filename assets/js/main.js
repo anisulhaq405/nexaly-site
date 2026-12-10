@@ -565,11 +565,11 @@ var posts = [
   {
     "url": "/journal/small-business-financial-statements/",
     "title": "Small Business Financial Statements: Three Reports, One Worked Example",
-    "excerpt": "Understand the income statement, balance sheet and cash-flow statement with a reconciled small-business example and links to free working templates.",
+    "excerpt": "A small business financial statement example with a sample income statement, balance sheet and cash flow statement that reconcile, plus free templates to copy.",
     "img": "/images/journal/small-business-financial-statements-feature-20261118-v2.webp",
     "alt": "Small-business owner reviewing financial reports beside a laptop at a warm studio desk",
     "tag": "Planning Guides",
-    "date": "Updated Nov 27, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/crm-dashboard-example/",
@@ -772,11 +772,11 @@ var posts = [
   {
     "url": "/journal/workflow-automation-guide/",
     "title": "Workflow Automation Guide: Build and Test Your First Process",
-    "excerpt": "Define a trigger, owner and exception path, calculate realistic time released, and test duplicate events before rolling out a small-business workflow.",
+    "excerpt": "Plan workflow automation step by step: choose the process, write the trigger and owner, test failures and automate a plan review process with a worked example.",
     "img": "/images/journal/workflow-automation-guide-20261111.webp",
     "alt": "Workflow Automation Guide: Build and Test Your First Process — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 11, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/bakery-business-plan/",
@@ -1077,21 +1077,21 @@ var posts = [
   },
   {
     "tag": "Attendance Tracker",
-    "title": "Free Homeschool Attendance Sheet and Daily Tracker",
-    "date": "Updated Nov 14, 2026 · 5 min",
+    "title": "Free Homeschool Attendance Tracker and Printable Sheet",
+    "date": "Updated Dec 10, 2026 · 5 min",
     "url": "/journal/homeschool-attendance-tracker/",
     "img": "/images/journal/homeschool-attendance-tracker-cover-20261015.webp",
     "alt": "Homeschool attendance tracker cover with a calendar, learning books and an attendance notebook",
-    "excerpt": "Keep homeschool attendance records accurate by learner, date and activity. Compare daily sheets with session logs, review corrections and keep a recoverable archive."
+    "excerpt": "Free homeschool attendance tracker with a printable sheet and Excel log. Record each child by date, count days toward your target and keep records ready to share."
   },
   {
     "tag": "Student Planner",
     "title": "College Assignment Tracker: Free Excel and Google Sheets Template",
-    "date": "Updated Nov 11, 2026 · 5 min",
+    "date": "Updated Dec 10, 2026 · 5 min",
     "url": "/journal/college-assignment-tracker/",
     "img": "/images/journal/college-assignment-tracker-cover-20261015.webp",
     "alt": "College assignment tracker cover showing a study desk, assignment list and deadline calendar",
-    "excerpt": "Download a college assignment tracker for Excel or Google Sheets. Check due dates, remaining hours, sorting and the differences between workbook and custom formulas."
+    "excerpt": "Free college assignment tracker for Excel or Google Sheets, plus how to create your own in 5 steps and turn upcoming assignments into a weekly timeline."
   },
   {
     "tag": "Order Tracking",
@@ -1213,20 +1213,20 @@ var posts = [
   {
     "url": "/journal/track-partial-shipments-backorders/",
     "title": "How to Track Partial Shipments and Backorders",
-    "excerpt": "Track each parcel against one order line. Reconcile corrected dispatches, cancellations and outstanding units with copyable worked examples.",
+    "excerpt": "Track partial shipments and backorders by order line. See what each backorder status means, worked parcel examples and a customer message for split orders.",
     "img": "/images/journal/track-partial-shipments-backorders-20261011.webp?release=4d0cb492",
     "alt": "Packing desk with blue mugs in an outgoing parcel and additional mugs on a shelf for a later shipment.",
     "tag": "Order Tracking",
-    "date": "Updated Nov 2, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/release-reserved-stock-cancelled-orders/",
     "title": "How to Release Reserved Stock After an Order Cancellation",
-    "excerpt": "Release only confirmed unshipped reservations. Work stock and partial-cancellation examples without duplicating releases, returns or refunds.",
+    "excerpt": "When an order is cancelled, release only confirmed unshipped units back to stock. Step-by-step checks and worked full and partial cancellation examples.",
     "img": "/images/journal/release-reserved-stock-cancelled-orders-20261011.webp",
     "alt": "Stockroom with a usable blue mug returning to a shelf and a chipped mug kept separately for inspection.",
     "tag": "Order Tracking",
-    "date": "Updated Nov 2, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/batch-lot-traceability-log/",
@@ -1240,11 +1240,11 @@ var posts = [
   {
     "url": "/journal/equipment-calibration-log/",
     "title": "Equipment Calibration Log: Template, Due Dates and Review",
-    "excerpt": "Use an equipment calibration log to link instrument IDs, certificates, due dates and review decisions. Includes mismatch, replacement and out-of-tolerance examples.",
+    "excerpt": "Free equipment calibration log template with a scale calibration log sheet, due-date rules, certificate checks and out-of-tolerance examples.",
     "img": "/images/journal/equipment-calibration-log-20261003.webp",
     "alt": "Metrology bench with a caliper, micrometer, gauge blocks and calibration record clipboard.",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/rental-equipment-maintenance-log/",
@@ -1573,11 +1573,11 @@ var posts = [
   {
     "url": "/journal/daily-digital-planner/",
     "title": "Daily Digital Planner: How It Works and Setup Guide",
-    "excerpt": "Learn what a daily digital planner is, compare PDF, offline HTML, and cloud options, then set one up and back it up securely every day.",
+    "excerpt": "What a daily digital planner is, how PDF, offline and cloud planners compare, and a worked example day you can copy. Includes backup tips and a paper option.",
     "img": "/images/journal/daily-digital-planner-20260918.jpg",
     "alt": "Open daily digital planner showing priorities, time blocks, notes, and a completed day",
     "tag": "Planning Guides",
-    "date": "Updated Oct 24, 2026"
+    "date": "Updated Dec 10, 2026"
   },
   {
     "url": "/journal/daily-planner-complete-guide/",
