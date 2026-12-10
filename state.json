@@ -4585,8 +4585,9 @@
     },
     "https://nexalyplanner.com/guides/owner-pay-and-draw-planner/|pinterest": {
       "revision": "32865294dd02c9ffcacab795312c8edd7fc1e6413d57ec2ce2f218282bff3581",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T06:27:05.668988+00:00"
+      "status": "published",
+      "postId": "1106196727264780967",
+      "publishedAt": "2026-12-10T06:27:08.964538+00:00"
     },
     "https://nexalyplanner.com/guides/owner-pay-and-draw-planner/|youtube": {
       "revision": "f7264bca1f25711a87916049f18a59de0ae98a77bd2366bb3bcf861b48b23c3e",
