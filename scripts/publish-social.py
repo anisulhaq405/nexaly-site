@@ -46,7 +46,9 @@ def run():
     if not webhook:
         print('Social delivery disabled: configure MAKE_NEXALY_SOCIAL_WEBHOOK_URL.')
         return
-    destinations = os.environ.get('SOCIAL_DESTINATIONS', 'facebook,instagram,pinterest,youtube').split(',')
+    destinations = os.environ.get('SOCIAL_DESTINATIONS', 'facebook,instagram,pinterest').split(',')
+    # YouTube is published separately (long videos + Shorts per topic), so site auto-posts skip it.
+    destinations = [d for d in destinations if d and d != 'youtube']
     if not set(destinations) <= {'facebook', 'instagram', 'pinterest', 'youtube'}:
         raise ValueError('Unsupported destination; configure it only after a successful publishing test.')
     feed = feed_module.build_feed()
