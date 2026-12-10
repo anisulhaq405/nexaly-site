@@ -3409,8 +3409,9 @@
     },
     "https://nexalyplanner.com/journal/ai-marketing-workflow-examples/|instagram": {
       "revision": "d203ebc41042be854d86c18f3a63d268fba9fed8d45f82e06bdf057aa0438a09",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:35:01.635450+00:00"
+      "status": "published",
+      "postId": "18105887948405165",
+      "publishedAt": "2026-12-10T18:35:14.100924+00:00"
     },
     "https://nexalyplanner.com/journal/ai-marketing-workflow-examples/|pinterest": {
       "revision": "63a2da475348811084376394acd29720a50bc95057776cf0a47873fdd025255f",
