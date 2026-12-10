@@ -3499,8 +3499,9 @@
     },
     "https://nexalyplanner.com/journal/crm-automation-guide/|facebook": {
       "revision": "e7bc34a945c725803ebb8246754b96b8926323e9bc26fca977c53ca9417e29a1",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:39:13.913015+00:00"
+      "status": "published",
+      "postId": "1308942472292403_122124054813409632",
+      "publishedAt": "2026-12-10T18:39:20.959970+00:00"
     },
     "https://nexalyplanner.com/journal/crm-automation-guide/|instagram": {
       "revision": "42689fcc274b4637ed37e577880d176eeb2519d031cb17cd2246041e2c288b54",
