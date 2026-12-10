@@ -3378,10 +3378,9 @@
       "publishedAt": "2026-11-14T05:23:27.265605+00:00"
     },
     "https://nexalyplanner.com/journal/ai-content-tool-comparison/|facebook": {
-      "revision": "80edb332639bf894dd210a71328b6bd2447d11274309388c3b7c702150a51a0a",
-      "status": "published",
-      "postId": "1308942472292403_122119664913409632",
-      "publishedAt": "2026-11-12T11:54:39.460258+00:00"
+      "revision": "b82312be6f40d150e720d0e27e3321af82de37b15fc6e4673d5fbbffeb4ed70c",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:34:23.571720+00:00"
     },
     "https://nexalyplanner.com/journal/ai-content-tool-comparison/|instagram": {
       "revision": "80edb332639bf894dd210a71328b6bd2447d11274309388c3b7c702150a51a0a",
