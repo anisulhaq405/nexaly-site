@@ -323,8 +323,9 @@
       "attemptedAt": "2026-10-07T11:02:45.440653+00:00"
     },
     "https://nexalyplanner.com/guides/rentflow-os/|facebook": {
-      "revision": "a6fd2052af4d68ae1032f4c5a83085a9ca0c205db20f028e286288903f27d2b8",
-      "status": "baseline"
+      "revision": "ad7f2df02e11c0fcd7be3d20fd8e6b861fc500399ce124e4b935d20744c10425",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:49:54.312650+00:00"
     },
     "https://nexalyplanner.com/guides/rentflow-os/|instagram": {
       "revision": "a6fd2052af4d68ae1032f4c5a83085a9ca0c205db20f028e286288903f27d2b8",
