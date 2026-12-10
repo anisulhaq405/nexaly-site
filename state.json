@@ -334,7 +334,7 @@
     },
     "https://nexalyplanner.com/guides/rentflow-os/|pinterest": {
       "revision": "ad7f2df02e11c0fcd7be3d20fd8e6b861fc500399ce124e4b935d20744c10425",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-10T18:50:03.029216+00:00"
     },
     "https://nexalyplanner.com/guides/rentflow-os/|youtube": {
