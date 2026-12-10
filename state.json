@@ -400,7 +400,7 @@
     },
     "https://nexalyplanner.com/guides/vendorpulse-os/|instagram": {
       "revision": "8e95a977ac94803442228f5c67951e4219973c810c09df642387ea42ecffee28",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-10T18:50:13.767758+00:00"
     },
     "https://nexalyplanner.com/guides/vendorpulse-os/|pinterest": {
