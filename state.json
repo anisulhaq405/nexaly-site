@@ -404,8 +404,9 @@
       "attemptedAt": "2026-12-10T18:50:13.767758+00:00"
     },
     "https://nexalyplanner.com/guides/vendorpulse-os/|pinterest": {
-      "revision": "96f8480fd410c319caaf9093ab210049b21408aadf22f93543d56d5674889a69",
-      "status": "baseline"
+      "revision": "8e95a977ac94803442228f5c67951e4219973c810c09df642387ea42ecffee28",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:50:17.513295+00:00"
     },
     "https://nexalyplanner.com/guides/vendorpulse-os/|youtube": {
       "revision": "96f8480fd410c319caaf9093ab210049b21408aadf22f93543d56d5674889a69",
