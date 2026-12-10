@@ -367,7 +367,7 @@ var posts = [
   {
     "url": "/journal/monthly-planner-2027/",
     "title": "2027 Monthly Planner: Free Printable PDF with US Holidays",
-    "excerpt": "Free 2027 monthly planner PDF: 12 dated Sunday-first months, a year-at-a-glance page and US federal holidays marked. Includes key 2027 dates and a worked January setup.",
+    "excerpt": "Free 2027 monthly planner PDF: 12 dated Sunday-first months, a year-at-a-glance page and US federal holidays marked, plus a worked January setup.",
     "img": "/images/journal/monthly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 monthly planner cover showing a dated January 2027 page with New Year's Day and MLK Jr. Day marked, beside mini calendars for February to December with US federal holidays shaded",
     "tag": "Planning Guides",
@@ -376,7 +376,7 @@ var posts = [
   {
     "url": "/journal/weekly-planner-2027/",
     "title": "2027 Weekly Planner: Free Printable PDF, All 53 Weeks Dated",
-    "excerpt": "Free 2027 weekly planner PDF with 53 dated Sunday-to-Saturday weeks, top-3 outcomes, carry-forward and review boxes, and US federal holidays printed on their dates.",
+    "excerpt": "Free 2027 weekly planner PDF with 53 dated Sunday-to-Saturday weeks, top-3 outcomes, carry-forward and review boxes, and US federal holidays.",
     "img": "/images/journal/weekly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 weekly planner cover showing the dated week of January 3 to 9, 2027 with time blocks, top 3 outcomes and a 53-week strip with holiday weeks marked",
     "tag": "Planning Guides",
@@ -574,7 +574,7 @@ var posts = [
   {
     "url": "/journal/crm-dashboard-example/",
     "title": "CRM Dashboard Example: Pipeline, Win Rate and Delivery Capacity",
-    "excerpt": "Build a CRM dashboard that separates open pipeline from closed-cohort win rate, labels assumed probabilities and checks onboarding capacity before promising delivery.",
+    "excerpt": "Build a CRM dashboard that separates open pipeline from closed win rate, labels assumed probabilities and checks onboarding capacity before you promise.",
     "img": "/images/journal/crm-dashboard-example-20261117.webp",
     "alt": "CRM Dashboard Example: Pipeline, Win Rate and Delivery Capacity — conceptual planning scene",
     "tag": "Planning Guides",
@@ -583,7 +583,7 @@ var posts = [
   {
     "url": "/journal/dashboard-design-guide/",
     "title": "Dashboard Design Guide: Clear Metrics, Charts and Action Labels",
-    "excerpt": "Design a readable dashboard with visible units, filters, accessible status labels and correctly aggregated rates. Includes an original weighted-percentage example.",
+    "excerpt": "Design a readable dashboard with visible units, filters, accessible status labels and correctly averaged rates. Includes a weighted-percentage example.",
     "img": "/images/journal/dashboard-design-guide-20261117.webp",
     "alt": "Dashboard Design Guide: Clear Metrics, Charts and Action Labels — conceptual planning scene",
     "tag": "Planning Guides",
@@ -592,7 +592,7 @@ var posts = [
   {
     "url": "/journal/executive-kpi-dashboard/",
     "title": "Executive KPI Dashboard: Cash, Capacity and Owner Decisions",
-    "excerpt": "Create an executive KPI report that connects money, service and capacity exceptions to accountable decisions. Includes original cash and contribution boundaries.",
+    "excerpt": "Create an executive KPI report that links cash, service and capacity exceptions to clear owners and decisions. Includes worked cash and margin examples.",
     "img": "/images/journal/executive-kpi-dashboard-20261117.webp",
     "alt": "Executive KPI Dashboard: Cash, Capacity and Owner Decisions — conceptual planning scene",
     "tag": "Planning Guides",
@@ -601,7 +601,7 @@ var posts = [
   {
     "url": "/journal/hr-automation-guide/",
     "title": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions",
-    "excerpt": "Design a bounded HR administration workflow with approval ownership, duplicate controls, readiness measures and a fictional effort model that includes exceptions.",
+    "excerpt": "Design an HR admin workflow with approval owners, duplicate checks, readiness measures and a worked effort model that includes exceptions.",
     "img": "/images/journal/hr-automation-guide-20261117.webp",
     "alt": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions — conceptual planning scene",
     "tag": "Planning Guides",
@@ -619,7 +619,7 @@ var posts = [
   {
     "url": "/journal/marketing-dashboard-example/",
     "title": "Marketing Dashboard Example: Leads, Acquisition Cost and Contribution",
-    "excerpt": "Use a marketing dashboard that separates session and customer scopes, measures a defined acquisition cohort and reconciles spend, refunds and direct contribution.",
+    "excerpt": "Build a marketing dashboard that measures leads, acquisition cost and contribution for a defined customer cohort, and reconciles spend and refunds.",
     "img": "/images/journal/marketing-dashboard-example-20261117.webp",
     "alt": "Marketing Dashboard Example: Leads, Acquisition Cost and Contribution — conceptual planning scene",
     "tag": "Planning Guides",
@@ -628,7 +628,7 @@ var posts = [
   {
     "url": "/journal/power-bi-dashboard-examples/",
     "title": "Power BI Dashboard Examples: Models, Totals and Review Tests",
-    "excerpt": "Plan Power BI reporting examples with the right record grain, a sales reconciliation, refresh evidence and permission checks. Distinguish service dashboards from reports.",
+    "excerpt": "Plan Power BI dashboard examples with the right record grain, a sales reconciliation, refresh checks and permissions. Learn dashboards vs reports.",
     "img": "/images/journal/power-bi-dashboard-examples-20261117.webp",
     "alt": "Power BI Dashboard Examples: Models, Totals and Review Tests — conceptual planning scene",
     "tag": "Planning Guides",
@@ -781,7 +781,7 @@ var posts = [
   {
     "url": "/journal/bakery-business-plan/",
     "title": "Bakery Business Plan: Example, Costs & Break-Even",
-    "excerpt": "Free bakery business plan outline with a filled example: startup costs, batch pricing, waste-adjusted break-even and weekly cash. Copy the sections into your plan.",
+    "excerpt": "Free bakery business plan outline with a filled example: startup costs, batch pricing, waste-adjusted break-even and weekly cash. Copy it into your plan.",
     "img": "/images/journal/bakery-business-plan-20261107.webp",
     "alt": "Bakery owner reviewing a paper batch sheet and calculator beside bread trays",
     "tag": "Planning Guides",
@@ -790,7 +790,7 @@ var posts = [
   {
     "url": "/journal/consulting-business-plan/",
     "title": "Consulting Business Plan: Scope, Delivery Hours & Cash",
-    "excerpt": "Write a consulting business plan around a clear client problem, accepted deliverables, project hours, retainer capacity and payment timing. Includes an original worked model.",
+    "excerpt": "Write a consulting business plan around a clear client problem, deliverables, project hours, retainer capacity and payment timing, with a worked model.",
     "img": "/images/journal/consulting-business-plan-20261107.webp",
     "alt": "Independent consultant reviewing client work folders and a paper capacity calendar",
     "tag": "Planning Guides",
@@ -799,7 +799,7 @@ var posts = [
   {
     "url": "/journal/hotel-business-plan/",
     "title": "Hotel Business Plan: Room Nights, Occupancy & Operating Cash",
-    "excerpt": "Build a small-hotel business plan with clear room-night denominators, occupancy, ADR, RevPAR, operating costs and receipt timing. Includes an original downside model.",
+    "excerpt": "Build a small hotel business plan with occupancy, ADR, RevPAR, operating costs and payment timing, using clear room-night math and a downside model.",
     "img": "/images/journal/hotel-business-plan-20261107.webp",
     "alt": "Boutique hotel manager reviewing a paper room grid beside brass room-key hooks",
     "tag": "Planning Guides",
@@ -817,7 +817,7 @@ var posts = [
   {
     "url": "/journal/record-label-business-plan/",
     "title": "Record Label Business Plan: Releases, Rights & Royalty Cash",
-    "excerpt": "Write an independent record-label business plan with a release budget, rights register, statement-to-cash bridge and bounded payout assumptions. No universal per-stream rate claims.",
+    "excerpt": "Write an independent record label business plan with a release budget, rights register, statement-to-cash bridge and realistic payout assumptions.",
     "img": "/images/journal/record-label-business-plan-20261107.webp",
     "alt": "Independent label producer reviewing release folders and headphones at a studio desk",
     "tag": "Planning Guides",
@@ -826,7 +826,7 @@ var posts = [
   {
     "url": "/journal/spa-business-plan/",
     "title": "Spa Business Plan: Appointments, Room Capacity & Cash",
-    "excerpt": "Write a day-spa business plan using appointment lengths, staff and room capacity, no-shows, product costs and payment timing. Includes a worked example and downside case.",
+    "excerpt": "Write a day spa business plan using appointment lengths, staff and room capacity, no-shows, product costs and payment timing, with a downside case.",
     "img": "/images/journal/spa-business-plan-20261107.webp",
     "alt": "Day-spa owner reviewing appointment cards at a reception desk with folded linen",
     "tag": "Planning Guides",
@@ -835,7 +835,7 @@ var posts = [
   {
     "url": "/journal/travel-agency-business-plan/",
     "title": "Travel Agency Business Plan: Booking Value, Fees & Cash",
-    "excerpt": "Build a travel agency business plan that separates trip booking value, client and supplier funds, earned agency fees, service hours and refund exposure. Includes a fictional example.",
+    "excerpt": "Build a travel agency business plan that separates booking value, client and supplier funds, agency fees, service hours and refund risk, with an example.",
     "img": "/images/journal/travel-agency-business-plan-20261107.webp",
     "alt": "Travel advisor reviewing anonymous booking folders beside a globe and route cards",
     "tag": "Planning Guides",
@@ -844,7 +844,7 @@ var posts = [
   {
     "url": "/journal/bar-brewery-business-plan/",
     "title": "Bar and Brewery Business Plan: Seats, Batches & Cash",
-    "excerpt": "Compare a bar and a brewery business plan using seat capacity, saleable batch volume, stock, costs and cash timing. Includes two distinct fictional operating models.",
+    "excerpt": "Compare a bar and a brewery business plan using seat capacity, saleable batch volume, stock, costs and cash timing, with two worked operating models.",
     "img": "/images/journal/bar-brewery-business-plan-20261106.webp",
     "alt": "Taproom manager reviewing stock cards beside glassware and stainless brewing tanks",
     "tag": "Planning Guides",
@@ -871,7 +871,7 @@ var posts = [
   {
     "url": "/journal/farm-business-plan/",
     "title": "Farm Business Plan: Yield, Seasonal Costs & Cash Timing",
-    "excerpt": "Create a farm business plan that connects usable yield, sales channels, labor, seasonal spending and cash receipts. Work through a small crop example and downside case.",
+    "excerpt": "Create a farm business plan linking usable yield, sales channels, labor, seasonal costs and cash receipts. Work through a small crop example and downside.",
     "img": "/images/journal/farm-business-plan-20261106.webp",
     "alt": "Grower checking a clipboard beside seedling trays and harvested produce",
     "tag": "Planning Guides",
@@ -889,7 +889,7 @@ var posts = [
   {
     "url": "/journal/real-estate-business-plan/",
     "title": "Real Estate Business Plan: Pipeline, Capacity & Cash Example",
-    "excerpt": "Build a real estate business plan around a defined service, a reconciled sales pipeline, delivery hours, fee assumptions and closing cash. Includes a worked example.",
+    "excerpt": "Build a real estate business plan around your service, a reconciled sales pipeline, delivery hours, fee assumptions and closing cash, with an example.",
     "img": "/images/journal/real-estate-business-plan-20261106.webp",
     "alt": "Real estate professional reviewing property folders, a house model and a calendar",
     "tag": "Planning Guides",
@@ -898,7 +898,7 @@ var posts = [
   {
     "url": "/journal/security-business-plan/",
     "title": "Security Company Business Plan: Staffing, Coverage & Cash",
-    "excerpt": "Build a security company business plan around defined service scope, billable coverage, paid hours, relief staffing and payroll cash. Includes a fictional contract example.",
+    "excerpt": "Build a security company business plan around service scope, billable coverage, paid hours, relief staffing and payroll cash, with a contract example.",
     "img": "/images/journal/security-business-plan-20261106.webp",
     "alt": "Security operations coordinator reviewing shift cards at an unmarked dispatch desk",
     "tag": "Planning Guides",
@@ -907,7 +907,7 @@ var posts = [
   {
     "url": "/journal/short-term-rental-business-plan/",
     "title": "Short-Term Rental Business Plan: Occupancy, Turnover & Cash",
-    "excerpt": "Plan a short-term rental with available-night occupancy, stay-level cleaning costs, fees, cash timing and a lower-booking scenario. Includes a reconciled property example.",
+    "excerpt": "Plan a short-term rental with occupancy, cleaning costs per stay, fees, cash timing and a lower-booking scenario, using a reconciled property example.",
     "img": "/images/journal/short-term-rental-business-plan-20261106.webp",
     "alt": "Property host reviewing a booking calendar beside linens and keys in a guest apartment",
     "tag": "Planning Guides",
@@ -916,7 +916,7 @@ var posts = [
   {
     "url": "/journal/accounting-firm-business-plan/",
     "title": "Accounting Firm Business Plan: Client Capacity, Fees & Cash",
-    "excerpt": "Build an accounting practice business plan around service scope, client hours, review capacity, fee assumptions and collections. Includes a filled monthly example.",
+    "excerpt": "Build an accounting practice business plan around service scope, client hours, review capacity, fees and collections, with a filled monthly example.",
     "img": "/images/journal/accounting-firm-business-plan-20261105.webp?v=00e8d1397423",
     "alt": "Silver-haired accounting practice owner planning client work beside anonymous folders",
     "tag": "Planning Guides",
@@ -934,7 +934,7 @@ var posts = [
   {
     "url": "/journal/crm-for-solopreneurs/",
     "title": "CRM for Solopreneurs: A Simple Pipeline & Follow-Up Workflow",
-    "excerpt": "Set up a solopreneur CRM with clear stages, unique contacts, dated next actions and separate bookings, invoices and receipts. Includes a worked pipeline example.",
+    "excerpt": "Set up a solopreneur CRM with clear stages, unique contacts, dated next actions and separate bookings, invoices and receipts, with a worked pipeline.",
     "img": "/images/journal/crm-for-solopreneurs-20261105.webp?v=4a24e0427e88",
     "alt": "Solo creative professional organizing prospect cards and a follow-up calendar",
     "tag": "Planning Guides",
@@ -943,7 +943,7 @@ var posts = [
   {
     "url": "/journal/entrepreneurial-skills-practice-plan/",
     "title": "Entrepreneurial Skills: A 14-Day Practice Plan With Evidence",
-    "excerpt": "Practice entrepreneurial skills through customer interviews, pricing, cash, delivery estimates and small experiments. Use a 14-day plan and evidence-based review.",
+    "excerpt": "Practice entrepreneurial skills with customer interviews, pricing, cash, delivery estimates and small experiments in a 14-day plan with weekly review.",
     "img": "/images/journal/entrepreneurial-skills-practice-plan-20261105.webp?v=96daca81eea3",
     "alt": "Entrepreneur practicing a customer interview beside a handmade product prototype",
     "tag": "Planning Guides",
@@ -1051,7 +1051,7 @@ var posts = [
   {
     "url": "/journal/small-business-balance-sheet-template/",
     "title": "Small Business Balance Sheet Template With a Filled Example",
-    "excerpt": "Use a small-business balance sheet template and check that assets, liabilities and equity reconcile. See how a credit sale and collection flow through the statements.",
+    "excerpt": "Free small business balance sheet template in Excel with a filled example. Check that assets equal liabilities plus equity and see a credit sale flow through.",
     "img": "/images/journal/small-business-balance-sheet-cover-20261023.webp?v=20261023",
     "alt": "Small-business financial records, laptop and calculator on a workshop office desk",
     "tag": "Planning Guides",
@@ -1069,7 +1069,7 @@ var posts = [
   {
     "url": "/journal/production-schedule-template/",
     "title": "Production Schedule Template for a Small Workshop",
-    "excerpt": "Build a production schedule from available station hours. Follow worked examples for rush orders, partial materials, accepted output, rework and packing release.",
+    "excerpt": "Build a production schedule from available station hours, with worked examples for rush orders, partial materials, rework and packing release.",
     "img": "/images/journal/production-schedule-template-20261020.webp",
     "alt": "Canvas pouch materials, sewing equipment and a weekly planning sheet arranged on a workshop bench.",
     "tag": "Planning Guides",
@@ -1082,7 +1082,7 @@ var posts = [
     "url": "/journal/homeschool-attendance-tracker/",
     "img": "/images/journal/homeschool-attendance-tracker-cover-20261015.webp",
     "alt": "Homeschool attendance tracker cover with a calendar, learning books and an attendance notebook",
-    "excerpt": "Free homeschool attendance tracker with a printable sheet and Excel log. Record each child by date, count days toward your target and keep records ready to share."
+    "excerpt": "Free homeschool attendance tracker with a printable sheet and Excel log. Record each child by date, count days toward your target and keep tidy records."
   },
   {
     "tag": "Student Planner",
@@ -1249,7 +1249,7 @@ var posts = [
   {
     "url": "/journal/rental-equipment-maintenance-log/",
     "title": "Rental Equipment Maintenance Log: Inspections, Repairs and Availability",
-    "excerpt": "Keep a rental equipment maintenance log with asset history, release evidence and booking checks. Calculate overlapping downtime without counting the same hold twice.",
+    "excerpt": "Keep a rental equipment maintenance log with asset history, release checks and booking holds. Count overlapping downtime without double-counting.",
     "img": "/images/journal/rental-equipment-maintenance-log-cover-20261015.webp",
     "alt": "Equipment maintenance log cover showing a work light and service record",
     "tag": "Planning Guides",
@@ -1267,7 +1267,7 @@ var posts = [
   {
     "url": "/journal/client-profitability-analysis/",
     "title": "Client Profitability Analysis: Find the Work Behind Each Fee",
-    "excerpt": "Calculate client contribution from fees, hours and delivery costs. Compare three agency clients, reconcile overhead and review a separately approved scope change.",
+    "excerpt": "Calculate client contribution from fees, hours and delivery costs. Compare three agency clients, reconcile overhead and review an approved scope change.",
     "img": "/images/journal/client-profitability-analysis-20261002.webp",
     "alt": "Agency manager comparing three client project folders and time logs at a desk.",
     "tag": "Planning Guides",
@@ -1294,7 +1294,7 @@ var posts = [
   {
     "url": "/journal/small-engine-repair-business-plan/",
     "title": "Small Engine Repair Business Plan: A One-Technician Worked Example",
-    "excerpt": "Plan a small-engine repair business around capacity, job contribution and cash. Worked examples include parts delays, weekly queues and additional comeback work.",
+    "excerpt": "Plan a small engine repair business around capacity, job margin and cash, with worked examples for parts delays, weekly queues and comeback work.",
     "img": "/images/journal/small-engine-repair-business-plan-20261001.webp",
     "alt": "Small-engine repair shop owner planning appointments and services at a workshop desk.",
     "tag": "Planning Guides",
@@ -1330,7 +1330,7 @@ var posts = [
   {
     "url": "/journal/repair-shop-parts-inventory/",
     "title": "How to track repair-shop parts from shelf to work order",
-    "excerpt": "Track repair-shop parts by SKU, work order and movement. Worked examples explain reservations, approved substitutions, delayed parts and stock issue reconciliation.",
+    "excerpt": "Track repair shop parts by SKU, work order and movement. Worked examples cover reservations, approved substitutions, delayed parts and stock checks.",
     "img": "/images/journal/repair-shop-parts-inventory-20260930.webp",
     "alt": "Repair technician comparing a filter and parts bins with a work order",
     "tag": "Planning Guides",
@@ -1375,7 +1375,7 @@ var posts = [
   {
     "url": "/journal/equipment-rental-business-plan-example/",
     "title": "Equipment Rental Business Plan Example: Utilization and Cash",
-    "excerpt": "Plan an equipment-rental business with unit economics, cash and utilization examples. Check turnaround, adjacent bookings and maintenance before confirming availability.",
+    "excerpt": "Plan an equipment rental business with unit economics, cash and utilization examples. Check turnaround and maintenance before confirming availability.",
     "img": "/images/journal/equipment-rental-business-plan-example-v2.jpg",
     "alt": "Event lighting rental team inspecting equipment and a booking handoff under Equipment Rental Plan",
     "tag": "Planning Guides",
@@ -1411,7 +1411,7 @@ var posts = [
   {
     "url": "/journal/saas-business-plan-template-example/",
     "title": "SaaS Business Plan Template: Runway and Subscription Math",
-    "excerpt": "Use a copyable SaaS business plan with customer evidence, acquisition tests, subscriber assumptions, costs, cash limits and dated decisions—not just an MRR forecast.",
+    "excerpt": "Copy a SaaS business plan template with customer evidence, acquisition tests, subscriber assumptions, costs, cash limits and dated decisions.",
     "img": "/images/journal/saas-business-plan-template-example-v2.jpg",
     "alt": "Founder reviewing subscriber growth and cash runway charts under SaaS Business Plan",
     "tag": "Planning Guides",
@@ -1627,7 +1627,7 @@ var posts = [
   {
     "url": "/journal/adhd-planner-for-adults/",
     "title": "ADHD Planner for Adults: Daily Planning and Reset Guide",
-    "excerpt": "Choose an adult ADHD planning layout by the task: daily priorities, smaller actions or a departure routine. Compare printable pages, free worksheets and an offline app.",
+    "excerpt": "Choose an adult ADHD planner layout by task: daily priorities, smaller actions or a departure routine. Compare printable pages, free worksheets and an app.",
     "img": "/images/journal/adhd-planner-for-adults-20260915.jpg",
     "alt": "Adult using a short visual daily plan, capture inbox and focus timer under the heading ADHD Planner That Sticks",
     "tag": "Planning Guides",
@@ -1654,7 +1654,7 @@ var posts = [
   {
     "url": "/journal/supplier-quote-comparison/",
     "title": "Supplier Quote Comparison Template: Compare Total Costs",
-    "excerpt": "Compare supplier quotes on specification, delivered cost, usable quantity and timing. Worked examples include pack rounding, surplus units, deposits and cash outlay.",
+    "excerpt": "Compare supplier quotes on specification, delivered cost, usable quantity and timing, with examples for pack rounding, surplus units and deposits.",
     "img": "/images/journal/supplier-quote-comparison-20260915.jpg",
     "alt": "Three supplier quote folders beside a parcel and calculator, with the heading Compare Supplier Quotes",
     "tag": "Planning Guides",
@@ -1676,7 +1676,7 @@ var posts = [
     "url": "/journal/best-offline-small-business-software/",
     "img": "/images/products/repairbench-os/repairbench-os-owner-dashboard.jpg",
     "alt": "offline small business software dashboard showing revenue, gross profit and a job pipeline",
-    "excerpt": "Looking for small business software that works offline with no monthly subscription? Here is how one-time-purchase, offline apps work and what to check before you buy."
+    "excerpt": "Looking for small business software that works offline with no monthly fee? See how one-time-purchase offline apps work and what to check before you buy."
   },
   {
     "tag": "Digital Planners",
@@ -1730,7 +1730,7 @@ var posts = [
     "url": "/journal/content-calendar-clothing-brand/",
     "img": "/images/products/content-marketing-planner/content-marketing-planner-visual-content-calendar.jpg",
     "alt": "A 30-Day Content Calendar for a Clothing Brand",
-    "excerpt": "Plan a clothing brand content calendar with verified product details, production time and variant-level availability. Includes a launch hold-and-replace example."
+    "excerpt": "Plan a clothing brand content calendar around verified product details, production time and size-level stock. Includes a launch hold-and-replace example."
   },
   {
     "tag": "Social Content",
@@ -1739,7 +1739,7 @@ var posts = [
     "url": "/journal/boutique-social-media-post-ideas/",
     "img": "/images/products/content-marketing-planner/content-marketing-planner-content-hub.jpg",
     "alt": "30 Boutique Social Media Post Ideas With Clear Sales CTAs",
-    "excerpt": "Choose boutique social media post ideas by customer question, verified product evidence and one useful next step. Includes three copyable briefs and review checks."
+    "excerpt": "Pick boutique social media post ideas by customer question, verified product details and one clear next step. Includes three copyable briefs and checks."
   },
   {
     "tag": "Marketing Plan",
@@ -1789,7 +1789,7 @@ var posts = [
   {
     "url": "/journal/consignment-software-small-shops/",
     "title": "Consignment Software for Small Shops: What to Compare in 2026",
-    "excerpt": "Compare consignment software for small resale shops: spreadsheets, offline apps, cloud systems and POS add-ons, plus the features that prevent payout disputes and a 5-step test.",
+    "excerpt": "Compare consignment software for small resale shops: spreadsheets, offline apps, cloud systems and POS add-ons, plus a 5-step test before you buy.",
     "img": "/images/journal/consignment-software-types-compared-20261210.jpg",
     "alt": "Comparison of the four types of consignment software for small shops: spreadsheet, offline app, cloud software and POS add-on, with cost model, best fit and watch-outs",
     "tag": "Planning Guides",
