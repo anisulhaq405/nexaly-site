@@ -4055,10 +4055,9 @@
       "publishedAt": "2026-11-25T08:08:14.197635+00:00"
     },
     "https://nexalyplanner.com/journal/power-bi-dashboard-examples/|facebook": {
-      "revision": "d11e515515cc2214048adaa66a6102eebde2d552306df27ae99dba35f46dcc9d",
-      "status": "published",
-      "postId": "1308942472292403_122124049887409632",
-      "publishedAt": "2026-12-10T18:19:45.549717+00:00"
+      "revision": "31d63afa01caed7b1375ab5730b69b10781543d7c520a9d2eba4db73f77e0543",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:46:22.299119+00:00"
     },
     "https://nexalyplanner.com/journal/power-bi-dashboard-examples/|instagram": {
       "revision": "d11e515515cc2214048adaa66a6102eebde2d552306df27ae99dba35f46dcc9d",
