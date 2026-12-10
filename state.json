@@ -1805,7 +1805,7 @@
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|pinterest": {
       "revision": "17dcdc877789ab08a4b6e30d992542fdb444c784d0656a181954a9bfdbaf73dc",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-10T18:50:47.944178+00:00"
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|youtube": {
