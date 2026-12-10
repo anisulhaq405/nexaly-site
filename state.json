@@ -3247,8 +3247,9 @@
     },
     "https://nexalyplanner.com/journal/consulting-business-plan/|pinterest": {
       "revision": "a92e44579fe9d4612c919072f2d1f1b8e0fc1300467b2d6c2c8c4de217f1e546",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:38:34.920661+00:00"
+      "status": "published",
+      "postId": "1106196727264820988",
+      "publishedAt": "2026-12-10T18:38:38.209767+00:00"
     },
     "https://nexalyplanner.com/journal/consulting-business-plan/|youtube": {
       "revision": "227eaa65e746050c26ca62d80a4caacf36a6434d54e2cf6c4fd7f521339db535",
