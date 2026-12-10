@@ -3923,8 +3923,9 @@
     },
     "https://nexalyplanner.com/journal/hr-automation-guide/|pinterest": {
       "revision": "c388df99d1c321dbc2009e1fda350b32d99e03659d092b921f31bed35ddc8bf6",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:18:38.765505+00:00"
+      "status": "published",
+      "postId": "1106196727264819551",
+      "publishedAt": "2026-12-10T18:18:41.765304+00:00"
     },
     "https://nexalyplanner.com/journal/hr-automation-guide/|youtube": {
       "revision": "a9a13121844ca92e625a8d8d679d065f89e61f63527b4a2b213016e55985aba6",
