@@ -157,6 +157,36 @@ def product_faq(source):
     pairs=re.findall(r'<details>\s*<summary>(.*?)</summary>(.*?)</details>',block.group(1),re.S)
     clean=lambda x:' '.join(plain(x).split())
     return [{'@type':'Question','name':clean(q),'acceptedAnswer':{'@type':'Answer','text':clean(a)}} for q,a in pairs if clean(q) and clean(a)]
+def page_faq(source):
+    """FAQPage entries built only from a page's visible question section."""
+    clean=lambda x:' '.join(plain(x).split())
+    pairs=[]
+    qa=re.findall(r'<div class="qa">\s*<h[34][^>]*>(.*?)</h[34]>\s*(.*?)</div>',source,re.S)
+    if qa:pairs=[(q,a) for q,a in qa if not clean(q).lower().startswith('still have')]
+    else:
+        head=re.search(r'<h([234])\b[^>]*>([^<]*(?:[Qq]uestions|FAQ)[^<]*)</h\1>',source)
+        if not head:return []
+        stop='<h2\\b' if head.group(1)=='2' else '<h[2-%s]\\b'%head.group(1)
+        end=re.search(stop+r'|</article>|</main>|<aside\b|<footer\b',source[head.end():])
+        sec=source[head.end():head.end()+(end.start() if end else len(source))]
+        pairs=re.findall(r'<details[^>]*>\s*<summary[^>]*>(.*?)</summary>(.*?)</details>',sec,re.S)
+        if not pairs:
+            hs=list(re.finditer(r'<h([34])\b[^>]*>(.*?)</h\1>',sec,re.S))
+            pairs=[(h.group(2),sec[h.end():hs[k+1].start() if k+1<len(hs) else len(sec)]) for k,h in enumerate(hs)]
+        if not pairs:
+            for p in re.findall(r'<p\b[^>]*>(.*?)</p>',sec,re.S):
+                found=re.findall(r'<strong>(.*?\?)</strong>\s*(.*?)(?=<strong>|$)',p,re.S)
+                if found:pairs+=found
+                elif '<strong>' not in p:
+                    q=None;ans=[]
+                    for sentence in re.split(r'(?<=[.!?])\s+',clean(p)):
+                        if sentence.endswith('?') and len(sentence)<200:
+                            if q and ans:pairs.append((q,' '.join(ans)))
+                            q,ans=sentence,[]
+                        elif q:ans.append(sentence)
+                    if q and ans:pairs.append((q,' '.join(ans)))
+    out=[{'@type':'Question','name':clean(q),'acceptedAnswer':{'@type':'Answer','text':clean(a)}} for q,a in pairs if clean(q).endswith('?') and clean(a)]
+    return out if len(out)>=2 else []
 def metadata(source,url):
     doc=Document(source)
     heads=doc.find('head');titles=[e for e in doc.find('title') if heads and e['start'] < heads[0]['end']];h1=doc.find('h1')
@@ -220,8 +250,9 @@ def metadata(source,url):
     product_page=re.fullmatch(SITE+r'/planners/([^/]+)/',url)
     if product_page and product_page.group(1) not in ('digital-planners','business-operating-systems') and not has_product_schema(doc):
         graph.append(product_node(doc,url,source,plain(doc.inner(h1[0])),desc,org_id))
-    if product_page and not has_faq_schema(doc):
-        faq=product_faq(source)
+    if not has_faq_schema(doc):
+        faq=product_faq(source) if product_page else []
+        faq=faq or page_faq(source)
         if faq:graph.append({'@type':'FAQPage','@id':url+'#faq','mainEntity':faq})
     if url==SITE+'/':
         graph.extend([

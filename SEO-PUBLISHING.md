@@ -42,3 +42,7 @@ python3 scripts/seo-build.py --updated-on YYYY-MM-DD journal/example/index.html 
 ```
 
 The publisher renders the date on the page and in the sitemap. When a page supplies its own Article JSON-LD, keep its `dateModified` aligned with the editorial date.
+
+### FAQ structured data
+
+The publisher adds FAQPage JSON-LD automatically when a page has a visible question section (a heading containing "questions" or "FAQ" with details/summary pairs, question sub-headings, bold questions, or question sentences) and no hand-written FAQPage. Questions and answers are copied from the visible text only, so keep the visible FAQ accurate.
