@@ -2091,10 +2091,9 @@
       "attemptedAt": "2026-12-10T18:52:25.973495+00:00"
     },
     "https://nexalyplanner.com/planners/repairbench-os/|pinterest": {
-      "revision": "5a6fc545e649467ab6daa0ed99651093ed8dbc9fecabcc60e12f7e92b6c8521f",
-      "status": "published",
-      "postId": "1106196727264740855",
-      "publishedAt": "2026-12-09T17:41:06.391573+00:00"
+      "revision": "39e4ae7dfe36e75eac22c920d74bcc5168677724ba6e4f582ad3eb7ba636083d",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:52:30.634594+00:00"
     },
     "https://nexalyplanner.com/planners/repairbench-os/|youtube": {
       "revision": "5a6fc545e649467ab6daa0ed99651093ed8dbc9fecabcc60e12f7e92b6c8521f",
