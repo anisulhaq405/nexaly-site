@@ -2049,10 +2049,9 @@
       "attemptedAt": "2026-12-10T18:51:55.490054+00:00"
     },
     "https://nexalyplanner.com/planners/renewguard-os/|pinterest": {
-      "revision": "1fc346fd5c5fd167b1eeca1632f14a789ce23cb81d6c32ee05cc4b0348b071f7",
-      "status": "published",
-      "postId": "1106196727264740752",
-      "publishedAt": "2026-12-09T17:39:20.276877+00:00"
+      "revision": "1f1c549cb877c6b248b1df1258690bbf697de99f15f814496adfd4802234bb6a",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:51:59.536793+00:00"
     },
     "https://nexalyplanner.com/planners/renewguard-os/|youtube": {
       "revision": "1fc346fd5c5fd167b1eeca1632f14a789ce23cb81d6c32ee05cc4b0348b071f7",
