@@ -4638,10 +4638,9 @@
       "publishedAt": "2026-12-10T06:29:28.899635+00:00"
     },
     "https://nexalyplanner.com/journal/weekly-planner-2027/|youtube": {
-      "revision": "60c830a2d76a4c360c384623d30685ea48dda2c7e421edff302fb0fe642f0d64",
-      "status": "published",
-      "postId": "48jG_9qjMro",
-      "publishedAt": "2026-12-09T22:39:59.418885+00:00"
+      "revision": "bb28aa6f8c38e147c477aae0996145bba052a4e5f63ee9452180f3912d58440c",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T06:29:30.516846+00:00"
     },
     "https://nexalyplanner.com/journal/consignment-software-small-shops/|facebook": {
       "revision": "de296ba1187dc17d1bb19a67318b97db57454b38d3141b35ecb84c2955c7a204",
