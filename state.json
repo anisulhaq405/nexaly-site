@@ -3438,10 +3438,9 @@
       "publishedAt": "2026-12-10T18:35:43.421831+00:00"
     },
     "https://nexalyplanner.com/journal/ai-productivity-assistant-workflows/|pinterest": {
-      "revision": "8a0136f1add91d89a961ca2b2adc3a6cb3c6ac2f1b34dbbce1f65cf52e4e8511",
-      "status": "published",
-      "postId": "1106196727262539061",
-      "publishedAt": "2026-11-12T11:56:46.111936+00:00"
+      "revision": "8ad579d8087e3e977c5a1ccc5a656d5c7aa055069e89834a104db179e9f7f84c",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:35:44.922482+00:00"
     },
     "https://nexalyplanner.com/journal/ai-productivity-assistant-workflows/|youtube": {
       "revision": "8a0136f1add91d89a961ca2b2adc3a6cb3c6ac2f1b34dbbce1f65cf52e4e8511",
