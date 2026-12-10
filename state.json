@@ -3609,10 +3609,9 @@
       "publishedAt": "2026-11-12T12:03:50.388931+00:00"
     },
     "https://nexalyplanner.com/journal/how-to-start-a-business/|facebook": {
-      "revision": "546c175e66037393821196401eff7b260090a1dd0f8bb484b9a64d87ac00ff5a",
-      "status": "published",
-      "postId": "1308942472292403_122119667673409632",
-      "publishedAt": "2026-11-12T12:04:52.980336+00:00"
+      "revision": "a23dc8dcc5453e0763c72a1556173a8db8b575b57abe0311c70b4819f6889393",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:43:13.658299+00:00"
     },
     "https://nexalyplanner.com/journal/how-to-start-a-business/|instagram": {
       "revision": "546c175e66037393821196401eff7b260090a1dd0f8bb484b9a64d87ac00ff5a",
