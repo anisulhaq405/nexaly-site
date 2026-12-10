@@ -3255,10 +3255,9 @@
       "publishedAt": "2026-11-12T11:59:54.130345+00:00"
     },
     "https://nexalyplanner.com/journal/hotel-business-plan/|facebook": {
-      "revision": "81645f5e8b2293e095390d8d92701fc8cef5548d05cd67309845177d204b7913",
-      "status": "published",
-      "postId": "1308942472292403_122124049167409632",
-      "publishedAt": "2026-12-10T18:17:55.832086+00:00"
+      "revision": "d192c43e96ab3cb9d9fba7a585e68f9cc70b95dbfc3736596ccbb9dba33383ef",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:42:58.940346+00:00"
     },
     "https://nexalyplanner.com/journal/hotel-business-plan/|instagram": {
       "revision": "81645f5e8b2293e095390d8d92701fc8cef5548d05cd67309845177d204b7913",
