@@ -1799,10 +1799,9 @@
       "attemptedAt": "2026-12-10T18:50:39.307391+00:00"
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|instagram": {
-      "revision": "a7537fd7ebab7a50b67081ba457c90618744fb13cc83deae15f60e3fe51a511a",
-      "status": "published",
-      "postId": "18193743304414829",
-      "publishedAt": "2026-12-09T17:35:48.288045+00:00"
+      "revision": "17dcdc877789ab08a4b6e30d992542fdb444c784d0656a181954a9bfdbaf73dc",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:50:44.128043+00:00"
     },
     "https://nexalyplanner.com/planners/batchtrace-os/|pinterest": {
       "revision": "a7537fd7ebab7a50b67081ba457c90618744fb13cc83deae15f60e3fe51a511a",
