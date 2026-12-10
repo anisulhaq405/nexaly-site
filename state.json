@@ -2070,10 +2070,9 @@
       "attemptedAt": "2026-12-10T18:52:11.937568+00:00"
     },
     "https://nexalyplanner.com/planners/rentflow-os/|pinterest": {
-      "revision": "7cb685c8299d558c1935e77623f2da9b62c20d2bb0a309614bf23783df9b1de0",
-      "status": "published",
-      "postId": "1106196727264740807",
-      "publishedAt": "2026-12-09T17:40:15.561109+00:00"
+      "revision": "48aecc4f6c82539e57c5073f5d00f9bb3369d3b8678995dbb7b231ca2ee93451",
+      "status": "attempting",
+      "attemptedAt": "2026-12-10T18:52:16.211559+00:00"
     },
     "https://nexalyplanner.com/planners/rentflow-os/|youtube": {
       "revision": "7cb685c8299d558c1935e77623f2da9b62c20d2bb0a309614bf23783df9b1de0",
