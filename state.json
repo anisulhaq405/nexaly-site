@@ -3033,8 +3033,9 @@
     },
     "https://nexalyplanner.com/journal/bar-brewery-business-plan/|instagram": {
       "revision": "5655f0b69e1b5c3374eeacc8eefa18653f0e042347149af6f88d56ef67d1bd46",
-      "status": "attempting",
-      "attemptedAt": "2026-12-10T18:14:38.559720+00:00"
+      "status": "published",
+      "postId": "18385917475234590",
+      "publishedAt": "2026-12-10T18:14:50.073128+00:00"
     },
     "https://nexalyplanner.com/journal/bar-brewery-business-plan/|pinterest": {
       "revision": "06154d6452466c5c900ba4a1773004310cbca42d32bd2a5468eca9b3a11f6266",
