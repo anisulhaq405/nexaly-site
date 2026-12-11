@@ -393,12 +393,12 @@ var posts = [
   },
   {
     "url": "/journal/measurable-goal-setting-examples/",
-    "title": "Measurable Goal-Setting Examples for Work and Study",
-    "excerpt": "Turn vague goals into measurable outcomes with a baseline, target, deadline and a repeatable review step.",
+    "title": "SMART Goal Examples: Measurable Goals for Work and Study",
+    "excerpt": "SMART goal examples for students, employees and small businesses, each with a baseline, target, deadline and weekly check, plus a free SMART goal worksheet.",
     "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
     "alt": "Hand marking progress in a paper checklist",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/planner-format-comparison/",
@@ -528,12 +528,12 @@ var posts = [
   },
   {
     "url": "/journal/laundromat-business-plan/",
-    "title": "Laundromat Business Plan: Machines, Turns, Costs and Cash",
-    "excerpt": "Write a laundromat business plan using an original machine-utilisation model, startup funding schedule, downside case and practical evidence checklist.",
+    "title": "Laundromat Business Plan: Startup Costs, Profit and Cash Model",
+    "excerpt": "How much it costs to start or buy a laundromat, monthly running costs and owner income, with sourced ranges and a machine-by-machine cash model you can reuse.",
     "img": "/images/journal/laundromat-business-plan-feature-20261118-v2.webp",
     "alt": "Laundromat owner planning beside washing machines, a clipboard and tablet",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/nonprofit-dashboard-example/",
@@ -816,12 +816,12 @@ var posts = [
   },
   {
     "url": "/journal/record-label-business-plan/",
-    "title": "Record Label Business Plan: Releases, Rights & Royalty Cash",
-    "excerpt": "Write an independent record label business plan with a release budget, rights register, statement-to-cash bridge and realistic payout assumptions.",
+    "title": "How to Start a Record Label: Business Plan, Costs and Rights",
+    "excerpt": "How to start a record label step by step: LLC and EIN, rights, distribution, royalties and first-release costs, plus a business plan with a release budget.",
     "img": "/images/journal/record-label-business-plan-20261107.webp",
     "alt": "Independent label producer reviewing release folders and headphones at a studio desk",
     "tag": "Planning Guides",
-    "date": "Nov 7, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/spa-business-plan/",
