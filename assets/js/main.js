@@ -371,7 +371,7 @@ var posts = [
     "img": "/images/journal/monthly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 monthly planner cover showing a dated January 2027 page with New Year's Day and MLK Jr. Day marked, beside mini calendars for February to December with US federal holidays shaded",
     "tag": "Planning Guides",
-    "date": "Dec 9, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/weekly-planner-2027/",
@@ -380,7 +380,7 @@ var posts = [
     "img": "/images/journal/weekly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 weekly planner cover showing the dated week of January 3 to 9, 2027 with time blocks, top 3 outcomes and a 53-week strip with holiday weeks marked",
     "tag": "Planning Guides",
-    "date": "Dec 9, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/personal-mission-statement-examples/",
@@ -713,7 +713,7 @@ var posts = [
     "img": "/images/journal/business-process-automation-20261111.webp",
     "alt": "Business Process Automation: Ownership, Cost and Controls — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 11, 2026"
+    "date": "Updated Dec 11, 2026"
   },
   {
     "url": "/journal/crm-automation-guide/",
