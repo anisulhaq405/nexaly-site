@@ -36,6 +36,7 @@ jobs:
           node scripts/test-shipment-allocation.cjs
           node scripts/test-clearance.cjs
           node scripts/test-business-forms.cjs
+          node scripts/test-laundromat-calculator.cjs
       - name: Verify new worksheet controls in a DOM environment
         run: |
           npm install --prefix "$RUNNER_TEMP/nexaly-ui-tests" jsdom@26.1.0 --no-audit --no-fund --ignore-scripts
