@@ -610,11 +610,11 @@ var posts = [
   {
     "url": "/journal/kpi-dashboard-guide/",
     "title": "KPI Dashboard Guide: Definitions, Examples and Reporting Clusters",
-    "excerpt": "Choose the right dashboard, define each KPI with a numerator, period and owner, and connect specialist examples to a consistent business review process.",
+    "excerpt": "24 KPI formulas with worked examples, a free KPI scorecard and tracking template (Excel) and KPIs for employee performance, plus how to set up a KPI dashboard.",
     "img": "/images/journal/kpi-dashboard-guide-20261117.webp",
     "alt": "KPI Dashboard Guide: Definitions, Examples and Reporting Clusters — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Nov 17, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/marketing-dashboard-example/",
@@ -1046,7 +1046,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
     "alt": "A5 planner example beside a tablet, illustrating one format in a full planner sizes comparison",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/small-business-balance-sheet-template/",
@@ -1181,7 +1181,7 @@ var posts = [
     "img": "/assets/img/workflows/monthly-teacher-planner-lesson-preparation-cover-v3.webp",
     "alt": "Monthly Teacher Planner: Lessons and Preparation Dates editorial planning illustration",
     "tag": "Planning Guides",
-    "date": "Updated Oct 30, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/one-page-business-plan-template-assumptions/",
@@ -1438,11 +1438,11 @@ var posts = [
   {
     "url": "/journal/academic-planner-school-year/",
     "title": "Academic Planner: What It Is and How to Plan a School Year",
-    "excerpt": "Set up a school-year academic planner for assignments, class dates and review routines, with elementary and middle-school examples.",
+    "excerpt": "Plan the 2026–27 or 2027–28 school year: college vs high school academic planners, homework tracking, credit-hour study time and a worked example.",
     "img": "/images/journal/academic-planner-school-year-text-20260926.jpg",
     "alt": "Academic Planner: Plan Your School Year headline beside monthly and weekly planner pages on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
@@ -1523,7 +1523,7 @@ var posts = [
     "img": "/images/journal/daily-planner-2026-free-layouts-20260918.jpg",
     "alt": "Open 2026 daily planner showing priorities, time blocks, appointments, and notes beside a tablet",
     "tag": "Planning Guides",
-    "date": "Updated Nov 6, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/monthly-planner-2026-best-layouts/",
@@ -1563,12 +1563,12 @@ var posts = [
   },
   {
     "url": "/journal/a5-planner-sizes-layouts-digital-options/",
-    "title": "A5 Planner: Sizes, Layouts and Best Digital Options",
-    "excerpt": "A5 is 148 × 210 mm. Check insert size, binding clearance and print scale, compare A5 with Half Letter, and test one page before buying or printing a full set.",
+    "title": "A5 Planner Inserts 2027: Sizes, Layouts and a Free Printable",
+    "excerpt": "Free 2027 A5 planner inserts PDF (148 × 210 mm): monthly, weekly, goals and habit pages. Plus A5 vs Half Letter, ring fit and how to print A5 refills.",
     "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
     "alt": "Open A5 planner showing a weekly layout beside a tablet with a digital planner page",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/daily-digital-planner/",
@@ -1645,11 +1645,11 @@ var posts = [
   {
     "url": "/journal/student-planner-guide/",
     "title": "Student Planner Guide: Organize Classes, Assignments and Exams",
-    "excerpt": "Set up a student planner for classes, assignments, exam preparation and weekly review with a measurable study-goal example.",
+    "excerpt": "Set up a student planner for classes, homework and exams. What the best planner for college students needs, a credit-hour study plan and a weekly review.",
     "img": "/images/journal/student-planner-guide-20260915.jpg",
     "alt": "College student organizing classes, assignments, exams and focus sessions under the heading Build a Student Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 12, 2026"
   },
   {
     "url": "/journal/supplier-quote-comparison/",
@@ -1708,11 +1708,11 @@ var posts = [
   {
     "tag": "Inventory Software",
     "title": "Inventory Software Without a Subscription: What to Check Before Buying",
-    "date": "Updated Dec 4, 2026 · 5 min",
+    "date": "Updated Dec 12, 2026 · 5 min",
     "url": "/journal/inventory-software-without-subscription/",
     "img": "/images/journal/inventory-software-buying-checklist.png",
     "alt": "Inventory software buying checklist covering sale and return tests, backup recovery and license costs",
-    "excerpt": "Evaluate pay-once inventory software with sale, cancellation, return and recovery tests. Compare license terms, ownership and total operating costs."
+    "excerpt": "Compare free, one-time purchase and subscription inventory software over three years, then test sales, returns, backups and exports before you buy."
   },
   {
     "tag": "Sales Tracking",
