@@ -3426,7 +3426,7 @@
     },
     "https://nexalyplanner.com/journal/business-process-automation/|instagram": {
       "revision": "b13986fc75659d5221e66b5e1e04cc2ddd52685ee16f6fceab56a53b35d1f8a9",
-      "status": "attempting",
+      "status": "needs_review",
       "attemptedAt": "2026-12-12T10:52:20.939102+00:00"
     },
     "https://nexalyplanner.com/journal/business-process-automation/|pinterest": {
