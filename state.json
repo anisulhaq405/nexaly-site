@@ -3430,10 +3430,9 @@
       "attemptedAt": "2026-12-12T10:52:20.939102+00:00"
     },
     "https://nexalyplanner.com/journal/business-process-automation/|pinterest": {
-      "revision": "d31501d2c7a4c5f44a1bfc636febd2c11d477dcac635e8d7b5e8819677258344",
-      "status": "published",
-      "postId": "1106196727264820902",
-      "publishedAt": "2026-12-10T18:37:41.721428+00:00"
+      "revision": "b13986fc75659d5221e66b5e1e04cc2ddd52685ee16f6fceab56a53b35d1f8a9",
+      "status": "attempting",
+      "attemptedAt": "2026-12-12T10:52:23.989207+00:00"
     },
     "https://nexalyplanner.com/journal/business-process-automation/|youtube": {
       "revision": "ff37620f6c1d6160e961a0094b365a54c5097de5ce9248f852786d34429b3287",
