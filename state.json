@@ -4490,10 +4490,9 @@
       "publishedAt": "2026-12-10T06:27:14.827634+00:00"
     },
     "https://nexalyplanner.com/journal/monthly-planner-2027/|facebook": {
-      "revision": "458bf6b7f761396d075993be3c2465be2a625e809fd0945faa3c8058fcb3db59",
-      "status": "published",
-      "postId": "1308942472292403_122124049707409632",
-      "publishedAt": "2026-12-10T18:19:19.459348+00:00"
+      "revision": "a603fcd29d2b4d6a915ad7693dee57ab7b69213ba5da8fc7ebb8f3b75ceb5678",
+      "status": "attempting",
+      "attemptedAt": "2026-12-12T10:52:29.281065+00:00"
     },
     "https://nexalyplanner.com/journal/monthly-planner-2027/|instagram": {
       "revision": "458bf6b7f761396d075993be3c2465be2a625e809fd0945faa3c8058fcb3db59",
