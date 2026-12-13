@@ -1442,7 +1442,7 @@ var posts = [
     "img": "/images/journal/academic-planner-school-year-text-20260926.jpg",
     "alt": "Academic Planner: Plan Your School Year headline beside monthly and weekly planner pages on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 12, 2026"
+    "date": "Updated Dec 13, 2026"
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
