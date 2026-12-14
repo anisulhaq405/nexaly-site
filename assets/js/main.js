@@ -1527,7 +1527,7 @@ var posts = [
   },
   {
     "url": "/journal/monthly-planner-2026-best-layouts/",
-    "title": "Monthly Planner 2026: Best Layouts to Use",
+    "title": "Monthly Planner 2026: 5 Layouts Compared, With an Example",
     "excerpt": "Compare the best monthly planner 2026 layouts, see a worked March example, and choose a calendar, dashboard, or two-page format.",
     "img": "/images/journal/monthly-planner-2026-best-layouts-20260918.jpg",
     "alt": "Open monthly planner 2026 showing a calendar grid, priorities, and notes for a realistic March planning example",
@@ -1672,7 +1672,7 @@ var posts = [
   {
     "tag": "Small Business Software",
     "title": "The Best Offline Small Business Software in 2026 (No Subscription)",
-    "date": "Updated Dec 9, 2026 · 7 min",
+    "date": "Updated Dec 14, 2026 · 7 min",
     "url": "/journal/best-offline-small-business-software/",
     "img": "/images/products/repairbench-os/repairbench-os-owner-dashboard.jpg",
     "alt": "offline small business software dashboard showing revenue, gross profit and a job pipeline",
