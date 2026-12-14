@@ -3396,10 +3396,9 @@
       "publishedAt": "2026-11-12T11:56:51.838539+00:00"
     },
     "https://nexalyplanner.com/journal/automation-tools-comparison/|facebook": {
-      "revision": "58067d904aa6e537c9fb3c26cc52efd5ad337aecef5bb178c478e510dda65e1d",
-      "status": "published",
-      "postId": "1308942472292403_122124053523409632",
-      "publishedAt": "2026-12-10T18:35:58.900876+00:00"
+      "revision": "5ce7f97cfaa6a4bb656eb228d75e8542e620ee5e86d60a13ddcb9b1f7b4a8c96",
+      "status": "attempting",
+      "attemptedAt": "2026-12-14T07:43:58.570741+00:00"
     },
     "https://nexalyplanner.com/journal/automation-tools-comparison/|instagram": {
       "revision": "58067d904aa6e537c9fb3c26cc52efd5ad337aecef5bb178c478e510dda65e1d",
