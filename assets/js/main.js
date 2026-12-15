@@ -457,7 +457,7 @@ var posts = [
   {
     "url": "/journal/accounts-receivable-aging-report-example/",
     "title": "Accounts Receivable Aging Report Example",
-    "excerpt": "Follow a fictional invoice ledger across two dates to see how partial payments and aging buckets affect open receivables.",
+    "excerpt": "See a filled accounts receivable aging report sample with current, 1–30, 31–60, 61–90 and over-90-day buckets, partial payments and a collection review.",
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
