@@ -461,7 +461,7 @@ var posts = [
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 16, 2026"
   },
   {
     "url": "/journal/business-plan-executive-summary-example/",
@@ -497,7 +497,7 @@ var posts = [
     "img": "/images/journal/catering-business-plan-20261119.webp",
     "alt": "Catering Business Plan: Event Costs, Deposits and Capacity Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 16, 2026"
   },
   {
     "url": "/journal/marketing-agency-business-plan/",
@@ -551,7 +551,7 @@ var posts = [
     "img": "/images/journal/operating-cash-flow-example-feature-20261118-v2.webp",
     "alt": "Business owner reviewing customer receipts and supplier payments beside a calendar",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 16, 2026"
   },
   {
     "url": "/journal/owner-draw-cash-planning/",
@@ -1055,7 +1055,7 @@ var posts = [
     "img": "/images/journal/small-business-balance-sheet-cover-20261023.webp?v=20261023",
     "alt": "Small-business financial records, laptop and calculator on a workshop office desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 16, 2026"
   },
   {
     "url": "/journal/inventory-count-sheet/",
