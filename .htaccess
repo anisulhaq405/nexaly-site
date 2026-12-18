@@ -145,6 +145,9 @@ Header set Link "<https://nexalyplanner.com/tools/study-guide-template/>; rel=\"
 <FilesMatch "^time-blocking-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/tools/time-blocking-template/>; rel=\"canonical\""
 </FilesMatch>
+<FilesMatch "^inventory-count-sheet\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/inventory-count-sheet/>; rel=\"canonical\""
+</FilesMatch>
 <FilesMatch "^undated-monthly-planner-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/journal/monthly-planner-free-templates/>; rel=\"canonical\""
 </FilesMatch>
