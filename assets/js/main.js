@@ -1060,20 +1060,20 @@ var posts = [
   {
     "url": "/journal/inventory-count-sheet/",
     "title": "Inventory Count Sheet: Free Template and Filled Example",
-    "excerpt": "Download an inventory count sheet with worked reconciliations. Check stock cutoffs, pack-to-unit conversion, first counts, recounts and adjustment evidence.",
+    "excerpt": "Free inventory count sheet template in Excel and printable PDF. Record first counts and recounts, see the difference on every row and follow a filled example.",
     "img": "/images/journal/inventory-count-sheet-20261020.webp",
     "alt": "Hands counting textile stock beside a clipboard and labeled storage bins in a small stockroom.",
     "tag": "Planning Guides",
-    "date": "Updated Nov 4, 2026"
+    "date": "Updated Dec 18, 2026"
   },
   {
     "url": "/journal/production-schedule-template/",
     "title": "Production Schedule Template for a Small Workshop",
-    "excerpt": "Build a production schedule from available station hours, with worked examples for rush orders, partial materials, rework and packing release.",
+    "excerpt": "Free production schedule template in Excel with a filled sample: three jobs on one workstation, daily capacity and a rush-order check for a small workshop.",
     "img": "/images/journal/production-schedule-template-20261020.webp",
     "alt": "Canvas pouch materials, sewing equipment and a weekly planning sheet arranged on a workshop bench.",
     "tag": "Planning Guides",
-    "date": "Updated Nov 3, 2026"
+    "date": "Updated Dec 18, 2026"
   },
   {
     "tag": "Attendance Tracker",
