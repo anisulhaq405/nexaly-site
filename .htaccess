@@ -145,6 +145,12 @@ Header set Link "<https://nexalyplanner.com/tools/study-guide-template/>; rel=\"
 <FilesMatch "^time-blocking-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/tools/time-blocking-template/>; rel=\"canonical\""
 </FilesMatch>
+<FilesMatch "^recruitment-agency-business-plan-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/recruitment-company-business-plan/>; rel=\"canonical\""
+</FilesMatch>
+<FilesMatch "^saas-business-plan-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/saas-business-plan-template-example/>; rel=\"canonical\""
+</FilesMatch>
 <FilesMatch "^inventory-count-sheet\.pdf$">
 Header set Link "<https://nexalyplanner.com/journal/inventory-count-sheet/>; rel=\"canonical\""
 </FilesMatch>

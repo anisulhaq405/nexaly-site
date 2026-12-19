@@ -1024,11 +1024,11 @@ var posts = [
   {
     "url": "/journal/recruitment-company-business-plan/",
     "title": "Recruitment Company Business Plan: Fees, Capacity & Cash",
-    "excerpt": "Write a recruitment company business plan with a niche, search capacity, fee assumptions, collection dates and a refund stress test. Includes a filled example.",
+    "excerpt": "Recruitment agency business plan template (Word + PDF) with a filled example: niche, search capacity, placement fees, cash model, refund stress test and outline.",
     "img": "/images/journal/recruitment-company-business-plan-20261104.webp?v=2280215630a8",
     "alt": "Recruiter preparing anonymous candidate folders beside an interview desk",
     "tag": "Planning Guides",
-    "date": "Nov 4, 2026"
+    "date": "Updated Dec 19, 2026"
   },
   {
     "url": "/journal/store-performance-dashboard/",
@@ -1114,11 +1114,11 @@ var posts = [
   {
     "url": "/journal/cash-flow-report-template-variance/",
     "title": "Cash Flow Report Template: Forecast vs Actual Variance",
-    "excerpt": "Reconcile forecast and actual cash with a worked variance report. Separate timing from amount changes and use a free cash bridge worksheet.",
+    "excerpt": "Cash flow variance analysis explained: formula, favourable vs unfavourable, a worked $400 example and a free Excel forecast vs actual variance report template.",
     "img": "/assets/img/workflows/cash-flow-report-template-variance-cover-v3.webp",
     "alt": "Cash Flow Report Template: Forecast vs Actual Variance editorial planning illustration",
     "tag": "Planning Guides",
-    "date": "Updated Nov 18, 2026"
+    "date": "Updated Dec 19, 2026"
   },
   {
     "url": "/journal/coffee-shop-business-plan-daily-capacity/",
@@ -1276,11 +1276,11 @@ var posts = [
   {
     "url": "/journal/marketing-agency-profit-margins/",
     "title": "Marketing Agency Profit Margins: Calculate Them Before Changing Prices",
-    "excerpt": "Calculate delivery, operating and net agency margins. Reconcile client costs to the agency statement with original examples and clear cost definitions.",
+    "excerpt": "The average marketing agency net profit margin was 13% in 2025. See what counts as good and calculate delivery, operating and net margin with a worked example.",
     "img": "/images/journal/marketing-agency-profit-margins-20261002.webp",
     "alt": "Agency owner reviewing a monthly income statement and calculator while colleagues work in a studio.",
     "tag": "Planning Guides",
-    "date": "Updated Nov 2, 2026"
+    "date": "Updated Dec 19, 2026"
   },
   {
     "url": "/journal/purchase-order-tracker/",
@@ -1411,11 +1411,11 @@ var posts = [
   {
     "url": "/journal/saas-business-plan-template-example/",
     "title": "SaaS Business Plan Template: Runway and Subscription Math",
-    "excerpt": "Copy a SaaS business plan template with customer evidence, acquisition tests, subscriber assumptions, costs, cash limits and dated decisions.",
+    "excerpt": "Free SaaS business plan template (Word + PDF) with a worked example: customer evidence, MRR bridge, churn, costs, cash runway and dated decision gates.",
     "img": "/images/journal/saas-business-plan-template-example-v2.jpg",
     "alt": "Founder reviewing subscriber growth and cash runway charts under SaaS Business Plan",
     "tag": "Planning Guides",
-    "date": "Updated Oct 30, 2026"
+    "date": "Updated Dec 19, 2026"
   },
   {
     "url": "/journal/small-business-budget-example/",
