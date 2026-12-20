@@ -356,6 +356,42 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/brain-dump-template/",
+    "title": "Brain Dump: How to Do One (Free Printable Template)",
+    "excerpt": "How to do a brain dump in 10 minutes, then sort it into four boxes so it turns into next steps. Free printable brain dump template with capture, sort and example pages.",
+    "img": "/images/journal/brain-dump-template-20261220.jpg",
+    "alt": "Brain dump template: scattered sticky notes sorted into do this week, schedule later, ask or delegate, and park or let go boxes",
+    "tag": "Planning Guides",
+    "date": "Dec 20, 2026"
+  },
+  {
+    "url": "/journal/how-to-use-a-planner/",
+    "title": "How to Use a Planner: A Simple Routine That Sticks",
+    "excerpt": "How to use a planner in three layers (monthly, weekly, daily) with three short habits that take under an hour a week. Includes a 7-day starter plan and fixes for common problems.",
+    "img": "/images/journal/how-to-use-a-planner-20261220.jpg",
+    "alt": "Three planner layers: monthly page, weekly spread and daily page, each with how often and how long to use it",
+    "tag": "Planning Guides",
+    "date": "Dec 20, 2026"
+  },
+  {
+    "url": "/journal/monthly-reset-routine-checklist/",
+    "title": "Monthly Reset Routine: A Free Checklist for a 1-Hour Reset",
+    "excerpt": "A monthly reset routine in 5 steps and about 55 minutes: look back, money, calendar, priorities and space. Free printable checklist with a filled January example.",
+    "img": "/images/journal/monthly-reset-routine-checklist-20261220.jpg",
+    "alt": "Monthly reset checklist for January 2027 with look back, money, calendar, priorities and space sections ticked off",
+    "tag": "Planning Guides",
+    "date": "Dec 20, 2026"
+  },
+  {
+    "url": "/journal/planner-ideas-what-to-put-in-a-planner/",
+    "title": "Planner Ideas: 80 Things to Put in Your Planner (and Where)",
+    "excerpt": "80 practical planner ideas grouped into 8 sections, from bill dates and meal plans to habit trackers and reflection prompts, with the page each one belongs on.",
+    "img": "/images/journal/planner-ideas-20261220.jpg",
+    "alt": "Eight planner idea sections with counts: calendar, money, home, health, work, goals, lists and reflection",
+    "tag": "Planning Guides",
+    "date": "Dec 20, 2026"
+  },
+  {
     "url": "/journal/2026-monthly-planner-free-layouts/",
     "title": "2026 Monthly Planner: Free Layouts and Where to Get One",
     "excerpt": "Find a 2026 monthly planner layout, compare free and paid formats, and learn how to set up a realistic month with a worked example.",
