@@ -4560,6 +4560,11 @@
       "revision": "3defe97e0bd9fa2ca9bb3f1d65be08f92a3b548e03fcc6d0e711737c430bd0f2",
       "status": "needs_review",
       "attemptedAt": "2026-12-22T04:20:45.002164+00:00"
+    },
+    "https://nexalyplanner.com/journal/how-to-use-a-planner/|facebook": {
+      "revision": "51cde4e5dc3a667a3b93e403866b9e1dadb28876d54c4f773832489cbe3fd08a",
+      "status": "attempting",
+      "attemptedAt": "2026-12-22T04:20:54.969314+00:00"
     }
   },
   "firstTestCompleted": true
