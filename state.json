@@ -4590,6 +4590,11 @@
       "revision": "5955e1cc836328fe91e022066a154968ed37e8a80a5ca763d0346bfad704bb84",
       "status": "needs_review",
       "attemptedAt": "2026-12-22T04:21:19.975919+00:00"
+    },
+    "https://nexalyplanner.com/journal/planner-ideas-what-to-put-in-a-planner/|facebook": {
+      "revision": "7a76e52a6bf596f9efa166404fbb6664c51f229dda33780dcf3a9bafe7282510",
+      "status": "attempting",
+      "attemptedAt": "2026-12-22T04:21:26.370883+00:00"
     }
   },
   "firstTestCompleted": true
