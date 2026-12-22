@@ -39,6 +39,14 @@ Git push transport failures retry safely. Timeouts or uncertain publishing respo
 `needs_review` and never automatically retried. Reconcile Make history and actual social posts
 before changing that record. Other destinations continue when one fails.
 
+A run fails only for its own deliveries. Older `needs_review` records are shown as a warning.
+The webhook's answer is written to the run log and to the record's `reason`. HTTP 404, 410 and
+429 mean Make refused the delivery: it is marked `rejected`, the run stops and the next run
+retries it. An `Accepted` answer means Make only queued the data: it is marked `needs_review`
+and the run stops. Before switching the scenario back on, check its webhook queue, because
+queued deliveries can be published then. At most five pages are sent per run, new pages first;
+the rest wait for later runs.
+
 Repository variable `NEXALY_SOCIAL_DESTINATIONS` can limit destinations to a comma-separated
 subset of `facebook,instagram,pinterest,youtube`. Do not enable an untested destination.
 Both brands share the Make account's existing credit allowance; no additional paid bridge

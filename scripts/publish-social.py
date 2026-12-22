@@ -7,6 +7,7 @@ import io
 import subprocess
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,6 +21,40 @@ video_spec = importlib.util.spec_from_file_location('social_video', ROOT / 'scri
 video_module = importlib.util.module_from_spec(video_spec)
 video_spec.loader.exec_module(video_module)
 BRANCH = 'social-publish-state'
+# A site-wide edit must not send dozens of posts at once or drain the Make allowance.
+# Pages over the limit stay pending and go out on later runs, new pages first.
+MAX_PAGES_PER_RUN = 5
+
+class DeliveryStopped(Exception):
+    """The Make scenario is not processing deliveries, so sending more is pointless."""
+    def __init__(self, reason, status):
+        super().__init__(reason)
+        self.status = status
+
+def deliver(webhook, payload):
+    """Send one delivery and return the confirmed post ID."""
+    req = urllib.request.Request(webhook, data=json.dumps(payload).encode(),
+                                 headers={'Content-Type': 'application/json'}, method='POST')
+    try:
+        with urllib.request.urlopen(req, timeout=120) as response:
+            body = response.read().decode('utf-8', 'replace')
+    except urllib.error.HTTPError as error:
+        body = error.read().decode('utf-8', 'replace')
+        reason = f'HTTP {error.code}: {body[:200]!r}'
+        # Make refuses these before a scenario runs, so nothing can have been published.
+        if error.code in (404, 410, 429):
+            raise DeliveryStopped(reason, 'rejected') from None
+        raise RuntimeError(reason) from None
+    if body.strip().lower() == 'accepted':
+        # Make only queued the data. It could still be published when the scenario resumes.
+        raise DeliveryStopped('Make queued the delivery without running the scenario', 'needs_review')
+    try:
+        result = json.loads(body)
+    except ValueError:
+        raise RuntimeError(f'Unexpected webhook response: {body[:200]!r}') from None
+    if not isinstance(result, dict) or not result.get('postId') or result.get('revision') != payload['revision']:
+        raise RuntimeError(f'Missing confirmed post ID: {body[:200]!r}')
+    return str(result['postId'])
 
 def now():
     return datetime.now(timezone.utc).isoformat()
@@ -113,37 +148,60 @@ def run():
                         'revision': item['revision'], 'status': 'baseline'}
         save('Baseline existing editorial content without archive publishing')
     failures = []
-    for item in feed['items']:
+    unresolved = 0
+    pages_sent = 0
+    deferred = 0
+    stopped = False
+    # Stable sort: pages never sent anywhere come before edited pages.
+    ordered = sorted(feed['items'], key=lambda item: any(
+        item['url'] + '|' + d in state['records'] for d in destinations))
+    for item in ordered:
         if test_url and item['url'] != test_url:
             continue
         pending = []
         for destination in destinations:
             previous = state['records'].get(item['url'] + '|' + destination, {})
             if previous.get('status') in ('attempting', 'needs_review'):
-                failures.append(item['url'] + '|' + destination)
-            elif previous.get('revision') != item['revision'] or (test_url == item['url'] and previous.get('status') == 'baseline'):
+                # Reported as a failure by the run that sent it; never retried automatically.
+                unresolved += 1
+            elif previous.get('status') == 'rejected' or previous.get('revision') != item['revision'] or (test_url == item['url'] and previous.get('status') == 'baseline'):
                 pending.append(destination)
         if not pending:
             continue
+        if stopped or pages_sent >= MAX_PAGES_PER_RUN:
+            deferred += 1
+            continue
         live = False
+        problem = ''
+        unreachable = False
         for attempt in range(12):
+            unreachable = False
             try:
                 req = urllib.request.Request(item['url'] + '?social_revision=' + item['revision'],
                                              headers={'Cache-Control': 'no-cache', 'User-Agent': 'NexalyPlanner-Live-Verification/1.0'})
                 with urllib.request.urlopen(req, timeout=15) as response:
                     source = response.read().decode('utf-8')
                 live = feed_module.content_hash(source) == item['contentHash']
+                problem = '' if live else 'live page differs from the repository'
                 if live:
                     with urllib.request.urlopen(item['imageSource'], timeout=15) as response:
                         live = image_matches(response.read(), (ROOT / item['imagePath']).read_bytes())
-            except Exception:
+                        problem = '' if live else 'live image differs from the repository'
+            except Exception as error:
                 live = False
+                problem = f'{type(error).__name__}: {error}'
+                unreachable = isinstance(error, OSError) and not isinstance(error, urllib.error.HTTPError)
             if live:
                 break
             time.sleep(15)
         if not live:
             failures.append(item['url'] + '|deployment-not-live')
+            print('Not verified live:', item['url'], problem)
+            if unreachable:
+                print('::error::The live site could not be reached, so no further pages were checked.')
+                break
             continue
+        pages_sent += 1
         filename = item['revision'] + '.jpg'
         target = directory / 'media' / filename
         with Image.open(ROOT / item['imagePath']) as original:
@@ -178,24 +236,32 @@ def run():
             payload = dict(item, kind=destination, image=destination_media, caption=caption,
                            title=item['title'][:100], description=item['description'][:700])
             try:
-                req = urllib.request.Request(webhook, data=json.dumps(payload).encode(),
-                                             headers={'Content-Type': 'application/json'}, method='POST')
-                with urllib.request.urlopen(req, timeout=120) as response:
-                    result = json.load(response)
-                if not result.get('postId') or result.get('revision') != item['revision']:
-                    raise ValueError('Missing confirmed post ID')
-            except Exception:
-                state['records'][key]['status'] = 'needs_review'
-                save('Flag uncertain ' + destination + ' delivery; never duplicate automatically')
+                post_id = deliver(webhook, payload)
+            except Exception as error:
+                state['records'][key]['status'] = getattr(error, 'status', 'needs_review')
+                reason = f'{type(error).__name__}: {error}'.replace(webhook, '[webhook]')
+                state['records'][key]['reason'] = reason
+                save('Flag ' + state['records'][key]['status'] + ' ' + destination + ' delivery')
                 failures.append(key)
+                print('Delivery failed', key, reason)
+                if isinstance(error, DeliveryStopped):
+                    stopped = True
+                    break
             else:
                 state['records'][key] = {'revision': item['revision'], 'status': 'published',
-                                         'postId': str(result['postId']), 'publishedAt': now()}
+                                         'postId': post_id, 'publishedAt': now()}
                 save('Record ' + destination + ' publication')
-                print('Published', destination, item['url'], result['postId'])
+                print('Published', destination, item['url'], post_id)
     if first_test:
         state['firstTestCompleted'] = True
         save('Record initial smoke-test completion; uncertain deliveries retain review status')
+    if unresolved:
+        print(f'::warning::{unresolved} earlier deliveries still need review; they are not retried.')
+    if deferred:
+        print(f'::notice::{deferred} changed pages were left for a later run.')
+    if stopped:
+        print('::error::The Make scenario is not processing deliveries. Check that it is on, '
+              'its credits and its connections. Remaining pages were not sent.')
     if failures:
         raise RuntimeError('Some deliveries need review: ' + ', '.join(failures))
     print('Social publication state saved. No duplicate archive deliveries.')

@@ -79,13 +79,78 @@ class DeliveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError, 'need review'):
                     publisher.run()
                 self.assertEqual(calls[3:], ['facebook', 'instagram', 'pinterest'], 'One failure must not stop other destinations')
-                with self.assertRaisesRegex(RuntimeError, 'need review'):
-                    publisher.run()
+                publisher.run()
                 self.assertEqual(len(calls), 6, 'Ambiguous timeout must never retry automatically')
                 state = json.loads(original_run(['git', '--git-dir', str(remote), 'show',
                                                  'social-publish-state:state.json'], text=True, capture_output=True, check=True).stdout)
                 self.assertEqual(state['records'][item['url'] + '|facebook']['status'], 'needs_review')
                 self.assertEqual(state['records'][item['url'] + '|instagram']['status'], 'published')
+
+    def simulate(self, answers, pages=1, runs=1):
+        """Publish new pages against scripted webhook answers; return calls and state."""
+        base = publisher.feed_module.build_feed()['items'][0]
+        source = (ROOT / base['url'].split('nexalyplanner.com/')[1] / 'index.html').read_bytes()
+        image = (ROOT / base['imagePath']).read_bytes()
+        items = [dict(base, url=base['url'] + f'p{n}/', revision=f'r{n}') for n in range(pages)]
+        calls, original_run = [], subprocess.run
+        with tempfile.TemporaryDirectory() as tmp:
+            remote, seed = Path(tmp) / 'remote.git', Path(tmp) / 'seed'
+            for args in (['init', '--bare', str(remote)], ['init', str(seed)]):
+                original_run(['git', *args], check=True, capture_output=True)
+            (seed / 'state.json').write_text('{"version": 1, "records": {}, "firstTestCompleted": true}')
+            for args in (['add', '.'], ['-c', 'user.name=t', '-c', 'user.email=t@t.invalid', 'commit', '-m', 's'],
+                         ['push', str(remote), 'HEAD:refs/heads/social-publish-state']):
+                original_run(['git', *args], cwd=seed, check=True, capture_output=True)
+            def local_git(args, **kwargs):
+                if args[:4] == ['git', 'remote', 'add', 'origin']:
+                    args = [*args[:4], str(remote)]
+                return original_run(args, **kwargs)
+            def request(req, **kwargs):
+                url = req.full_url if isinstance(req, publisher.urllib.request.Request) else req
+                if url == 'https://test.invalid/webhook':
+                    payload = json.loads(req.data)
+                    calls.append(payload['url'] + '|' + payload['kind'])
+                    answer = answers[min(len(calls), len(answers)) - 1]
+                    if isinstance(answer, int):
+                        raise publisher.urllib.error.HTTPError(url, answer, 'refused', {}, io.BytesIO(b'refused'))
+                    return Response(answer or json.dumps({'postId': 'x', 'revision': payload['revision']}).encode())
+                return Response(source if url.startswith(base['url']) else image)
+            env = {'MAKE_NEXALY_SOCIAL_WEBHOOK_URL': 'https://test.invalid/webhook', 'GITHUB_REPOSITORY': 'test/repo',
+                   'SOCIAL_DESTINATIONS': 'facebook,instagram', 'SOCIAL_TEST_URL': '', 'SOCIAL_FIRST_TEST_URL': ''}
+            with patch.dict(os.environ, env), patch.object(publisher.subprocess, 'run', side_effect=local_git), \
+                 patch.object(publisher.urllib.request, 'urlopen', side_effect=request), \
+                 patch.object(publisher.feed_module, 'build_feed', side_effect=lambda: {'items': items}), \
+                 patch.object(publisher.time, 'sleep'):
+                for _ in range(runs):
+                    try:
+                        publisher.run()
+                    except RuntimeError:
+                        pass
+            state = json.loads(original_run(['git', '--git-dir', str(remote), 'show', 'social-publish-state:state.json'],
+                                            text=True, capture_output=True, check=True).stdout)
+        return calls, state['records']
+
+    def test_refused_delivery_stops_and_retries_later(self):
+        calls, records = self.simulate([410], pages=3)
+        self.assertEqual(len(calls), 1, 'An inactive scenario must not receive more deliveries')
+        self.assertEqual([r['status'] for r in records.values()], ['rejected'])
+        self.assertNotIn('test.invalid', json.dumps(records), 'Webhook address must stay private')
+        calls, records = self.simulate([410, None], pages=1, runs=2)
+        self.assertEqual(len(calls), 3)
+        self.assertEqual({r['status'] for r in records.values()}, {'published'})
+
+    def test_queued_delivery_is_never_resent(self):
+        calls, records = self.simulate([b'Accepted', None], pages=1, runs=2)
+        self.assertEqual([c.split('|')[1] for c in calls], ['facebook', 'instagram'])
+        self.assertEqual([r['status'] for r in records.values()], ['needs_review', 'published'])
+
+    def test_page_limit_defers_remaining_pages(self):
+        limit = publisher.MAX_PAGES_PER_RUN
+        calls, _ = self.simulate([None], pages=limit + 2)
+        self.assertEqual(len(calls), limit * 2)
+        calls, _ = self.simulate([None], pages=limit + 2, runs=2)
+        self.assertEqual(len(calls), (limit + 2) * 2)
+        self.assertEqual(len(set(calls)), len(calls))
 
 if __name__ == '__main__':
     unittest.main()
