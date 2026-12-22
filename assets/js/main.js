@@ -356,6 +356,33 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/chore-chart-for-adults/",
+    "title": "Chore Chart for Adults: A Free Printable and a Fair Way to Split Chores",
+    "excerpt": "Free printable chore chart for adults, roommates and couples, with chore lists by frequency, a minutes-based fair split worksheet and a filled example for a two-person home.",
+    "img": "/images/journal/chore-chart-for-adults-20261222.jpg",
+    "alt": "Weekly chore chart for adults with names, daily tick boxes and minutes per chore for a two-person home",
+    "tag": "Planning Guides",
+    "date": "Dec 22, 2026"
+  },
+  {
+    "url": "/journal/lot-number-format-examples/",
+    "title": "Lot Number Format: 8 Examples and How to Create Your Own",
+    "excerpt": "Lot number format examples for small makers and food, cosmetic and supplement brands: date codes, Julian codes, product plus date plus sequence, and the rules that keep them traceable.",
+    "img": "/images/journal/lot-number-format-examples-20261222.jpg",
+    "alt": "Product labels showing different lot number formats such as 270115-01 and CND-27015-A with a Julian date chart",
+    "tag": "Planning Guides",
+    "date": "Dec 22, 2026"
+  },
+  {
+    "url": "/journal/yard-sale-pricing-guide/",
+    "title": "Yard Sale Pricing Guide: What to Charge for 15 Common Items",
+    "excerpt": "Yard sale pricing guide with a price chart for 15 common items, the 10 to 30 percent rule, how to price fast, haggling and end-of-day discounts, plus free printable price signs.",
+    "img": "/images/journal/yard-sale-pricing-guide-20261222.jpg",
+    "alt": "Yard sale table with clothes, books and kitchenware labeled with colored price stickers and a printed price chart",
+    "tag": "Planning Guides",
+    "date": "Dec 22, 2026"
+  },
+  {
     "url": "/journal/brain-dump-template/",
     "title": "Brain Dump: How to Do One (Free Printable Template)",
     "excerpt": "How to do a brain dump in 10 minutes, then sort it into four boxes so it turns into next steps. Free printable brain dump template with capture, sort and example pages.",
