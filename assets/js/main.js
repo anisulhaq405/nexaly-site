@@ -403,20 +403,20 @@ var posts = [
   {
     "url": "/journal/monthly-planner-2027/",
     "title": "2027 Monthly Planner: Free Printable PDF with US Holidays",
-    "excerpt": "Free 2027 monthly planner PDF: 12 dated Sunday-first months, a year-at-a-glance page and US federal holidays marked, plus a worked January setup.",
+    "excerpt": "Free 2027 monthly planner PDF: 12 dated months with Sunday or Monday start, a year-at-a-glance page and US federal holidays marked, plus a worked January setup.",
     "img": "/images/journal/monthly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 monthly planner cover showing a dated January 2027 page with New Year's Day and MLK Jr. Day marked, beside mini calendars for February to December with US federal holidays shaded",
     "tag": "Planning Guides",
-    "date": "Updated Dec 11, 2026"
+    "date": "Updated Dec 22, 2026"
   },
   {
     "url": "/journal/weekly-planner-2027/",
     "title": "2027 Weekly Planner: Free Printable PDF, All 53 Weeks Dated",
-    "excerpt": "Free 2027 weekly planner PDF with 53 dated Sunday-to-Saturday weeks, top-3 outcomes, carry-forward and review boxes, and US federal holidays.",
+    "excerpt": "Free 2027 weekly planner PDF with 53 dated weeks, Sunday-to-Saturday or Monday start with ISO week numbers, top-3 outcomes, review boxes and US holidays.",
     "img": "/images/journal/weekly-planner-2027-cover-20261210.jpg",
     "alt": "Free 2027 weekly planner cover showing the dated week of January 3 to 9, 2027 with time blocks, top 3 outcomes and a 53-week strip with holiday weeks marked",
     "tag": "Planning Guides",
-    "date": "Updated Dec 11, 2026"
+    "date": "Updated Dec 22, 2026"
   },
   {
     "url": "/journal/personal-mission-statement-examples/",

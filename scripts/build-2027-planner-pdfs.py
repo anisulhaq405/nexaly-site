@@ -42,29 +42,30 @@ def holidays(year):
 HOL = holidays(YEAR)
 
 
-def footer(c, w, text):
+def footer(c, w, text, monday=False):
     c.setStrokeColor(LINE); c.line(40, 34, w - 40, 34)
     c.setFont('NX', 7.5); c.setFillColor(MUTED)
     c.drawString(40, 22, text)
-    c.drawRightString(w - 40, 22, 'Free printable from nexalyplanner.com · Sunday-first · US federal holidays labeled')
+    first = 'Monday-first' if monday else 'Sunday-first'
+    c.drawRightString(w - 40, 22, f'Free printable from nexalyplanner.com · {first} · US federal holidays labeled')
 
 
-def monthly(path):
+def monthly(path, monday=False):
     w, h = 612, 792
     c = canvas.Canvas(str(path), pagesize=(w, h))
     c.setTitle(f'Free {YEAR} Monthly Planner | NexalyPlanner'); c.setAuthor('NexalyPlanner')
     # Year at a glance
     c.setFillColor(NAVY); c.setFont('NXBold', 24); c.drawString(40, h - 62, f'{YEAR} year at a glance')
     c.setFont('NX', 9.5); c.setFillColor(MUTED)
-    c.drawString(40, h - 80, 'Sunday-first calendars. Shaded dates are US federal holidays (statutory date; the observed day can differ).')
-    cal = calendar.Calendar(firstweekday=6)
+    c.drawString(40, h - 80, ('Monday-first' if monday else 'Sunday-first') + ' calendars. Shaded dates are US federal holidays (statutory date; the observed day can differ).')
+    cal = calendar.Calendar(firstweekday=0 if monday else 6)
     bw, bh = 166, 150
     for m in range(1, 13):
         col, row = (m - 1) % 3, (m - 1) // 3
         x0, y0 = 40 + col * (bw + 10), h - 108 - row * (bh + 6)
         c.setFillColor(TEAL); c.setFont('NXBold', 10.5); c.drawString(x0, y0, calendar.month_name[m])
         c.setFont('NX', 7); c.setFillColor(MUTED)
-        for i, dn in enumerate('SMTWTFS'):
+        for i, dn in enumerate('MTWTFSS' if monday else 'SMTWTFS'):
             c.drawCentredString(x0 + 11 + i * 23, y0 - 14, dn)
         for wi, week in enumerate(cal.monthdatescalendar(YEAR, m)):
             for di, d in enumerate(week):
@@ -78,7 +79,7 @@ def monthly(path):
     c.drawString(40, y + 13, 'US federal holidays in ' + str(YEAR) + ' (statutory dates):')
     items = [f'{d:%b} {d.day} {n}' for d, n in sorted(HOL.items())]
     for r in range(3): c.drawString(40, y - r * 11, ' · '.join(items[r * 4:r * 4 + 4]))
-    footer(c, w, f'{YEAR} monthly planner · page 1 of 13')
+    footer(c, w, f'{YEAR} monthly planner · page 1 of 13', monday)
     c.showPage()
     for m in range(1, 13):
         c.setFillColor(NAVY); c.setFont('NXBold', 26); c.drawString(40, h - 64, f'{calendar.month_name[m]} {YEAR}')
@@ -88,7 +89,8 @@ def monthly(path):
         rh = 330 / len(weeks) if len(weeks) > 5 else 66
         c.setFillColor(SOFT); c.rect(gx, gy - 16, w - 80, 16, stroke=0, fill=1)
         c.setFillColor(TEAL); c.setFont('NXBold', 8.5)
-        for i, dn in enumerate(['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']):
+        days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] if monday else ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+        for i, dn in enumerate(days):
             c.drawCentredString(gx + cw * i + cw / 2, gy - 12, dn)
         top = gy - 16
         c.setStrokeColor(LINE)
@@ -121,16 +123,17 @@ def monthly(path):
         k = 0
         while nb - 18 - k * 19 > 48:
             c.line(40, nb - 18 - k * 19, w - 40, nb - 18 - k * 19); k += 1
-        footer(c, w, f'{calendar.month_name[m]} {YEAR} · page {m + 1} of 13')
+        footer(c, w, f'{calendar.month_name[m]} {YEAR} · page {m + 1} of 13', monday)
         c.showPage()
     c.save()
 
 
-def weekly(path):
+def weekly(path, monday=False):
     w, h = 792, 612
     c = canvas.Canvas(str(path), pagesize=(w, h))
     c.setTitle(f'Free {YEAR} Weekly Planner | NexalyPlanner'); c.setAuthor('NexalyPlanner')
-    start = date(YEAR, 1, 1) - timedelta(days=(date(YEAR, 1, 1).weekday() + 1) % 7)
+    first = date(YEAR, 1, 1)
+    start = first - timedelta(days=first.weekday() if monday else (first.weekday() + 1) % 7)
     weeks = []
     d = start
     while d <= date(YEAR, 12, 31):
@@ -138,7 +141,9 @@ def weekly(path):
     for n, s in enumerate(weeks, 1):
         e = s + timedelta(days=6)
         c.setFillColor(NAVY); c.setFont('NXBold', 20)
-        c.drawString(40, h - 52, f'Week {n}: {s:%b} {s.day} – {e:%b} {e.day}, {e.year}')
+        iy, iw = s.isocalendar()[0], s.isocalendar()[1]
+        label = (f'ISO week {iw}' + (f' of {iy}' if iy != YEAR else '')) if monday else f'Week {n}'
+        c.drawString(40, h - 52, f'{label}: {s:%b} {s.day} – {e:%b} {e.day}, {e.year}')
         c.setFont('NX', 8.5); c.setFillColor(MUTED); c.drawRightString(w - 40, h - 50, 'Fixed commitments first, then next actions')
         cw = (w - 80 - 170) / 7
         gx, top, gh = 40, h - 72, 450
@@ -159,7 +164,7 @@ def weekly(path):
             for k in range(lines): c.line(sx, y0 - 30 - k * 21, w - 40, y0 - 30 - k * 21)
         c.setFont('NX', 8); c.setFillColor(MUTED)
         c.drawString(40, top - gh - 20, 'Review: What finished? What moves to next week? Which commitment needs a date confirmed?')
-        footer(c, w, f'{YEAR} weekly planner · week {n} of {len(weeks)}')
+        footer(c, w, f'{YEAR} weekly planner · page {n} of {len(weeks)}' if monday else f'{YEAR} weekly planner · week {n} of {len(weeks)}', monday)
         c.showPage()
     c.save()
     return len(weeks)
@@ -169,4 +174,6 @@ if __name__ == '__main__':
     out = ROOT / 'assets/downloads'
     monthly(out / f'{YEAR}-monthly-planner.pdf')
     n = weekly(out / f'{YEAR}-weekly-planner.pdf')
+    monthly(out / f'{YEAR}-monthly-planner-monday-start.pdf', monday=True)
+    weekly(out / f'{YEAR}-weekly-planner-monday-start.pdf', monday=True)
     print('built', n, 'weeks;', len(HOL), 'holidays:', sorted((d.isoformat(), k) for d, k in HOL.items()))
