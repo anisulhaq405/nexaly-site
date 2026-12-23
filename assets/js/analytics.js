@@ -51,6 +51,15 @@
       var sheetResources = {'1rxi5554h8Wfc3Vd66TY9_ZXuiTZZ3KBO8Lvcb_24bqM':'assignment-tracker-template','1XllAhmk7sDGlajM7xfy3xUhqeoF0X4-0SYIVk4L4d1Y':'13-week-cash-flow-forecast-template','1JaEvb77fWoaBfUc9_0Lo1L4kR9Tp-iP1znyYHaYqQrA':'purchase-order-tracker-template'};
       var sheetLink = url.pathname.match(/^\/spreadsheets\/d\/([A-Za-z0-9_-]+)\/copy$/);
       if (url.origin === 'https://docs.google.com' && sheetLink && sheetResources[sheetLink[1]]) window.gtag('event', 'template_open', {resource_id: sheetResources[sheetLink[1]], file_extension: 'google_sheets', page_location: location.origin + location.pathname, page_referrer: ''});
+      // Homepage: which section was clicked and where the link leads. Search words are never sent.
+      if (location.pathname === '/' && typeof anchor.closest === 'function') {
+        var area = anchor.closest('[data-home-section],header.nav,footer.site');
+        if (area) {
+          var areaName = area.getAttribute('data-home-section') || (area.tagName === 'HEADER' ? 'menu' : 'footer');
+          var goalTile = anchor.getAttribute('data-goal');
+          window.gtag('event', 'home_click', {link_id: goalTile ? 'tile-' + goalTile : areaName, link_url: url.origin + url.pathname, page_location: location.origin + '/', page_referrer: ''});
+        }
+      }
       if (url.origin === location.origin) {
         var resource = url.pathname.match(/^\/assets\/downloads\/([a-z0-9][a-z0-9-]*)\.(xlsx|pdf|html|txt|csv)$/i);
         if (resource) window.gtag('event', resource[2] === 'html' ? 'template_open' : 'template_download', {resource_id: resource[1], file_extension: resource[2], page_location: location.origin + location.pathname, page_referrer: ''});

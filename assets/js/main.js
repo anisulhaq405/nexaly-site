@@ -9,56 +9,17 @@ var $ = function(id){return document.getElementById(id);};
    Leave img/video/buyUrl as "" and a styled placeholder is shown until you add them. */
 var products = [
   {
-    "title": "Contribution Margin & Product Mix Planner",
-    "cat": "Digital Planners",
-    "desc": "Calculate contribution margin and break-even, compare pricing scenarios, and plan a product mix around limited capacity. Try the interactive demo.",
+    "title": "ConsignClear OS — Consignment Inventory & Payout Manager",
+    "cat": "Business Operating Systems",
+    "desc": "Track consignors, agreements, consigned inventory, fees, commission splits, refund adjustments and payouts in a private offline browser app.",
     "price": 11.99,
-    "img": "/images/products/contribution-margin-and-product-mix-planner/feature.jpg",
-    "thumb": "/images/products/contribution-margin-and-product-mix-planner/feature-thumb.webp",
+    "img": "/images/products/consignclear-os.webp",
+    "thumb": "/images/products/thumbs/consignclear-os-v3.webp?v=20260928g",
     "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7",
-    "url": "/planners/contribution-margin-and-product-mix-planner/",
-    "m1": "#ebdff1",
-    "m2": "#cce6db"
-  },
-  {
-    "title": "Client Capacity & Revenue Planner — Team Workload & Utilization",
-    "cat": "Digital Planners",
-    "desc": "Plan billable hours, spot overbooked weeks and estimate client slots and revenue. Test hiring and pricing scenarios in the live demo.",
-    "price": 11.99,
-    "img": "/images/products/client-capacity-and-revenue-planner/feature.jpg",
-    "thumb": "/images/products/client-capacity-and-revenue-planner/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S",
-    "url": "/planners/client-capacity-and-revenue-planner/",
-    "m1": "#e3efe5",
-    "m2": "#c5ded0"
-  },
-  {
-    "title": "AR Risk & Collections OS — Accounts Receivable Planner",
-    "cat": "Digital Planners",
-    "desc": "Track invoice aging, prioritize collections, record promises to pay and forecast expected receipts in an offline accounts receivable planner.",
-    "price": 11.99,
-    "img": "/images/products/accounts-receivable-risk-and-collections-os/feature.jpg",
-    "thumb": "/images/products/accounts-receivable-risk-and-collections-os/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9",
-    "url": "/planners/accounts-receivable-risk-and-collections-os/",
-    "m1": "#EEE5ED",
-    "m2": "#D9C5D5"
-  },
-  {
-    "title": "Owner Pay Planner — Owner Draw & Profit Distribution",
-    "cat": "Digital Planners",
-    "desc": "Plan owner draws, protect cash reserves and compare profit distributions in an offline HTML planner.",
-    "price": 11.99,
-    "img": "/images/products/owner-pay-planner/feature.jpg",
-    "thumb": "/images/products/owner-pay-planner/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx",
-    "url": "/planners/owner-pay-and-draw-planner/",
-    "m1": "#E9E3F6",
-    "m2": "#D5C8EB"
+    "buyUrl": "https://buy.polar.sh/polar_cl_D85h1GBWaERI0fcegEhl8vY6snPNJmMpzA5Yp1Nvl1Y",
+    "url": "/planners/consignclear-os/",
+    "m1": "#E9E8DB",
+    "m2": "#D6E9E4"
   },
   {
     "title": "Business Runway & Burn Rate OS — Offline Cash Runway Planner",
@@ -87,6 +48,46 @@ var products = [
     "m2": "#CDE8E3"
   },
   {
+    "title": "ADHD Digital Planner for Adults",
+    "cat": "Digital Planners",
+    "desc": "Plan your day with a brain dump, top-three tasks, time blocks and routines. Try this offline ADHD digital planner for adults. One-time $11.99.",
+    "price": 11.99,
+    "img": "/images/products/adhd-digital-planner.png",
+    "thumb": "/images/products/thumbs/adhd-digital-planner.webp?v=20260928b",
+    "fit": "contain",
+    "video": "",
+    "buyUrl": "",
+    "url": "/planners/adhd-digital-planner/",
+    "m1": "#EEEAFB",
+    "m2": "#DCE8F8"
+  },
+  {
+    "title": "Contribution Margin & Product Mix Planner",
+    "cat": "Digital Planners",
+    "desc": "Calculate contribution margin and break-even, compare pricing scenarios, and plan a product mix around limited capacity. Try the interactive demo.",
+    "price": 11.99,
+    "img": "/images/products/contribution-margin-and-product-mix-planner/feature.jpg",
+    "thumb": "/images/products/contribution-margin-and-product-mix-planner/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7",
+    "url": "/planners/contribution-margin-and-product-mix-planner/",
+    "m1": "#ebdff1",
+    "m2": "#cce6db"
+  },
+  {
+    "title": "Owner Pay Planner — Owner Draw & Profit Distribution",
+    "cat": "Digital Planners",
+    "desc": "Plan owner draws, protect cash reserves and compare profit distributions in an offline HTML planner.",
+    "price": 11.99,
+    "img": "/images/products/owner-pay-planner/feature.jpg",
+    "thumb": "/images/products/owner-pay-planner/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx",
+    "url": "/planners/owner-pay-and-draw-planner/",
+    "m1": "#E9E3F6",
+    "m2": "#D5C8EB"
+  },
+  {
     "title": "Agency Client Profitability & Capacity OS",
     "cat": "Business Operating Systems",
     "desc": "Track client margin, loaded delivery costs, team capacity, retainers and project fees in a private offline browser app.",
@@ -113,17 +114,30 @@ var products = [
     "m2": "#D7E7EE"
   },
   {
-    "title": "ConsignClear OS — Consignment Inventory & Payout Manager",
-    "cat": "Business Operating Systems",
-    "desc": "Track consignors, agreements, consigned inventory, fees, commission splits, refund adjustments and payouts in a private offline browser app.",
+    "title": "Client Capacity & Revenue Planner — Team Workload & Utilization",
+    "cat": "Digital Planners",
+    "desc": "Plan billable hours, spot overbooked weeks and estimate client slots and revenue. Test hiring and pricing scenarios in the live demo.",
     "price": 11.99,
-    "img": "/images/products/consignclear-os.webp",
-    "thumb": "/images/products/thumbs/consignclear-os-v3.webp?v=20260928g",
+    "img": "/images/products/client-capacity-and-revenue-planner/feature.jpg",
+    "thumb": "/images/products/client-capacity-and-revenue-planner/feature-thumb.webp",
     "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_D85h1GBWaERI0fcegEhl8vY6snPNJmMpzA5Yp1Nvl1Y",
-    "url": "/planners/consignclear-os/",
-    "m1": "#E9E8DB",
-    "m2": "#D6E9E4"
+    "buyUrl": "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S",
+    "url": "/planners/client-capacity-and-revenue-planner/",
+    "m1": "#e3efe5",
+    "m2": "#c5ded0"
+  },
+  {
+    "title": "AR Risk & Collections OS — Accounts Receivable Planner",
+    "cat": "Digital Planners",
+    "desc": "Track invoice aging, prioritize collections, record promises to pay and forecast expected receipts in an offline accounts receivable planner.",
+    "price": 11.99,
+    "img": "/images/products/accounts-receivable-risk-and-collections-os/feature.jpg",
+    "thumb": "/images/products/accounts-receivable-risk-and-collections-os/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9",
+    "url": "/planners/accounts-receivable-risk-and-collections-os/",
+    "m1": "#EEE5ED",
+    "m2": "#D9C5D5"
   },
   {
     "title": "CalibraTrack OS — Calibration & Instrument Service Manager",
@@ -176,20 +190,6 @@ var products = [
     "url": "/planners/digital-homeschool-planner/",
     "m1": "#DDE8F5",
     "m2": "#D5E5F0"
-  },
-  {
-    "title": "ADHD Digital Planner for Adults",
-    "cat": "Digital Planners",
-    "desc": "Plan your day with a brain dump, top-three tasks, time blocks and routines. Try this offline ADHD digital planner for adults. One-time $11.99.",
-    "price": 11.99,
-    "img": "/images/products/adhd-digital-planner.png",
-    "thumb": "/images/products/thumbs/adhd-digital-planner.webp?v=20260928b",
-    "fit": "contain",
-    "video": "",
-    "buyUrl": "",
-    "url": "/planners/adhd-digital-planner/",
-    "m1": "#EEEAFB",
-    "m2": "#DCE8F8"
   },
   {
     "title": "Boutique Business Planner — Orders, Inventory, Pricing & Profit Dashboard",
