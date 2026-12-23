@@ -1,0 +1,46 @@
+/* Fill-in tools on template pages (assets/js/template-tools/). Scoped to .tt so the page styles stay as they are. */
+.tt.worksheet{--tt-accent:#12645e;--tt-soft:#e8f3ef;--tt-line:#c4d9d5;margin:20px 0 30px;padding:22px;border-radius:14px;box-shadow:0 6px 24px #16304412;scroll-margin-top:90px}
+.tt h2{margin:.1em 0 .3em}.tt .tt-ui h3{margin:1.5em 0 .5em;font-size:19px;line-height:1.3}
+.tt .tt-lead{margin:0 0 14px}.tt .tt-hint{font-size:14px;color:#4c6068;margin:.3em 0 .8em}
+.tt .tt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0;align-items:end}
+.tt .tt-ui label{font-size:14px;font-weight:650;line-height:1.35;min-width:0}
+.tt .tt-ui input,.tt .tt-ui select,.tt .tt-ui textarea{display:block;width:100%;min-width:0;box-sizing:border-box;min-height:42px;margin-top:4px;padding:8px 9px;font:400 16px/1.35 system-ui,sans-serif;border:1px solid #819c99;border-radius:7px}
+.tt .tt-ui textarea{min-height:76px}.tt .tt-ui input[type=color]{padding:3px;height:42px}
+.tt .tt-ui label.tt-check{display:flex;gap:9px;align-items:center;min-height:42px}.tt .tt-ui label.tt-check input{width:20px;height:20px;min-height:0;margin:0;flex:none}
+.tt .tt-ui button{font:650 15px/1.3 system-ui,sans-serif;min-height:42px;margin:0;padding:9px 14px;border:1px solid var(--tt-accent);border-radius:8px;background:#fff;color:var(--tt-accent);cursor:pointer}
+.tt .tt-ui button.tt-main,.tt .tt-ui button[aria-pressed=true],.tt .tt-ui button[aria-selected=true]{background:var(--tt-accent);color:#fff}
+.tt .tt-ui button:disabled{opacity:.5;cursor:default}
+.tt :focus-visible{outline:3px solid #bc5a3a;outline-offset:2px}
+.tt .tt-bar{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.tt .tt-foot{border-top:1px solid var(--tt-line);padding-top:14px;margin-top:22px}
+.tt .tt-file{display:inline-flex;align-items:center;min-height:42px;box-sizing:border-box;padding:9px 14px;border:1px solid var(--tt-accent);border-radius:8px;color:var(--tt-accent);cursor:pointer;font-size:15px!important}
+.tt .tt-file input{position:absolute;width:1px!important;height:1px;min-height:0!important;opacity:0;margin:0!important;padding:0!important}.tt .tt-file:focus-within{outline:3px solid #bc5a3a;outline-offset:2px}
+.tt .tt-msg{min-height:1.5em;margin:8px 0;font-weight:650;color:#7a3b1f}
+.tt .tt-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+.tt .tt-stat{background:var(--tt-soft);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.35}.tt .tt-stat b{display:block;font-size:22px;line-height:1.25;overflow-wrap:anywhere}
+.tt .tt-warn{background:#fff3e6;border-left:4px solid #bc5a3a;padding:10px 14px;margin:10px 0;font-size:15px}
+.tt .tt-note{background:var(--tt-soft);padding:12px 14px;border-radius:10px;font-size:15px;margin:10px 0}
+/* Editable rows: one line per row on wide screens, a labelled card per row on phones */
+.tt .tt-row{display:grid;gap:8px;align-items:end;margin:0 0 8px}.tt .tt-row button{padding:9px 6px}
+.tt .tt-headrow{font-size:13px;font-weight:700;color:#4c6068;margin-bottom:2px;align-items:end;line-height:1.25}
+@media(min-width:761px){.tt .tt-row label>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.tt .tt-row label input,.tt .tt-row label select,.tt .tt-row label textarea{margin-top:0}}
+@media(max-width:760px){.tt.worksheet{padding:16px 13px}.tt .tt-headrow{display:none}.tt .tt-row{grid-template-columns:1fr 1fr!important;border:1px solid var(--tt-line);border-radius:10px;padding:11px;margin-bottom:11px}.tt .tt-row .tt-wide{grid-column:1/-1}.tt .tt-row button{grid-column:1/-1}.tt .tt-bar>*{flex:1 1 auto;justify-content:center;text-align:center}}
+.tt .tt-scroll{overflow-x:auto;max-width:100%}
+.tt .tt-ui table{font-size:14px}.tt .tt-ui td,.tt .tt-ui th{padding:7px 9px}
+.tt .tt-ok{color:#1d6b3a;font-weight:700}.tt .tt-soon{color:#8a5200;font-weight:700}.tt .tt-late{color:#a32d20;font-weight:700}
+.tt .tt-prog{height:12px;border-radius:6px;background:#dbe6e3;overflow:hidden;min-width:90px}.tt .tt-prog i{display:block;height:100%;background:var(--tt-accent)}
+.tt details{margin:12px 0;border:1px solid var(--tt-line);border-radius:10px;padding:10px 14px}.tt summary{cursor:pointer;font-weight:650}
+/* Print preview */
+.tt .print-sheet{display:block;background:#dfe8e6;border-radius:10px;padding:14px;overflow:hidden;margin-top:6px}
+.tt .tt-page{position:relative;box-sizing:border-box;background:#fff;color:#16252c;margin:0 auto 14px;overflow:hidden;box-shadow:0 2px 10px #0002;line-height:1.3;zoom:var(--tt-zoom,1);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.tt .tt-doc{box-sizing:border-box;background:#fff;color:#16252c;margin:0 auto;padding:26px;max-width:816px;font-size:13px;line-height:1.45;box-shadow:0 2px 10px #0002;overflow-x:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.tt .tt-doc h3{font-size:22px;line-height:1.2;margin:0 0 6px}.tt .tt-doc h4{font-size:15px;margin:16px 0 5px;color:#12454a}
+.tt .print-sheet p{min-height:0;margin:.35em 0;white-space:pre-line}
+.tt .print-sheet table{font-size:12px;width:100%}.tt .print-sheet td,.tt .print-sheet th{padding:5px 7px;overflow-wrap:anywhere}.tt .print-sheet td.n,.tt .print-sheet th.n{text-align:right;white-space:nowrap}
+.tt .print-sheet .tt-tight td,.tt .print-sheet .tt-tight th{padding:2.5px 7px;font-size:11.5px}.tt .print-sheet .tt-tight{font-size:12px;line-height:1.35}.tt .tt-tight h4{margin:10px 0 3px}
+.tt .tt-credit{font-size:9px;color:#5c6f75;margin-top:12px!important}
+@media print{
+.tt.worksheet{margin:0!important;padding:0!important;border:0;border-radius:0;box-shadow:none}
+.tt .print-sheet{padding:0;margin:0;background:none;border-radius:0;overflow:visible}
+.tt .tt-page{zoom:1;margin:0;box-shadow:none;break-after:page;break-inside:avoid}.tt .tt-page:last-child{break-after:auto}
+.tt .tt-doc{max-width:none;padding:0;box-shadow:none;overflow:visible}.tt .tt-doc tr,.tt .tt-doc .keep{break-inside:avoid}.tt .tt-doc h4{break-after:avoid}.tt .tt-doc thead{display:table-header-group}
+}
