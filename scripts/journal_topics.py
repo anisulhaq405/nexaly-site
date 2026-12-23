@@ -15,7 +15,7 @@ import html, re
 
 FALLBACK = 'more-guides'
 
-# Display order. `start` is the lead article; `guides` holds hand-written link
+# `start` is the lead article; `guides` holds hand-written link
 # text, listed first in this order. Everything else is added automatically.
 TOPICS = [
     {'id': 'business-planning', 'title': 'Business plans',
@@ -142,6 +142,23 @@ TOPICS = [
      'start': ('measurable-goal-setting-examples', 'SMART Goal Examples'), 'guides': {}},
 ]
 
+# What a visitor wants to do -> the topics shown for it, in order. Every topic
+# belongs to one goal. Icons are Lucide (ISC licence).
+GOALS = [
+    {'title': 'Start or fund a business', 'color': '#2563EB', 'topics': ['business-planning', 'industry-business-plans'],
+     'icon': '<rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" />'},
+    {'title': 'Manage money', 'color': '#0B7F56', 'topics': ['cash-flow', 'budgets-profit'],
+     'icon': '<rect width="20" height="12" x="2" y="6" rx="2" /> <circle cx="12" cy="12" r="2" /> <path d="M6 12h.01M18 12h.01" />'},
+    {'title': 'Run stock and operations', 'color': '#B4570A', 'topics': ['inventory-purchasing', 'orders-production', 'operations-records'],
+     'icon': '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" /> <path d="m7.5 4.27 9 5.15" />'},
+    {'title': 'Get more customers', 'color': '#C0317A', 'topics': ['sales-crm', 'marketing-content', 'day7-reporting-cluster'],
+     'icon': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" />'},
+    {'title': 'Save time with software', 'color': '#7147D8', 'topics': ['workflow-automation', 'ai-small-business', 'offline-software'],
+     'icon': '<rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" />'},
+    {'title': 'Plan my days and studies', 'color': '#06748C', 'topics': ['daily-study', 'dated-planners', 'planner-formats', 'study-homeschool', 'goals-home-routines'],
+     'icon': '<circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" />'},
+]
+
 # Order matters: specific subjects come before broad ones.
 RULES = [(topic, re.compile(pattern)) for topic, pattern in [
     ('ai-small-business', r'\b(ai|chatgpt|claude|gemini)\b'),
@@ -211,40 +228,68 @@ def group(articles):
 
 
 def render(articles):
-    """Return (html, urls of articles that fit no topic)."""
+    """Return (html, urls of articles that fit no topic).
+
+    Goals and tabs are plain anchors to the topics, so every guide is reachable
+    without JavaScript; the script in journal/index.html shows one topic at a time.
+    """
     grouped = group(articles)
-    fallback = {'id': FALLBACK, 'title': 'More guides', 'intro': 'Other planning guides from the Journal.',
-                'start': ('', ''), 'guides': {}}
     esc = lambda text: html.escape(text, quote=True)
-    sections = []
-    for topic in TOPICS + [fallback]:
-        members = {slug_of(article['url']): article for article in grouped[topic['id']]}
-        if not members:
-            continue
-        labels = dict(topic['guides'])
-        lead, lead_label = topic['start']
-        order = [slug for slug in labels if slug in members]
-        order += [slug for slug in members if slug not in labels and slug != lead]
-        if lead not in members:  # the lead article was removed or moved
-            lead = order.pop(0)
-            lead_label = short_label(members[lead]['title'])
-        link = lambda slug, label: f'<a href="{esc(members[slug]["url"])}">{esc(label)}</a>'
-        title, ident = esc(topic['title']), topic['id']
-        lines = [
-            f'          <section class="journal-topic" aria-labelledby="{ident}-title" id="{ident}">',
-            '            <div>',
-            f'              <h3 id="{ident}-title">{title}</h3>',
-            f'              <p>{esc(topic["intro"])}</p>',
-            f'              <p class="journal-topic-start">Start with {link(lead, lead_label)}</p>',
-            '            </div>']
-        if order:
-            lines += [
-                '            <details>',
-                f'              <summary>Related guides ({len(order)})</summary>',
-                f'              <ul aria-label="{title} related guides">']
-            lines += [f'              <li>{link(slug, labels.get(slug) or short_label(members[slug]["title"]))}</li>'
-                      for slug in order]
-            lines += ['            </ul>', '            </details>']
-        lines.append('          </section>')
-        sections.append('\n'.join(lines))
-    return '\n'.join(sections), [article['url'] for article in grouped[FALLBACK]]
+    topics = {topic['id']: topic for topic in TOPICS}
+    topics[FALLBACK] = {'id': FALLBACK, 'title': 'More guides', 'intro': 'Other planning guides from the Journal.',
+                        'start': ('', ''), 'guides': {}}
+    more = {'title': 'See more guides', 'color': '#334155', 'topics': [FALLBACK], 'icon': GOALS[0]['icon']}
+    goals = []
+    for goal in GOALS + [more]:
+        filled = [topics[ident] for ident in goal['topics'] if grouped[ident]]
+        if filled:
+            goals.append((goal, filled))
+
+    lines = ['        <nav class="journal-goals" aria-label="Choose what you want to do">']
+    for goal, filled in goals:
+        lines.append(f'          <a href="#{filled[0]["id"]}" style="--c:{goal["color"]}">'
+                     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+                     f'stroke-linejoin="round" aria-hidden="true">{goal["icon"]}</svg><span>{esc(goal["title"])}</span></a>')
+    lines.append('        </nav>')
+    for goal, filled in goals:
+        lines.append(f'        <div class="journal-goal" style="--c:{goal["color"]}">')
+        lines.append(f'          <nav class="journal-topic-tabs" aria-label="{esc(goal["title"])} topics">')
+        lines += [f'            <a href="#{topic["id"]}">{esc(topic["title"])}</a>' for topic in filled]
+        lines.append('          </nav>')
+        for topic in filled:
+            lines += render_topic(topic, grouped[topic['id']], esc)
+        lines.append('        </div>')
+    return '\n'.join(lines), [article['url'] for article in grouped[FALLBACK]]
+
+
+def render_topic(topic, articles, esc):
+    """One topic: the lead and two more guides with covers, then the rest as links."""
+    members = {slug_of(article['url']): article for article in articles}
+    labels = dict(topic['guides'])
+    lead, lead_label = topic['start']
+    order = [slug for slug in labels if slug in members]
+    order += [slug for slug in members if slug not in labels and slug != lead]
+    if lead in members:
+        labels[lead] = lead_label
+        order.insert(0, lead)
+    label = lambda slug: esc(labels.get(slug) or short_label(members[slug]['title']))
+    ident = topic['id']
+    lines = [
+        f'          <section class="journal-topic" aria-labelledby="{ident}-title" id="{ident}">',
+        f'            <h3 id="{ident}-title">{esc(topic["title"])}</h3>',
+        f'            <p>{esc(topic["intro"])}</p>',
+        '            <div class="journal-topic-lead">']
+    for number, slug in enumerate(order[:3]):
+        start = '' if number else '<small>Start here</small>'
+        lines.append(f'              <a href="{esc(members[slug]["url"])}"><img src="{esc(members[slug]["img"])}" alt="" '
+                     f'width="600" height="400" loading="lazy" decoding="async"><span><b>{label(slug)}</b>{start}</span></a>')
+    lines.append('            </div>')
+    rest = order[3:]
+    if rest:
+        lines += ['            <details>',
+                  f'              <summary>{len(rest)} more guide{"s" if len(rest) != 1 else ""}</summary>',
+                  '              <ul>']
+        lines += [f'                <li><a href="{esc(members[slug]["url"])}">{label(slug)}</a></li>' for slug in rest]
+        lines += ['              </ul>', '            </details>']
+    lines.append('          </section>')
+    return lines

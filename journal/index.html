@@ -39,23 +39,42 @@
 </style>
 <meta name="twitter:image" content="https://nexalyplanner.com/images/og-default.jpg">
 <style id="journal-cover-ratio">.journal-card .pcover{aspect-ratio:3/2;background:#f3f1ea}.pcard.journal-card .pcover img{object-fit:contain;object-position:center}.pcard.journal-card:hover .pcover img{transform:none}</style><style id="journal-topic-styles">
-.journal-topics{margin:32px 0 48px;color:#23392f}
-.journal-topics-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:18px}
-.journal-topics h2,.journal-articles-title{font-size:clamp(1.65rem,3vw,2.35rem);margin:0}
-.journal-topics a{color:#155c56;text-underline-offset:3px}
-.journal-topics-header a,.journal-topic a{text-decoration:underline}
-.journal-topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px}
-.journal-topic{min-width:0;overflow-wrap:anywhere;padding:22px 24px;border:1px solid #bdcec7;border-radius:14px;background:#fff;scroll-margin-top:100px}
-.journal-topic:target{border-color:#155c56;background:#f3f8f5}
+.journal-topics{margin:32px 0 48px;padding:40px 0 44px;color:#10213a;background:#fff;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+.journal-topics-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:22px}
+.journal-topics h2{font-size:clamp(1.75rem,4vw,2.85rem);line-height:1.12;letter-spacing:-.045em;margin:0}
+.journal-articles-title{font-size:clamp(1.65rem,3vw,2.35rem);margin:0}
+.journal-topics-header a{color:#1d4ed8;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.journal-topics a:focus-visible,.journal-topics summary:focus-visible{outline:2px solid #1d4ed8;outline-offset:3px}
+.journal-goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.journal-goals a{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 18px;border-radius:16px;background:#f1f5f9;background:color-mix(in srgb,var(--c) 11%,#fff);color:#0b1f3a;font-size:17px;font-weight:600;line-height:1.25}
+.journal-goals svg{flex:none;width:26px;height:26px;color:var(--c)}
+.journal-goals a:hover{background:color-mix(in srgb,var(--c) 20%,#fff)}
+.journal-goals a[aria-current]{background:var(--c);color:#fff}
+.journal-goals a[aria-current] svg{color:#fff}
+.journal-goal{scroll-margin-top:100px;margin-top:26px;padding-top:22px;border-top:1px solid #dce5f0}
+.journal-topic-tabs{display:flex;flex-wrap:wrap;gap:4px 26px}
+.journal-topic-tabs a{display:inline-flex;align-items:center;min-height:44px;border-bottom:3px solid transparent;font-size:16px;font-weight:600;color:#52627a}
+.journal-topic-tabs a:hover{color:#0b1f3a}
+.journal-topic-tabs a[aria-current]{color:#0b1f3a;border-color:var(--c)}
+.journal-topic{padding-top:18px;overflow-wrap:break-word;scroll-margin-top:100px}
 .journal-topic h3{font-size:1.3rem;margin:0 0 7px}
-.journal-topic p{margin:0 0 12px}
-.journal-topic-start{font-weight:600}
-.journal-topic details{border-top:1px solid #dbe6df;padding-top:10px}
-.journal-topic summary{cursor:pointer;font-weight:600;color:#155c56;padding:4px 0}
-.journal-topic summary:focus-visible,.journal-topics a:focus-visible{outline:2px solid #155c56;outline-offset:4px}
-.journal-topic ul{margin:10px 0 0;padding-left:20px;display:grid;gap:7px}
-.journal-articles-title{margin:0 0 18px;scroll-margin-top:100px}
-@media(max-width:700px){.journal-topic-list{grid-template-columns:1fr}.journal-topic{padding:18px}}
+.journal-topic>p{margin:0 0 18px;color:#52627a;font-size:16px}
+.journal-topic-lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:20px}
+.journal-topic-lead img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f3f1ea;border-radius:16px}
+.journal-topic-lead b{display:block;margin-top:11px;font-size:17px;line-height:1.3;color:#0b1f3a}
+.journal-topic-lead small{font-size:14px;font-weight:600;color:var(--c)}
+.journal-topic-lead a:hover b,.journal-topic li a:hover{text-decoration:underline;text-underline-offset:3px}
+.journal-topic summary{list-style:none;display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:11px;background:#0b1f3a;color:#fff;font-weight:600;font-size:15px;cursor:pointer}
+.journal-topic summary::-webkit-details-marker{display:none}
+.journal-topic ul{list-style:none;margin:16px 0 0;padding:0;columns:3;column-gap:28px}
+.journal-topic li{break-inside:avoid}
+.journal-topic li a{display:block;padding:9px 0;border-top:1px solid #dce5f0;font-size:15px;line-height:1.4}
+.journal-topics.is-ready .journal-topic h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.journal-topics.is-ready .journal-goal:not(.is-open),.journal-topics.is-ready .journal-topic:not(.is-open){display:none}
+@media(max-width:980px){.journal-goals{grid-template-columns:repeat(2,minmax(0,1fr))}.journal-topic ul{columns:2}}
+@media(max-width:680px){.journal-topics{padding:28px 0 32px}.journal-goals{gap:10px}.journal-goals a{flex-direction:column;align-items:flex-start;gap:8px;padding:14px;font-size:15px}
+.journal-topic-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.journal-topic-tabs a{flex:none}
+.journal-topic-lead{grid-template-columns:1fr;gap:14px}.journal-topic-lead a{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;align-items:center}.journal-topic-lead b{margin:0;font-size:15.5px}.journal-topic-lead img{border-radius:12px}.journal-topic ul{columns:1}}
 </style><script id="nexaly-seo" type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://nexalyplanner.com/journal/#webpage", "url": "https://nexalyplanner.com/journal/", "name": "Small Business Planning Guides: Inventory, Orders & Content", "description": "Read NexalyPlanner guides for small business inventory, order tracking, sales systems, content planning, homeschool organization and student schedules.", "isPartOf": {"@id": "https://nexalyplanner.com/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexalyplanner.com/"}, {"@type": "ListItem", "position": 2, "name": "Small business planning guides for inventory, orders, content and growth", "item": "https://nexalyplanner.com/journal/"}]}]}</script>
 </head>
 <body>
@@ -87,377 +106,461 @@
       <div class="sec-head"><span class="eyebrow">The journal</span><h1>Small business planning guides for inventory, orders, content and growth</h1><p>Practical NexalyPlanner guides for business owners, boutique sellers, homeschool families and students who want cleaner planning systems.</p></div>
       <section class="journal-topics" aria-labelledby="journal-topics-title">
         <div class="journal-topics-header">
-          <h2 id="journal-topics-title">Explore by topic</h2>
+          <h2 id="journal-topics-title">What do you want to do?</h2>
           <a href="#all-journal-articles">Browse all articles ↓</a>
         </div>
         <div class="journal-topic-list" id="journal-topic-list">
+        <nav class="journal-goals" aria-label="Choose what you want to do">
+          <a href="#business-planning" style="--c:#2563EB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" /></svg><span>Start or fund a business</span></a>
+          <a href="#cash-flow" style="--c:#0B7F56"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /> <circle cx="12" cy="12" r="2" /> <path d="M6 12h.01M18 12h.01" /></svg><span>Manage money</span></a>
+          <a href="#inventory-purchasing" style="--c:#B4570A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" /> <path d="m7.5 4.27 9 5.15" /></svg><span>Run stock and operations</span></a>
+          <a href="#sales-crm" style="--c:#C0317A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg><span>Get more customers</span></a>
+          <a href="#workflow-automation" style="--c:#7147D8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" /></svg><span>Save time with software</span></a>
+          <a href="#daily-study" style="--c:#06748C"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg><span>Plan my days and studies</span></a>
+        </nav>
+        <div class="journal-goal" style="--c:#2563EB">
+          <nav class="journal-topic-tabs" aria-label="Start or fund a business topics">
+            <a href="#business-planning">Business plans</a>
+            <a href="#industry-business-plans">Business plans by industry</a>
+          </nav>
           <section class="journal-topic" aria-labelledby="business-planning-title" id="business-planning">
-            <div>
-              <h3 id="business-planning-title">Business plans</h3>
-              <p>Write a plan, test its assumptions and prepare it for a lender.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/business-plan-guide/">Business Plan Guide</a></p>
+            <h3 id="business-planning-title">Business plans</h3>
+            <p>Write a plan, test its assumptions and prepare it for a lender.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/business-plan-guide/"><img src="/images/journal/business-plan-guide-20261106.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Business Plan Guide</b><small>Start here</small></span></a>
+              <a href="/journal/business-plan-market-analysis/"><img src="/images/journal/business-plan-market-analysis-20261119.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Research customers and competitors</b></span></a>
+              <a href="/journal/business-plan-executive-summary-example/"><img src="/images/journal/business-plan-executive-summary-example-20261119.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Write the executive summary</b></span></a>
             </div>
             <details>
-              <summary>Related guides (9)</summary>
-              <ul aria-label="Business plans related guides">
-              <li><a href="/journal/business-plan-market-analysis/">Research customers and competitors</a></li>
-              <li><a href="/journal/business-plan-executive-summary-example/">Write the executive summary</a></li>
-              <li><a href="/journal/business-plan-examples/">Find examples by industry</a></li>
-              <li><a href="/journal/how-to-start-a-business/">Plan the steps before launch</a></li>
-              <li><a href="/journal/business-plan-financial-projections-service-example/">Build service-business financial projections</a></li>
-              <li><a href="/journal/business-plan-for-a-loan/">Prepare a plan for a lender</a></li>
-              <li><a href="/journal/business-plan-software-comparison/">Business Plan Software Comparison</a></li>
-              <li><a href="/journal/entrepreneurial-skills-practice-plan/">Entrepreneurial Skills: A 14-Day Practice Plan With Evidence</a></li>
-              <li><a href="/journal/one-page-business-plan-template-assumptions/">One-Page Business Plan Template With an Assumptions Log</a></li>
-            </ul>
+              <summary>7 more guides</summary>
+              <ul>
+                <li><a href="/journal/business-plan-examples/">Find examples by industry</a></li>
+                <li><a href="/journal/how-to-start-a-business/">Plan the steps before launch</a></li>
+                <li><a href="/journal/business-plan-financial-projections-service-example/">Build service-business financial projections</a></li>
+                <li><a href="/journal/business-plan-for-a-loan/">Prepare a plan for a lender</a></li>
+                <li><a href="/journal/business-plan-software-comparison/">Business Plan Software Comparison</a></li>
+                <li><a href="/journal/entrepreneurial-skills-practice-plan/">Entrepreneurial Skills: A 14-Day Practice Plan With Evidence</a></li>
+                <li><a href="/journal/one-page-business-plan-template-assumptions/">One-Page Business Plan Template With an Assumptions Log</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="industry-business-plans-title" id="industry-business-plans">
-            <div>
-              <h3 id="industry-business-plans-title">Business plans by industry</h3>
-              <p>Worked examples with the costs, capacity and cash timing of each trade.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/bakery-business-plan/">Bakery Business Plan</a></p>
+            <h3 id="industry-business-plans-title">Business plans by industry</h3>
+            <p>Worked examples with the costs, capacity and cash timing of each trade.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/bakery-business-plan/"><img src="/images/journal/bakery-business-plan-20261107.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Bakery Business Plan</b><small>Start here</small></span></a>
+              <a href="/journal/record-label-business-plan/"><img src="/images/journal/record-label-business-plan-20261107.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Record Label Business Plan</b></span></a>
+              <a href="/journal/catering-business-plan/"><img src="/images/journal/catering-business-plan-20261119.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Catering Business Plan</b></span></a>
             </div>
             <details>
-              <summary>Related guides (32)</summary>
-              <ul aria-label="Business plans by industry related guides">
-              <li><a href="/journal/record-label-business-plan/">Record Label Business Plan</a></li>
-              <li><a href="/journal/catering-business-plan/">Catering Business Plan</a></li>
-              <li><a href="/journal/marketing-agency-business-plan/">Marketing Agency Business Plan</a></li>
-              <li><a href="/journal/restaurant-business-plan/">Restaurant Business Plan</a></li>
-              <li><a href="/journal/laundromat-business-plan/">Laundromat Business Plan</a></li>
-              <li><a href="/journal/consulting-business-plan/">Consulting Business Plan</a></li>
-              <li><a href="/journal/hotel-business-plan/">Hotel Business Plan</a></li>
-              <li><a href="/journal/insurance-agency-business-plan/">Insurance Agency Business Plan</a></li>
-              <li><a href="/journal/spa-business-plan/">Spa Business Plan</a></li>
-              <li><a href="/journal/travel-agency-business-plan/">Travel Agency Business Plan</a></li>
-              <li><a href="/journal/bar-brewery-business-plan/">Bar and Brewery Business Plan</a></li>
-              <li><a href="/journal/farm-business-plan/">Farm Business Plan</a></li>
-              <li><a href="/journal/nonprofit-business-plan/">Nonprofit Business Plan</a></li>
-              <li><a href="/journal/real-estate-business-plan/">Real Estate Business Plan</a></li>
-              <li><a href="/journal/security-business-plan/">Security Company Business Plan</a></li>
-              <li><a href="/journal/short-term-rental-business-plan/">Short-Term Rental Business Plan</a></li>
-              <li><a href="/journal/accounting-firm-business-plan/">Accounting Firm Business Plan</a></li>
-              <li><a href="/journal/farmers-market-business-plan/">Farmers Market Business Plan</a></li>
-              <li><a href="/journal/landscape-business-plan/">Landscape Business Plan</a></li>
-              <li><a href="/journal/ecommerce-business-plan/">Ecommerce Business Plan</a></li>
-              <li><a href="/journal/fashion-line-business-plan/">Fashion Line Business Plan</a></li>
-              <li><a href="/journal/recruitment-company-business-plan/">Recruitment Company Business Plan</a></li>
-              <li><a href="/journal/coffee-shop-business-plan-daily-capacity/">Coffee Shop Business Plan</a></li>
-              <li><a href="/journal/construction-company-business-plan-milestone-cash/">Construction Company Business Plan</a></li>
-              <li><a href="/journal/interior-design-business-plan-project-capacity/">Interior Design Business Plan</a></li>
-              <li><a href="/journal/it-consulting-business-plan-retainer-capacity/">IT Consulting Business Plan</a></li>
-              <li><a href="/journal/trucking-company-business-plan-trip-cost/">Trucking Company Business Plan</a></li>
-              <li><a href="/journal/small-engine-repair-business-plan/">Small Engine Repair Business Plan</a></li>
-              <li><a href="/journal/equipment-rental-business-plan-example/">Equipment Rental Business Plan Example</a></li>
-              <li><a href="/journal/freelance-business-plan-example/">Freelance Business Plan</a></li>
-              <li><a href="/journal/retail-store-business-plan-example/">Retail Store Business Plan Example</a></li>
-              <li><a href="/journal/saas-business-plan-template-example/">SaaS Business Plan Template</a></li>
-            </ul>
+              <summary>30 more guides</summary>
+              <ul>
+                <li><a href="/journal/marketing-agency-business-plan/">Marketing Agency Business Plan</a></li>
+                <li><a href="/journal/restaurant-business-plan/">Restaurant Business Plan</a></li>
+                <li><a href="/journal/laundromat-business-plan/">Laundromat Business Plan</a></li>
+                <li><a href="/journal/consulting-business-plan/">Consulting Business Plan</a></li>
+                <li><a href="/journal/hotel-business-plan/">Hotel Business Plan</a></li>
+                <li><a href="/journal/insurance-agency-business-plan/">Insurance Agency Business Plan</a></li>
+                <li><a href="/journal/spa-business-plan/">Spa Business Plan</a></li>
+                <li><a href="/journal/travel-agency-business-plan/">Travel Agency Business Plan</a></li>
+                <li><a href="/journal/bar-brewery-business-plan/">Bar and Brewery Business Plan</a></li>
+                <li><a href="/journal/farm-business-plan/">Farm Business Plan</a></li>
+                <li><a href="/journal/nonprofit-business-plan/">Nonprofit Business Plan</a></li>
+                <li><a href="/journal/real-estate-business-plan/">Real Estate Business Plan</a></li>
+                <li><a href="/journal/security-business-plan/">Security Company Business Plan</a></li>
+                <li><a href="/journal/short-term-rental-business-plan/">Short-Term Rental Business Plan</a></li>
+                <li><a href="/journal/accounting-firm-business-plan/">Accounting Firm Business Plan</a></li>
+                <li><a href="/journal/farmers-market-business-plan/">Farmers Market Business Plan</a></li>
+                <li><a href="/journal/landscape-business-plan/">Landscape Business Plan</a></li>
+                <li><a href="/journal/ecommerce-business-plan/">Ecommerce Business Plan</a></li>
+                <li><a href="/journal/fashion-line-business-plan/">Fashion Line Business Plan</a></li>
+                <li><a href="/journal/recruitment-company-business-plan/">Recruitment Company Business Plan</a></li>
+                <li><a href="/journal/coffee-shop-business-plan-daily-capacity/">Coffee Shop Business Plan</a></li>
+                <li><a href="/journal/construction-company-business-plan-milestone-cash/">Construction Company Business Plan</a></li>
+                <li><a href="/journal/interior-design-business-plan-project-capacity/">Interior Design Business Plan</a></li>
+                <li><a href="/journal/it-consulting-business-plan-retainer-capacity/">IT Consulting Business Plan</a></li>
+                <li><a href="/journal/trucking-company-business-plan-trip-cost/">Trucking Company Business Plan</a></li>
+                <li><a href="/journal/small-engine-repair-business-plan/">Small Engine Repair Business Plan</a></li>
+                <li><a href="/journal/equipment-rental-business-plan-example/">Equipment Rental Business Plan Example</a></li>
+                <li><a href="/journal/freelance-business-plan-example/">Freelance Business Plan</a></li>
+                <li><a href="/journal/retail-store-business-plan-example/">Retail Store Business Plan Example</a></li>
+                <li><a href="/journal/saas-business-plan-template-example/">SaaS Business Plan Template</a></li>
+              </ul>
             </details>
           </section>
+        </div>
+        <div class="journal-goal" style="--c:#0B7F56">
+          <nav class="journal-topic-tabs" aria-label="Manage money topics">
+            <a href="#cash-flow">Cash flow &amp; financial reporting</a>
+            <a href="#budgets-profit">Budgets, pricing &amp; profit</a>
+          </nav>
           <section class="journal-topic" aria-labelledby="cash-flow-title" id="cash-flow">
-            <div>
-              <h3 id="cash-flow-title">Cash flow &amp; financial reporting</h3>
-              <p>Plan upcoming cash, then compare the forecast with what actually happened.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/cash-flow-forecast-template-example/">Cash Flow Forecast Guide</a></p>
+            <h3 id="cash-flow-title">Cash flow &amp; financial reporting</h3>
+            <p>Plan upcoming cash, then compare the forecast with what actually happened.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/cash-flow-forecast-template-example/"><img src="/images/journal/cash-flow-forecast-template-example-v2.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Cash Flow Forecast Guide</b><small>Start here</small></span></a>
+              <a href="/journal/operating-cash-flow-example/"><img src="/images/journal/operating-cash-flow-example-feature-20261118-v2.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Calculate operating cash flow</b></span></a>
+              <a href="/journal/cash-flow-report-template-variance/"><img src="/assets/img/workflows/cash-flow-report-template-variance-cover-v3.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Explain forecast versus actual cash</b></span></a>
             </div>
             <details>
-              <summary>Related guides (9)</summary>
-              <ul aria-label="Cash flow &amp; financial reporting related guides">
-              <li><a href="/journal/operating-cash-flow-example/">Calculate operating cash flow</a></li>
-              <li><a href="/journal/cash-flow-report-template-variance/">Explain forecast versus actual cash</a></li>
-              <li><a href="/journal/owner-draw-cash-planning/">Plan the timing of owner draws</a></li>
-              <li><a href="/journal/small-business-financial-statements/">Read the three financial statements</a></li>
-              <li><a href="/journal/cost-of-goods-sold-example/">Calculate inventory cost and gross margin</a></li>
-              <li><a href="/journal/cash-runway-template/">Estimate cash runway</a></li>
-              <li><a href="/journal/accounts-receivable-aging-report-example/">Accounts Receivable Aging Report Example</a></li>
-              <li><a href="/journal/small-business-bookkeeping-workflow/">Small-Business Bookkeeping Workflow</a></li>
-              <li><a href="/journal/small-business-balance-sheet-template/">Small Business Balance Sheet Template With a Filled Example</a></li>
-            </ul>
+              <summary>7 more guides</summary>
+              <ul>
+                <li><a href="/journal/owner-draw-cash-planning/">Plan the timing of owner draws</a></li>
+                <li><a href="/journal/small-business-financial-statements/">Read the three financial statements</a></li>
+                <li><a href="/journal/cost-of-goods-sold-example/">Calculate inventory cost and gross margin</a></li>
+                <li><a href="/journal/cash-runway-template/">Estimate cash runway</a></li>
+                <li><a href="/journal/accounts-receivable-aging-report-example/">Accounts Receivable Aging Report Example</a></li>
+                <li><a href="/journal/small-business-bookkeeping-workflow/">Small-Business Bookkeeping Workflow</a></li>
+                <li><a href="/journal/small-business-balance-sheet-template/">Small Business Balance Sheet Template With a Filled Example</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="budgets-profit-title" id="budgets-profit">
-            <div>
-              <h3 id="budgets-profit-title">Budgets, pricing &amp; profit</h3>
-              <p>Set a budget, price the work and check what is left after costs.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/small-business-budget-example/">Small Business Budget Example</a></p>
+            <h3 id="budgets-profit-title">Budgets, pricing &amp; profit</h3>
+            <p>Set a budget, price the work and check what is left after costs.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/small-business-budget-example/"><img src="/images/journal/small-business-budget-example-v2.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Small Business Budget Example</b><small>Start here</small></span></a>
+              <a href="/journal/yard-sale-pricing-guide/"><img src="/images/journal/yard-sale-pricing-guide-20261222.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Yard Sale Pricing Guide</b></span></a>
+              <a href="/journal/revenue-growth-plan-example/"><img src="/images/journal/revenue-growth-plan-example-20261204.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Revenue Growth Plan Example with a Price and Volume Bridge</b></span></a>
             </div>
             <details>
-              <summary>Related guides (5)</summary>
-              <ul aria-label="Budgets, pricing &amp; profit related guides">
-              <li><a href="/journal/yard-sale-pricing-guide/">Yard Sale Pricing Guide</a></li>
-              <li><a href="/journal/revenue-growth-plan-example/">Revenue Growth Plan Example with a Price and Volume Bridge</a></li>
-              <li><a href="/journal/small-business-budget-template-monthly-variance/">Small Business Budget Template</a></li>
-              <li><a href="/journal/client-profitability-analysis/">Client Profitability Analysis</a></li>
-              <li><a href="/journal/marketing-agency-profit-margins/">Marketing Agency Profit Margins</a></li>
-            </ul>
+              <summary>3 more guides</summary>
+              <ul>
+                <li><a href="/journal/small-business-budget-template-monthly-variance/">Small Business Budget Template</a></li>
+                <li><a href="/journal/client-profitability-analysis/">Client Profitability Analysis</a></li>
+                <li><a href="/journal/marketing-agency-profit-margins/">Marketing Agency Profit Margins</a></li>
+              </ul>
             </details>
           </section>
+        </div>
+        <div class="journal-goal" style="--c:#B4570A">
+          <nav class="journal-topic-tabs" aria-label="Run stock and operations topics">
+            <a href="#inventory-purchasing">Inventory &amp; purchasing</a>
+            <a href="#orders-production">Orders &amp; production</a>
+            <a href="#operations-records">Operations &amp; record keeping</a>
+          </nav>
           <section class="journal-topic" aria-labelledby="inventory-purchasing-title" id="inventory-purchasing">
-            <div>
-              <h3 id="inventory-purchasing-title">Inventory &amp; purchasing</h3>
-              <p>Plan the opening buy, track stock and review supplier performance.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/sales-inventory-tracking-small-business/">Sales &amp; Inventory Tracking Guide</a></p>
+            <h3 id="inventory-purchasing-title">Inventory &amp; purchasing</h3>
+            <p>Plan the opening buy, track stock and review supplier performance.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/sales-inventory-tracking-small-business/"><img src="/images/products/sales-management-system/8-dashboard-closeup.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Sales &amp; Inventory Tracking Guide</b><small>Start here</small></span></a>
+              <a href="/journal/how-much-inventory-start-boutique/"><img src="/images/journal/how-much-inventory-start-boutique-20260929.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Budget a boutique opening order</b></span></a>
+              <a href="/journal/purchase-order-tracker/"><img src="/images/journal/purchase-order-tracker-20261001.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Track partial deliveries</b></span></a>
             </div>
             <details>
-              <summary>Related guides (10)</summary>
-              <ul aria-label="Inventory &amp; purchasing related guides">
-              <li><a href="/journal/how-much-inventory-start-boutique/">Budget a boutique opening order</a></li>
-              <li><a href="/journal/purchase-order-tracker/">Track partial deliveries</a></li>
-              <li><a href="/journal/inventory-count-sheet/">Count and reconcile stock</a></li>
-              <li><a href="/journal/supplier-scorecard-template/">Review supplier delivery and quality</a></li>
-              <li><a href="/journal/supplier-quote-comparison/">Compare supplier quotes</a></li>
-              <li><a href="/journal/reorder-point-small-business/">Set a reorder point</a></li>
-              <li><a href="/journal/repair-shop-parts-inventory/">How to track repair-shop parts from shelf to work order</a></li>
-              <li><a href="/journal/how-to-track-consignment-inventory/">How to track consignment inventory from intake to payout</a></li>
-              <li><a href="/journal/boutique-inventory-spreadsheet/">Boutique Inventory Spreadsheet</a></li>
-              <li><a href="/journal/consignment-software-small-shops/">Consignment Software for Small Shops</a></li>
-            </ul>
+              <summary>8 more guides</summary>
+              <ul>
+                <li><a href="/journal/inventory-count-sheet/">Count and reconcile stock</a></li>
+                <li><a href="/journal/supplier-scorecard-template/">Review supplier delivery and quality</a></li>
+                <li><a href="/journal/supplier-quote-comparison/">Compare supplier quotes</a></li>
+                <li><a href="/journal/reorder-point-small-business/">Set a reorder point</a></li>
+                <li><a href="/journal/repair-shop-parts-inventory/">How to track repair-shop parts from shelf to work order</a></li>
+                <li><a href="/journal/how-to-track-consignment-inventory/">How to track consignment inventory from intake to payout</a></li>
+                <li><a href="/journal/boutique-inventory-spreadsheet/">Boutique Inventory Spreadsheet</a></li>
+                <li><a href="/journal/consignment-software-small-shops/">Consignment Software for Small Shops</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="orders-production-title" id="orders-production">
-            <div>
-              <h3 id="orders-production-title">Orders &amp; production</h3>
-              <p>Track what customers are owed and what the team can produce or ship.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/track-small-business-orders/">Small Business Order Tracking Guide</a></p>
+            <h3 id="orders-production-title">Orders &amp; production</h3>
+            <p>Track what customers are owed and what the team can produce or ship.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/track-small-business-orders/"><img src="/images/journal/track-small-business-orders-cover-20261015.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Small Business Order Tracking Guide</b><small>Start here</small></span></a>
+              <a href="/journal/track-partial-shipments-backorders/"><img src="/images/journal/track-partial-shipments-backorders-20261011.webp?release=4d0cb492" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Track partial shipments and backorders</b></span></a>
+              <a href="/journal/release-reserved-stock-cancelled-orders/"><img src="/images/journal/release-reserved-stock-cancelled-orders-20261011.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Release stock after cancellations</b></span></a>
             </div>
             <details>
-              <summary>Related guides (5)</summary>
-              <ul aria-label="Orders &amp; production related guides">
-              <li><a href="/journal/track-partial-shipments-backorders/">Track partial shipments and backorders</a></li>
-              <li><a href="/journal/release-reserved-stock-cancelled-orders/">Release stock after cancellations</a></li>
-              <li><a href="/journal/production-schedule-template/">Build a production schedule</a></li>
-              <li><a href="/journal/batch-lot-traceability-log/">Trace production lots</a></li>
-              <li><a href="/journal/lot-number-format-examples/">Lot Number Format</a></li>
-            </ul>
+              <summary>3 more guides</summary>
+              <ul>
+                <li><a href="/journal/production-schedule-template/">Build a production schedule</a></li>
+                <li><a href="/journal/batch-lot-traceability-log/">Trace production lots</a></li>
+                <li><a href="/journal/lot-number-format-examples/">Lot Number Format</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="operations-records-title" id="operations-records">
-            <div>
-              <h3 id="operations-records-title">Operations &amp; record keeping</h3>
-              <p>Keep equipment, contracts, team capacity and daily records up to date.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/equipment-calibration-log/">Equipment Calibration Log</a></p>
+            <h3 id="operations-records-title">Operations &amp; record keeping</h3>
+            <p>Keep equipment, contracts, team capacity and daily records up to date.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/equipment-calibration-log/"><img src="/images/journal/equipment-calibration-log-20261003.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Equipment Calibration Log</b><small>Start here</small></span></a>
+              <a href="/journal/rental-equipment-maintenance-log/"><img src="/images/journal/rental-equipment-maintenance-log-cover-20261015.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Rental Equipment Maintenance Log</b></span></a>
+              <a href="/journal/caregiver-daily-log-template/"><img src="/images/journal/caregiver-daily-log-template-cover-20261015.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>A caregiver daily log you can copy and adapt</b></span></a>
             </div>
             <details>
-              <summary>Related guides (4)</summary>
-              <ul aria-label="Operations &amp; record keeping related guides">
-              <li><a href="/journal/rental-equipment-maintenance-log/">Rental Equipment Maintenance Log</a></li>
-              <li><a href="/journal/caregiver-daily-log-template/">A caregiver daily log you can copy and adapt</a></li>
-              <li><a href="/journal/contract-renewal-workflow/">A contract renewal workflow that gives you time to decide</a></li>
-              <li><a href="/journal/agency-capacity-planning-example/">Agency capacity planning with a three-person example</a></li>
-            </ul>
+              <summary>2 more guides</summary>
+              <ul>
+                <li><a href="/journal/contract-renewal-workflow/">A contract renewal workflow that gives you time to decide</a></li>
+                <li><a href="/journal/agency-capacity-planning-example/">Agency capacity planning with a three-person example</a></li>
+              </ul>
             </details>
           </section>
-          <section class="journal-topic" aria-labelledby="day7-reporting-cluster-title" id="day7-reporting-cluster">
-            <div>
-              <h3 id="day7-reporting-cluster-title">Dashboards &amp; KPI reporting</h3>
-              <p>Define the metrics first, then choose a dashboard for the decision.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/kpi-dashboard-guide/">KPI Dashboard Guide</a></p>
-            </div>
-            <details>
-              <summary>Related guides (12)</summary>
-              <ul aria-label="Dashboards &amp; KPI reporting related guides">
-              <li><a href="/journal/executive-kpi-dashboard/">Review cash, delivery and capacity</a></li>
-              <li><a href="/journal/seo-dashboard-guide/">Report search clicks and CTR</a></li>
-              <li><a href="/journal/marketing-dashboard-example/">Review campaign costs and return</a></li>
-              <li><a href="/journal/crm-dashboard-example/">Review pipeline value and win rates</a></li>
-              <li><a href="/journal/dashboard-design-guide/">Choose layouts and charts</a></li>
-              <li><a href="/journal/power-bi-dashboard-examples/">Model and refresh a Power BI report</a></li>
-              <li><a href="/journal/operations-dashboard-example/">Track operating performance</a></li>
-              <li><a href="/journal/financial-dashboard-example/">Build a financial dashboard</a></li>
-              <li><a href="/journal/nonprofit-dashboard-example/">Report funding and program capacity</a></li>
-              <li><a href="/journal/client-dashboard-example/">Client Dashboard Example</a></li>
-              <li><a href="/journal/project-management-dashboard/">Project Management Dashboard</a></li>
-              <li><a href="/journal/store-performance-dashboard/">Store Performance Dashboard</a></li>
-            </ul>
-            </details>
-          </section>
+        </div>
+        <div class="journal-goal" style="--c:#C0317A">
+          <nav class="journal-topic-tabs" aria-label="Get more customers topics">
+            <a href="#sales-crm">Sales &amp; CRM</a>
+            <a href="#marketing-content">Marketing &amp; content planning</a>
+            <a href="#day7-reporting-cluster">Dashboards &amp; KPI reporting</a>
+          </nav>
           <section class="journal-topic" aria-labelledby="sales-crm-title" id="sales-crm">
-            <div>
-              <h3 id="sales-crm-title">Sales &amp; CRM</h3>
-              <p>Choose how to capture leads, follow up and review the sales pipeline.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/crm-software-small-business/">Small Business CRM Guide</a></p>
+            <h3 id="sales-crm-title">Sales &amp; CRM</h3>
+            <p>Choose how to capture leads, follow up and review the sales pipeline.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/crm-software-small-business/"><img src="/images/journal/crm-software-small-business-20261112.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Small Business CRM Guide</b><small>Start here</small></span></a>
+              <a href="/journal/crm-for-solopreneurs/"><img src="/images/journal/crm-for-solopreneurs-20261105.webp?v=4a24e0427e88" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Set up a CRM for one person</b></span></a>
+              <a href="/journal/sales-automation-guide/"><img src="/images/journal/sales-automation-guide-20261111.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Automate sales follow-up</b></span></a>
             </div>
             <details>
-              <summary>Related guides (4)</summary>
-              <ul aria-label="Sales &amp; CRM related guides">
-              <li><a href="/journal/crm-for-solopreneurs/">Set up a CRM for one person</a></li>
-              <li><a href="/journal/sales-automation-guide/">Automate sales follow-up</a></li>
-              <li><a href="/journal/crm-automation-guide/">Automate CRM records and tasks</a></li>
-              <li><a href="/journal/customer-acquisition-plan-example/">Customer Acquisition Plan Example for a Small Business</a></li>
-            </ul>
+              <summary>2 more guides</summary>
+              <ul>
+                <li><a href="/journal/crm-automation-guide/">Automate CRM records and tasks</a></li>
+                <li><a href="/journal/customer-acquisition-plan-example/">Customer Acquisition Plan Example for a Small Business</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="marketing-content-title" id="marketing-content">
-            <div>
-              <h3 id="marketing-content-title">Marketing &amp; content planning</h3>
-              <p>Set campaign goals, plan production and schedule content around your capacity.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/one-page-marketing-plan-example/">One-Page Marketing Plan Example</a></p>
+            <h3 id="marketing-content-title">Marketing &amp; content planning</h3>
+            <p>Set campaign goals, plan production and schedule content around your capacity.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/one-page-marketing-plan-example/"><img src="/images/journal/one-page-marketing-plan-example-v2.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>One-Page Marketing Plan Example</b><small>Start here</small></span></a>
+              <a href="/journal/content-marketing-plan-template-capacity/"><img src="/assets/img/workflows/content-marketing-plan-template-capacity-cover-v3.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Match content output to capacity</b></span></a>
+              <a href="/journal/content-calendar-clothing-brand/"><img src="/images/products/content-marketing-planner/content-marketing-planner-visual-content-calendar.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Build a clothing brand content calendar</b></span></a>
             </div>
             <details>
-              <summary>Related guides (6)</summary>
-              <ul aria-label="Marketing &amp; content planning related guides">
-              <li><a href="/journal/content-marketing-plan-template-capacity/">Match content output to capacity</a></li>
-              <li><a href="/journal/content-calendar-clothing-brand/">Build a clothing brand content calendar</a></li>
-              <li><a href="/journal/email-marketing-automation/">Plan automated email sequences</a></li>
-              <li><a href="/journal/marketing-automation-small-business/">Choose what to automate in marketing</a></li>
-              <li><a href="/journal/black-friday-marketing-plan-small-business/">Plan a seasonal promotion</a></li>
-              <li><a href="/journal/boutique-social-media-post-ideas/">30 Boutique Social Media Post Ideas With Clear Sales CTAs</a></li>
-            </ul>
+              <summary>4 more guides</summary>
+              <ul>
+                <li><a href="/journal/email-marketing-automation/">Plan automated email sequences</a></li>
+                <li><a href="/journal/marketing-automation-small-business/">Choose what to automate in marketing</a></li>
+                <li><a href="/journal/black-friday-marketing-plan-small-business/">Plan a seasonal promotion</a></li>
+                <li><a href="/journal/boutique-social-media-post-ideas/">30 Boutique Social Media Post Ideas With Clear Sales CTAs</a></li>
+              </ul>
             </details>
           </section>
-          <section class="journal-topic" aria-labelledby="workflow-automation-title" id="workflow-automation">
-            <div>
-              <h3 id="workflow-automation-title">Business automation</h3>
-              <p>Map a workflow, decide where people approve work, and automate one step at a time.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/business-process-automation/">Business Process Automation Guide</a></p>
+          <section class="journal-topic" aria-labelledby="day7-reporting-cluster-title" id="day7-reporting-cluster">
+            <h3 id="day7-reporting-cluster-title">Dashboards &amp; KPI reporting</h3>
+            <p>Define the metrics first, then choose a dashboard for the decision.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/kpi-dashboard-guide/"><img src="/images/journal/kpi-dashboard-guide-20261117.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>KPI Dashboard Guide</b><small>Start here</small></span></a>
+              <a href="/journal/executive-kpi-dashboard/"><img src="/images/journal/executive-kpi-dashboard-20261117.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Review cash, delivery and capacity</b></span></a>
+              <a href="/journal/seo-dashboard-guide/"><img src="/images/journal/seo-dashboard-guide-20261117.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Report search clicks and CTR</b></span></a>
             </div>
             <details>
-              <summary>Related guides (5)</summary>
-              <ul aria-label="Business automation related guides">
-              <li><a href="/journal/workflow-automation-guide/">Design triggers and approvals</a></li>
-              <li><a href="/journal/automation-tools-comparison/">Compare automation tools</a></li>
-              <li><a href="/journal/finance-automation-guide/">Automate finance handoffs</a></li>
-              <li><a href="/journal/hr-automation-guide/">Automate onboarding tasks</a></li>
-              <li><a href="/journal/customer-service-automation/">Route customer service requests</a></li>
-            </ul>
+              <summary>10 more guides</summary>
+              <ul>
+                <li><a href="/journal/marketing-dashboard-example/">Review campaign costs and return</a></li>
+                <li><a href="/journal/crm-dashboard-example/">Review pipeline value and win rates</a></li>
+                <li><a href="/journal/dashboard-design-guide/">Choose layouts and charts</a></li>
+                <li><a href="/journal/power-bi-dashboard-examples/">Model and refresh a Power BI report</a></li>
+                <li><a href="/journal/operations-dashboard-example/">Track operating performance</a></li>
+                <li><a href="/journal/financial-dashboard-example/">Build a financial dashboard</a></li>
+                <li><a href="/journal/nonprofit-dashboard-example/">Report funding and program capacity</a></li>
+                <li><a href="/journal/client-dashboard-example/">Client Dashboard Example</a></li>
+                <li><a href="/journal/project-management-dashboard/">Project Management Dashboard</a></li>
+                <li><a href="/journal/store-performance-dashboard/">Store Performance Dashboard</a></li>
+              </ul>
+            </details>
+          </section>
+        </div>
+        <div class="journal-goal" style="--c:#7147D8">
+          <nav class="journal-topic-tabs" aria-label="Save time with software topics">
+            <a href="#workflow-automation">Business automation</a>
+            <a href="#ai-small-business">AI for small business</a>
+            <a href="#offline-software">Offline &amp; subscription-free software</a>
+          </nav>
+          <section class="journal-topic" aria-labelledby="workflow-automation-title" id="workflow-automation">
+            <h3 id="workflow-automation-title">Business automation</h3>
+            <p>Map a workflow, decide where people approve work, and automate one step at a time.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/business-process-automation/"><img src="/images/journal/business-process-automation-20261111.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Business Process Automation Guide</b><small>Start here</small></span></a>
+              <a href="/journal/workflow-automation-guide/"><img src="/images/journal/workflow-automation-guide-20261111.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Design triggers and approvals</b></span></a>
+              <a href="/journal/automation-tools-comparison/"><img src="/images/journal/automation-tools-comparison-20261112.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Compare automation tools</b></span></a>
+            </div>
+            <details>
+              <summary>3 more guides</summary>
+              <ul>
+                <li><a href="/journal/finance-automation-guide/">Automate finance handoffs</a></li>
+                <li><a href="/journal/hr-automation-guide/">Automate onboarding tasks</a></li>
+                <li><a href="/journal/customer-service-automation/">Route customer service requests</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="ai-small-business-title" id="ai-small-business">
-            <div>
-              <h3 id="ai-small-business-title">AI for small business</h3>
-              <p>Use AI for drafts, summaries and plans, with a person checking the result.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/how-to-run-a-one-person-business-with-ai/">Run a One-Person Business With AI</a></p>
+            <h3 id="ai-small-business-title">AI for small business</h3>
+            <p>Use AI for drafts, summaries and plans, with a person checking the result.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/how-to-run-a-one-person-business-with-ai/"><img src="/images/journal/one-person-business-ai-concept.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Run a One-Person Business With AI</b><small>Start here</small></span></a>
+              <a href="/journal/ai-content-tool-comparison/"><img src="/images/journal/ai-content-tool-comparison-20261112.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>AI Content Tool Comparison</b></span></a>
+              <a href="/journal/ai-marketing-workflow-examples/"><img src="/images/journal/ai-marketing-workflow-examples-20261112.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>AI Marketing Workflow Examples</b></span></a>
             </div>
             <details>
-              <summary>Related guides (3)</summary>
-              <ul aria-label="AI for small business related guides">
-              <li><a href="/journal/ai-content-tool-comparison/">AI Content Tool Comparison</a></li>
-              <li><a href="/journal/ai-marketing-workflow-examples/">AI Marketing Workflow Examples</a></li>
-              <li><a href="/journal/ai-productivity-assistant-workflows/">AI Productivity Assistant Workflows</a></li>
-            </ul>
+              <summary>1 more guide</summary>
+              <ul>
+                <li><a href="/journal/ai-productivity-assistant-workflows/">AI Productivity Assistant Workflows</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="offline-software-title" id="offline-software">
-            <div>
-              <h3 id="offline-software-title">Offline &amp; subscription-free software</h3>
-              <p>Compare one-time-purchase and offline tools with monthly subscriptions.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/best-offline-small-business-software/">Best Offline Small Business Software</a></p>
+            <h3 id="offline-software-title">Offline &amp; subscription-free software</h3>
+            <p>Compare one-time-purchase and offline tools with monthly subscriptions.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/best-offline-small-business-software/"><img src="/images/products/repairbench-os/repairbench-os-owner-dashboard.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Best Offline Small Business Software</b><small>Start here</small></span></a>
+              <a href="/journal/why-one-time-purchase-offline-apps/"><img src="/images/products/digital-homeschool-planner/digital-homeschool-planner-parent-command-center.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Why choose one-time-purchase apps</b></span></a>
+              <a href="/journal/inventory-software-without-subscription/"><img src="/images/journal/inventory-software-buying-checklist.png" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Inventory Software Without a Subscription</b></span></a>
             </div>
-            <details>
-              <summary>Related guides (2)</summary>
-              <ul aria-label="Offline &amp; subscription-free software related guides">
-              <li><a href="/journal/why-one-time-purchase-offline-apps/">Why choose one-time-purchase apps</a></li>
-              <li><a href="/journal/inventory-software-without-subscription/">Inventory Software Without a Subscription</a></li>
-            </ul>
-            </details>
           </section>
+        </div>
+        <div class="journal-goal" style="--c:#06748C">
+          <nav class="journal-topic-tabs" aria-label="Plan my days and studies topics">
+            <a href="#daily-study">Daily, weekly &amp; monthly planning</a>
+            <a href="#dated-planners">2026 &amp; 2027 planners</a>
+            <a href="#planner-formats">Digital &amp; printable planner formats</a>
+            <a href="#study-homeschool">Study, school &amp; homeschool</a>
+            <a href="#goals-home-routines">Goals, habits &amp; home routines</a>
+          </nav>
           <section class="journal-topic" aria-labelledby="daily-study-title" id="daily-study">
-            <div>
-              <h3 id="daily-study-title">Daily, weekly &amp; monthly planning</h3>
-              <p>Pick a layout, fill it in and build a planning routine you can keep.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/daily-planner-complete-guide/">Daily Planning Guide</a></p>
+            <h3 id="daily-study-title">Daily, weekly &amp; monthly planning</h3>
+            <p>Pick a layout, fill it in and build a planning routine you can keep.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/daily-planner-complete-guide/"><img src="/assets/img/journal-responsive/daily-planner-complete-guide-1280.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Daily Planning Guide</b><small>Start here</small></span></a>
+              <a href="/journal/hourly-planner-best-free-digital-layouts/"><img src="/assets/img/journal-responsive/hourly-planner-best-free-digital-layouts-1280.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Choose an hourly layout</b></span></a>
+              <a href="/journal/adhd-planner-for-adults/"><img src="/images/journal/adhd-planner-for-adults-20260915.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Choose planning features for adult ADHD</b></span></a>
             </div>
             <details>
-              <summary>Related guides (10)</summary>
-              <ul aria-label="Daily, weekly &amp; monthly planning related guides">
-              <li><a href="/journal/hourly-planner-best-free-digital-layouts/">Choose an hourly layout</a></li>
-              <li><a href="/journal/adhd-planner-for-adults/">Choose planning features for adult ADHD</a></li>
-              <li><a href="/journal/how-to-use-a-planner/">How to Use a Planner</a></li>
-              <li><a href="/journal/planner-ideas-what-to-put-in-a-planner/">Planner Ideas: 80 Things to Put in Your Planner (and Where)</a></li>
-              <li><a href="/journal/weekly-digital-planner-small-business/">Weekly Digital Planner for Small Business</a></li>
-              <li><a href="/journal/daily-digital-planner/">Daily Digital Planner</a></li>
-              <li><a href="/journal/day-planner-vs-daily-planner/">Day Planner vs Daily Planner</a></li>
-              <li><a href="/journal/monthly-planner-free-templates/">Monthly Planner Template</a></li>
-              <li><a href="/journal/minimalist-planner/">Minimalist Planner: Why Less Structure Works Better</a></li>
-              <li><a href="/journal/business-planner-weekly-review/">Weekly Business Planner</a></li>
-            </ul>
+              <summary>8 more guides</summary>
+              <ul>
+                <li><a href="/journal/how-to-use-a-planner/">How to Use a Planner</a></li>
+                <li><a href="/journal/planner-ideas-what-to-put-in-a-planner/">Planner Ideas: 80 Things to Put in Your Planner (and Where)</a></li>
+                <li><a href="/journal/weekly-digital-planner-small-business/">Weekly Digital Planner for Small Business</a></li>
+                <li><a href="/journal/daily-digital-planner/">Daily Digital Planner</a></li>
+                <li><a href="/journal/day-planner-vs-daily-planner/">Day Planner vs Daily Planner</a></li>
+                <li><a href="/journal/monthly-planner-free-templates/">Monthly Planner Template</a></li>
+                <li><a href="/journal/minimalist-planner/">Minimalist Planner: Why Less Structure Works Better</a></li>
+                <li><a href="/journal/business-planner-weekly-review/">Weekly Business Planner</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="dated-planners-title" id="dated-planners">
-            <div>
-              <h3 id="dated-planners-title">2026 &amp; 2027 planners</h3>
-              <p>Dated planners and free printables for the current and coming year.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/monthly-planner-2027/">2027 Monthly Planner</a></p>
+            <h3 id="dated-planners-title">2026 &amp; 2027 planners</h3>
+            <p>Dated planners and free printables for the current and coming year.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/monthly-planner-2027/"><img src="/images/journal/monthly-planner-2027-cover-20261210.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>2027 Monthly Planner</b><small>Start here</small></span></a>
+              <a href="/journal/2026-monthly-planner-free-layouts/"><img src="/images/journal/2026-monthly-planner-free-layouts-20260918.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>2026 Monthly Planner</b></span></a>
+              <a href="/journal/weekly-planner-2027/"><img src="/images/journal/weekly-planner-2027-cover-20261210.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>2027 Weekly Planner</b></span></a>
             </div>
             <details>
-              <summary>Related guides (8)</summary>
-              <ul aria-label="2026 &amp; 2027 planners related guides">
-              <li><a href="/journal/2026-monthly-planner-free-layouts/">2026 Monthly Planner</a></li>
-              <li><a href="/journal/weekly-planner-2027/">2027 Weekly Planner</a></li>
-              <li><a href="/journal/best-2026-planners-digital-printable-options/">2026 Planner Formats</a></li>
-              <li><a href="/journal/daily-planner-2026-free-layouts/">Daily Planner 2026</a></li>
-              <li><a href="/journal/monthly-planner-2026-best-layouts/">Monthly Planner 2026</a></li>
-              <li><a href="/journal/planner-2026-what-to-look-for/">2026 Planner Buying Checklist</a></li>
-              <li><a href="/journal/planners-2026-full-comparison/">Daily vs Weekly vs Monthly Planners for 2026</a></li>
-              <li><a href="/journal/weekly-planner-2026-free-templates/">Free Weekly Planner Template</a></li>
-            </ul>
+              <summary>6 more guides</summary>
+              <ul>
+                <li><a href="/journal/best-2026-planners-digital-printable-options/">2026 Planner Formats</a></li>
+                <li><a href="/journal/daily-planner-2026-free-layouts/">Daily Planner 2026</a></li>
+                <li><a href="/journal/monthly-planner-2026-best-layouts/">Monthly Planner 2026</a></li>
+                <li><a href="/journal/planner-2026-what-to-look-for/">2026 Planner Buying Checklist</a></li>
+                <li><a href="/journal/planners-2026-full-comparison/">Daily vs Weekly vs Monthly Planners for 2026</a></li>
+                <li><a href="/journal/weekly-planner-2026-free-templates/">Free Weekly Planner Template</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="planner-formats-title" id="planner-formats">
-            <div>
-              <h3 id="planner-formats-title">Digital &amp; printable planner formats</h3>
-              <p>Choose a format based on your device, printing needs and how you keep records.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/offline-digital-planners-guide/">Offline Digital Planner Guide</a></p>
+            <h3 id="planner-formats-title">Digital &amp; printable planner formats</h3>
+            <p>Choose a format based on your device, printing needs and how you keep records.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/offline-digital-planners-guide/"><img src="/images/products/ai-student-planner/ai-student-planner-dashboard-analytics.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Offline Digital Planner Guide</b><small>Start here</small></span></a>
+              <a href="/journal/ipad-planner-app-buying-guide/"><img src="/images/journal/ipad-planner-app-buying-guide-20260919.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Compare iPad planner formats</b></span></a>
+              <a href="/journal/ipad-digital-planner-setup-guide/"><img src="/images/journal/ipad-digital-planner-setup-guide-20260919.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Set up a digital planner on iPad</b></span></a>
             </div>
             <details>
-              <summary>Related guides (11)</summary>
-              <ul aria-label="Digital &amp; printable planner formats related guides">
-              <li><a href="/journal/ipad-planner-app-buying-guide/">Compare iPad planner formats</a></li>
-              <li><a href="/journal/ipad-digital-planner-setup-guide/">Set up a digital planner on iPad</a></li>
-              <li><a href="/journal/planner-sizes-chart-printable-inserts/">Check printable insert sizes</a></li>
-              <li><a href="/journal/a5-planner-sizes-layouts-digital-options/">Choose an A5 layout</a></li>
-              <li><a href="/journal/create-your-own-printable-planner/">Make a printable planner</a></li>
-              <li><a href="/journal/planner-format-comparison/">Planner Format Comparison</a></li>
-              <li><a href="/journal/best-digital-planner-for-ipad/">Best Digital Planner for iPad</a></li>
-              <li><a href="/journal/best-planner-app-for-ipad-2026/">Best Planner App for iPad in 2026</a></li>
-              <li><a href="/journal/digital-planner-app-how-it-works/">Digital Planner App</a></li>
-              <li><a href="/journal/digital-planner-for-ipad-setup/">Digital Planner for iPad</a></li>
-              <li><a href="/journal/free-digital-planner-for-ipad/">Free Digital Planner for iPad</a></li>
-            </ul>
+              <summary>9 more guides</summary>
+              <ul>
+                <li><a href="/journal/planner-sizes-chart-printable-inserts/">Check printable insert sizes</a></li>
+                <li><a href="/journal/a5-planner-sizes-layouts-digital-options/">Choose an A5 layout</a></li>
+                <li><a href="/journal/create-your-own-printable-planner/">Make a printable planner</a></li>
+                <li><a href="/journal/planner-format-comparison/">Planner Format Comparison</a></li>
+                <li><a href="/journal/best-digital-planner-for-ipad/">Best Digital Planner for iPad</a></li>
+                <li><a href="/journal/best-planner-app-for-ipad-2026/">Best Planner App for iPad in 2026</a></li>
+                <li><a href="/journal/digital-planner-app-how-it-works/">Digital Planner App</a></li>
+                <li><a href="/journal/digital-planner-for-ipad-setup/">Digital Planner for iPad</a></li>
+                <li><a href="/journal/free-digital-planner-for-ipad/">Free Digital Planner for iPad</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="study-homeschool-title" id="study-homeschool">
-            <div>
-              <h3 id="study-homeschool-title">Study, school &amp; homeschool</h3>
-              <p>Plan classes, deadlines, revision and home learning.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/student-planner-guide/">Student Planner Guide</a></p>
+            <h3 id="study-homeschool-title">Study, school &amp; homeschool</h3>
+            <p>Plan classes, deadlines, revision and home learning.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/student-planner-guide/"><img src="/images/journal/student-planner-guide-20260915.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Student Planner Guide</b><small>Start here</small></span></a>
+              <a href="/journal/college-assignment-tracker/"><img src="/images/journal/college-assignment-tracker-cover-20261015.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Track assignment deadlines</b></span></a>
+              <a href="/journal/homeschool-schedule-multiple-ages/"><img src="/images/products/digital-homeschool-planner/digital-homeschool-planner-lesson-planner-calendar.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Schedule learning across ages</b></span></a>
             </div>
             <details>
-              <summary>Related guides (9)</summary>
-              <ul aria-label="Study, school &amp; homeschool related guides">
-              <li><a href="/journal/college-assignment-tracker/">Track assignment deadlines</a></li>
-              <li><a href="/journal/homeschool-schedule-multiple-ages/">Schedule learning across ages</a></li>
-              <li><a href="/journal/homeschool-attendance-tracker/">Record homeschool attendance</a></li>
-              <li><a href="/journal/academic-planner-school-year/">Plan a school year</a></li>
-              <li><a href="/journal/cornell-notes-example/">Cornell Notes Example</a></li>
-              <li><a href="/journal/memorization-review-schedule-example/">Memorization Review Schedule</a></li>
-              <li><a href="/journal/monthly-teacher-planner-lesson-preparation/">Monthly Teacher Planner</a></li>
-              <li><a href="/journal/homeschool-planner-multiple-children/">Choosing a Homeschool Planner for Multiple Children</a></li>
-              <li><a href="/journal/exam-study-schedule-template/">Exam Study Schedule Template</a></li>
-            </ul>
+              <summary>7 more guides</summary>
+              <ul>
+                <li><a href="/journal/homeschool-attendance-tracker/">Record homeschool attendance</a></li>
+                <li><a href="/journal/academic-planner-school-year/">Plan a school year</a></li>
+                <li><a href="/journal/cornell-notes-example/">Cornell Notes Example</a></li>
+                <li><a href="/journal/memorization-review-schedule-example/">Memorization Review Schedule</a></li>
+                <li><a href="/journal/monthly-teacher-planner-lesson-preparation/">Monthly Teacher Planner</a></li>
+                <li><a href="/journal/homeschool-planner-multiple-children/">Choosing a Homeschool Planner for Multiple Children</a></li>
+                <li><a href="/journal/exam-study-schedule-template/">Exam Study Schedule Template</a></li>
+              </ul>
             </details>
           </section>
           <section class="journal-topic" aria-labelledby="goals-home-routines-title" id="goals-home-routines">
-            <div>
-              <h3 id="goals-home-routines-title">Goals, habits &amp; home routines</h3>
-              <p>Set goals, clear your head and share the work at home.</p>
-              <p class="journal-topic-start">Start with <a href="/journal/measurable-goal-setting-examples/">SMART Goal Examples</a></p>
+            <h3 id="goals-home-routines-title">Goals, habits &amp; home routines</h3>
+            <p>Set goals, clear your head and share the work at home.</p>
+            <div class="journal-topic-lead">
+              <a href="/journal/measurable-goal-setting-examples/"><img src="/images/journal/measurable-goal-setting-examples-20261205.webp" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>SMART Goal Examples</b><small>Start here</small></span></a>
+              <a href="/journal/chore-chart-for-adults/"><img src="/images/journal/chore-chart-for-adults-20261222.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Chore Chart for Adults</b></span></a>
+              <a href="/journal/brain-dump-template/"><img src="/images/journal/brain-dump-template-20261220.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"><span><b>Brain Dump: How to Do One (Free Printable Template)</b></span></a>
             </div>
             <details>
-              <summary>Related guides (5)</summary>
-              <ul aria-label="Goals, habits &amp; home routines related guides">
-              <li><a href="/journal/chore-chart-for-adults/">Chore Chart for Adults</a></li>
-              <li><a href="/journal/brain-dump-template/">Brain Dump: How to Do One (Free Printable Template)</a></li>
-              <li><a href="/journal/monthly-reset-routine-checklist/">Monthly Reset Routine</a></li>
-              <li><a href="/journal/personal-mission-statement-examples/">Personal Mission Statement Examples for Work and Life</a></li>
-              <li><a href="/journal/procrastination-task-start-plan/">Procrastination Task Start Plan</a></li>
-            </ul>
+              <summary>3 more guides</summary>
+              <ul>
+                <li><a href="/journal/monthly-reset-routine-checklist/">Monthly Reset Routine</a></li>
+                <li><a href="/journal/personal-mission-statement-examples/">Personal Mission Statement Examples for Work and Life</a></li>
+                <li><a href="/journal/procrastination-task-start-plan/">Procrastination Task Start Plan</a></li>
+              </ul>
             </details>
           </section>
+        </div>
 </div>
       </section>
+      <script id="journal-topic-script">
+      (function () {
+        // Show one topic at a time. Without this script every topic stays visible.
+        var root = document.querySelector('.journal-topics');
+        var topics = Array.prototype.slice.call(root.querySelectorAll('.journal-topic'));
+        if (!topics.length) return;
+        function show(topic) {
+          topics.forEach(function (item) { item.classList.toggle('is-open', item === topic); });
+          root.querySelectorAll('.journal-goal').forEach(function (goal, index) {
+            var open = goal.contains(topic);
+            goal.classList.toggle('is-open', open);
+            mark(root.querySelectorAll('.journal-goals a')[index], open);
+          });
+          root.querySelectorAll('.journal-topic-tabs a').forEach(function (tab) {
+            mark(tab, tab.hash === '#' + topic.id);
+          });
+        }
+        function mark(link, on) {
+          if (on) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+        }
+        function fromHash() {
+          return topics.filter(function (item) { return '#' + item.id === location.hash; })[0];
+        }
+        root.addEventListener('click', function (event) {
+          var link = event.target.closest('.journal-goals a, .journal-topic-tabs a');
+          if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+          event.preventDefault();
+          history.replaceState(null, '', link.hash);
+          show(fromHash());
+        });
+        window.addEventListener('hashchange', function () {
+          var topic = fromHash();
+          if (topic) { show(topic); topic.parentNode.scrollIntoView(); }
+        });
+        root.classList.add('is-ready');
+        show(fromHash() || topics[0]);
+        if (fromHash()) window.addEventListener('load', function () { fromHash().parentNode.scrollIntoView(); });
+      })();
+      </script>
       <h2 class="journal-articles-title" id="all-journal-articles">All Journal articles</h2>
       <div class="grid" id="journalPosts">
 <a class="pcard journal-card" href="/journal/chore-chart-for-adults/" aria-label="Chore Chart for Adults: A Free Printable and a Fair Way to Split Chores"><div class="pcover"><img src="/images/journal/chore-chart-for-adults-20261222.jpg" alt="Weekly chore chart for adults with names, daily tick boxes and minutes per chore for a two-person home" width="600" height="400" loading="lazy" decoding="async"></div><div class="pcard-body"><h3>Chore Chart for Adults: A Free Printable and a Fair Way to Split Chores</h3><div class="pr" style="font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra)">Planning Guides</div><p style="font-size:13px;color:var(--faint);line-height:1.55;margin:8px 0 0">Free printable chore chart for adults, roommates and couples, with chore lists by frequency, a minutes-based fair split worksheet and a filled example for a two-person home.</p><div style="font-size:12px;color:var(--faint);margin-top:9px">Dec 22, 2026</div></div></a>
