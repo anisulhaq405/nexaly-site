@@ -1,7 +1,7 @@
 """Build the printables for the Dec 22 2026 batch (5 free template pages + 3 journal posts).
 
 - 52-week savings challenge (classic, reverse, $5, custom and pick-a-box), dated for 2027
-- Teacher planner 2027 (22 pages) + Excel gradebook
+- Teacher planner 2027 (23 pages) + Excel gradebook
 - Password log (A-Z, key accounts, home network) with safety notes
 - Car maintenance log (vehicle info, schedule, service, oil, tires, fuel, example) + Excel log with MPG
 - Sinking funds tracker (planner, 12 progress bars, balance log, example) + Excel tracker
@@ -13,9 +13,15 @@ Usage: python3 scripts/build-dec22-printables.py
 """
 import calendar
 import datetime as dt
+import re
+import shutil
+import subprocess
+import tempfile
+import zipfile
 from pathlib import Path
+from xml.sax.saxutils import escape
 
-from openpyxl import Workbook
+from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 from reportlab.lib.colors import HexColor, white
@@ -164,6 +170,54 @@ def month_grid(c, x, y, w, h, year, month, holidays=None, first_weekday=6, label
     c.setLineWidth(1)
 
 
+# ---------- shared Excel helpers ----------
+
+def print_setup(ws, title_row, area=None, landscape_page=False):
+    """Fit every column on one page wide and repeat the header row on each printed page."""
+    ws.page_setup.orientation = 'landscape' if landscape_page else 'portrait'
+    ws.page_setup.paperSize = ws.PAPERSIZE_LETTER
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_setup.fitToWidth = 1; ws.page_setup.fitToHeight = 0
+    ws.print_title_rows = f'{title_row}:{title_row}'
+    if area:
+        ws.print_area = area
+
+
+def save_calculated(wb, path):
+    """Save wb with calculated values stored next to each formula.
+
+    openpyxl writes formulas without results, so phone previews and Excel's Protected View show empty
+    cells. LibreOffice calculates a copy; its results are written into our file, which keeps its own styles.
+    Excel still recalculates on opening.
+    """
+    wb.calculation.fullCalcOnLoad = True
+    wb.save(path)
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(['soffice', f'-env:UserInstallation=file://{tmp}/profile', '--headless', '--convert-to', 'xlsx',
+                        '--outdir', tmp, str(path)], check=True, capture_output=True)
+        values = load_workbook(Path(tmp) / path.name, data_only=True)
+        out = Path(tmp) / 'out.xlsx'
+        with zipfile.ZipFile(path) as src, zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as dst:
+            for item in src.namelist():
+                body = src.read(item)
+                m = re.fullmatch(r'xl/worksheets/sheet(\d+)\.xml', item)
+                if m:
+                    ws = values.worksheets[int(m[1]) - 1]
+
+                    def fill(cell):
+                        v = ws[cell[1]].value
+                        if isinstance(v, (dt.datetime, dt.date)):
+                            v = (v - dt.datetime(1899, 12, 30)).days
+                        if v is None or isinstance(v, str):
+                            return f'<c r="{cell[1]}"{cell[2]} t="str">{cell[3]}<v>{escape(v or "")}</v></c>'
+                        return f'<c r="{cell[1]}"{cell[2]}>{cell[3]}<v>{v}</v></c>'
+
+                    body = re.sub(r'<c r="([A-Z]+\d+)"((?: s="\d+")?)>(<f>[^<]*</f>)<v\s*(?:/>|></v>)</c>', fill,
+                                  body.decode()).encode()
+                dst.writestr(item, body)
+        shutil.copyfile(out, path)
+
+
 # ---------- 52-week savings challenge ----------
 
 def week_dates(year=2027):
@@ -182,7 +236,7 @@ def savings_table_page(c, title, sub, amounts, goal_label):
     text(c, 36, H - 96, 'Start date:', 9, 'NXBold'); c.setStrokeColor(LINE); c.line(92, H - 98, 220, H - 98)
     text(c, 240, H - 96, 'Saving for:', 9, 'NXBold'); c.line(298, H - 98, 440, H - 98)
     text(c, 456, H - 96, goal_label, 9, 'NXBold', TERRA)
-    cols = [('Wk', 22), ('Dates 2027', 70), ('Deposit', 50), ('Total', 50), ('\u2713', 72 - 54)]
+    cols = [('Wk', 26), ('Dates 2027', 92), ('Deposit', 58), ('Total', 55), ('\u2713', 26)]
     colw = sum(w for _, w in cols)
     for half in range(2):
         x = 36 + half * (colw + 26)
@@ -197,7 +251,7 @@ def savings_table_page(c, title, sub, amounts, goal_label):
                 data.append([i + 1, dates[i]])
         y = table(c, x, H - 112, cols, 26, row_h=22.5, data=data, body_size=8, fill_color=NAVY)
         for k in range(26):
-            checkbox(c, x + colw - 14, H - 112 - 22.5 * (k + 2) + 7.5, 8)
+            checkbox(c, x + colw - 18, H - 112 - 22.5 * (k + 2) + 6.5, 10)
     if total:
         text(c, 36, 42, f'Year total if every week is done: ${total:,}', 10, 'NXBold', TEAL)
     else:
@@ -254,7 +308,7 @@ def teacher_cover(c):
     c.setFillColor(HexColor('#f4efe8')); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(TEAL); c.rect(0, H * .58, W, H * .42, fill=1, stroke=0)
     ctext(c, W / 2, H - 200, 'Teacher Planner', 44, 'NXSerif', white)
-    ctext(c, W / 2, H - 250, '2027', 56, 'NXSerif', HexColor('#ffe9c9'))
+    ctext(c, W / 2, H - 268, '2027', 56, 'NXSerif', HexColor('#ffe9c9'))
     for i, lab in enumerate(['Name', 'School', 'Room', 'Grade / subjects', 'School year']):
         y = H * .5 - i * 46
         text(c, 120, y, lab, 11, 'NXBold', NAVY); c.setStrokeColor(NAVY); c.line(250, y - 2, W - 120, y - 2)
@@ -264,7 +318,7 @@ def teacher_cover(c):
 def teacher_schedule(c):
     header(c, 'Class Schedule and Duties', 'Fill once at the start of the term. Pencil works best.')
     days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']
-    cols = [('Period / time', 92)] + [(d, 92) for d in days]
+    cols = [('Period / time', 90)] + [(d, 90) for d in days]
     table(c, 36, H - 92, cols, 10, row_h=40)
     box(c, 36, 120, 260, 130, 'Bell schedule')
     lines_in(c, 36, 120, 260, 130)
@@ -335,7 +389,7 @@ def teacher_gradebook(c):
     W2, H2 = landscape(letter)
     c.setPageSize((W2, H2))
     header(c, 'Gradebook', 'Class / period: ____________   Term: ________   Write points possible in the top row.', W2, H2)
-    cols = [('#', 20), ('Student', 150)] + [('', 34)] * 15 + [('Total', 44), ('%', 36)]
+    cols = [('#', 20), ('Student', 140)] + [('', 32.8)] * 15 + [('Total', 44), ('%', 36)]
     data = [['', ''], ['', '']] + [[str(k + 1)] for k in range(30)]
     rh = 14.2
     table(c, 30, H2 - 84, cols, 32, row_h=rh, data=data, fill_color=MUTED)
@@ -441,21 +495,22 @@ def build_gradebook_xlsx():
         ws.cell(row=r, column=1, value=r - 5)
         ws.cell(row=r, column=last + 1, value=f'=IF(COUNT({L(3)}{r}:{L(last)}{r})=0,"",SUM({L(3)}{r}:{L(last)}{r}))')
         ws.cell(row=r, column=last + 2,
-                value=f'=IF(COUNT({L(3)}{r}:{L(last)}{r})=0,"",SUMPRODUCT(--({L(3)}{r}:{L(last)}{r}<>""),$C$5:${L(last)}$5))')
+                value=f'=IF(COUNT({L(3)}{r}:{L(last)}{r})=0,"",SUMPRODUCT(--ISNUMBER({L(3)}{r}:{L(last)}{r}),$C$5:${L(last)}$5))')
         ws.cell(row=r, column=last + 3, value=f'=IF(OR({L(last + 2)}{r}="",{L(last + 2)}{r}=0),"",{L(last + 1)}{r}/{L(last + 2)}{r})')
         ws.cell(row=r, column=last + 3).number_format = '0.0%'
         ws.cell(row=r, column=last + 4,
-                value=f'=IF({L(last + 3)}{r}="","",LOOKUP({L(last + 3)}{r},{{0,0.6,0.7,0.8,0.9}},{{"F","D","C","B","A"}}))')
+                value=f'=IF({L(last + 3)}{r}="","",LOOKUP(ROUND({L(last + 3)}{r}*100,6),\'Grade scale\'!$A$2:$A$6,\'Grade scale\'!$B$2:$B$6))')
     ws.column_dimensions['A'].width = 5; ws.column_dimensions['B'].width = 24
     for col in range(3, last + 5):
         ws.column_dimensions[L(col)].width = 12
     ws.freeze_panes = 'C6'
     scale = wb.create_sheet('Grade scale')
     scale.append(['Minimum %', 'Grade']); head_style(scale, 1, 2)
-    for p, g in [(90, 'A'), (80, 'B'), (70, 'C'), (60, 'D'), (0, 'F')]:
+    for p, g in [(0, 'F'), (60, 'D'), (70, 'C'), (80, 'B'), (90, 'A')]:
         scale.append([p, g])
-    scale.append([]); scale.append(['Edit the LOOKUP lists in column U of the Gradebook sheet if your school uses a different scale.'])
-    wb.save(XL / 'teacher-gradebook-template.xlsx')
+    scale.append([]); scale.append(['Change the minimum % or the letters above to match your school. Keep the lowest % at the top. The Gradebook sheet updates by itself.'])
+    print_setup(ws, 4, 'A1:U35', landscape_page=True)
+    save_calculated(wb, XL / 'teacher-gradebook-template.xlsx')
 
 
 # ---------- password log ----------
@@ -496,7 +551,7 @@ def pw_intro(c):
     header(c, 'Password Log', 'A paper backup for logins, kept somewhere safe.')
     y = H - 110
     tips = [
-        ('Use hints instead of full passwords.', 'For example "dog name + first flat number + !" instead of the password itself.'),
+        ('Use hints instead of full passwords.', 'For example "4 words: first concert + city" instead of the password itself.'),
         ('Keep it at home, out of sight.', 'A locked drawer or fire-safe box. Do not carry it in a laptop bag.'),
         ('Turn on 2-step verification for email and banking.', 'Write which method you use (app, text, key), never the one-time codes.'),
         ('Store backup codes separately.', 'Print recovery codes and keep them in a different place from this log.'),
@@ -552,9 +607,9 @@ def build_password():
 # ---------- car maintenance log ----------
 
 CAR_SCHEDULE = [
-    ('Engine oil and filter', 'Per manual (often 5,000\u201310,000 mi)'), ('Tire rotation', '5,000\u20137,500 mi'),
+    ('Engine oil and filter', 'Often 5,000\u201310,000 mi'), ('Tire rotation', '5,000\u20137,500 mi'),
     ('Tire pressure check', 'Monthly'), ('Engine air filter', '15,000\u201330,000 mi'), ('Cabin air filter', '15,000\u201330,000 mi'),
-    ('Wiper blades', '6\u201312 months'), ('Brake pads and rotors (inspect)', 'Every oil change'), ('Brake fluid', 'Per manual'),
+    ('Wiper blades', '6\u201312 months'), ('Brake pads and rotors (inspect)', 'Each oil change or rotation'), ('Brake fluid', 'Per manual'),
     ('Coolant', 'Per manual'), ('Transmission fluid', 'Per manual'), ('Spark plugs', 'Per manual'), ('Battery test', 'Yearly after 3 years'),
     ('Registration / inspection', 'Yearly'), ('Insurance renewal', '6 or 12 months'),
 ]
@@ -575,7 +630,7 @@ def car_info(c):
 
 def car_schedule(c):
     header(c, 'Maintenance Schedule', 'Copy the intervals from your owner\u2019s manual. The ranges below are common, not a rule.')
-    cols = [('Service', 150), ('Typical interval', 140), ('Your manual says', 92), ('Last done (date / mi)', 90), ('Next due', W - 72 - 472)]
+    cols = [('Service', 150), ('Typical interval', 140), ('Your manual says', 92), ('Last done (date / mi)', 100), ('Next due', W - 72 - 482)]
     data = [[s, i] for s, i in CAR_SCHEDULE] + [[]] * 4
     table(c, 36, H - 92, cols, len(data), row_h=27, data=data, fill_color=NAVY, body_size=7.6)
     foot(c)
@@ -619,6 +674,7 @@ def build_car_xlsx():
     for r in range(3, 103):
         ws[f'A{r}'].number_format = 'mm/dd/yyyy'; ws[f'E{r}'].number_format = '$#,##0.00'; ws[f'B{r}'].number_format = '#,##0'
     ws['I2'] = 'Total spent'; ws['I2'].font = Font(bold=True); ws['J2'] = '=SUM(E3:E102)'; ws['J2'].number_format = '$#,##0.00'
+    ws.column_dimensions['I'].width = 14; ws.column_dimensions['J'].width = 12
     ws.freeze_panes = 'A3'
     sc = wb.create_sheet('Schedule')
     sc.append(['Service', 'Interval (miles)', 'Interval (months)', 'Last done (miles)', 'Last done (date)', 'Next due (miles)', 'Next due (date)'])
@@ -641,10 +697,12 @@ def build_car_xlsx():
         fu[f'G{r}'] = f'=IF(OR(F{r}="",C{r}="",C{r}=0),"",F{r}/C{r})' if r > 2 else ''
         fu[f'A{r}'].number_format = 'mm/dd/yyyy'; fu[f'D{r}'].number_format = '$0.000'; fu[f'E{r}'].number_format = '$#,##0.00'
         fu[f'G{r}'].number_format = '0.0'
+    fu.column_dimensions['I'].width = 14
     fu['I1'] = 'Average MPG'; fu['I1'].font = Font(bold=True); fu['J1'] = '=IFERROR(AVERAGE(G3:G201),"")'; fu['J1'].number_format = '0.0'
     for col, w in zip('ABCDEFG', [12, 12, 10, 16, 12, 20, 8]):
         fu.column_dimensions[col].width = w
-    wb.save(XL / 'car-maintenance-log.xlsx')
+    print_setup(ws, 2, landscape_page=True); print_setup(sc, 1, landscape_page=True); print_setup(fu, 1, landscape_page=True)
+    save_calculated(wb, XL / 'car-maintenance-log.xlsx')
 
 
 # ---------- sinking funds ----------
@@ -705,15 +763,18 @@ def build_sinking():
     for i in range(4, 24):
         if i - 4 < len(rows):
             n, t, d = rows[i - 4]; ws.cell(row=i, column=1, value=n); ws.cell(row=i, column=2, value=t)
-            ws.cell(row=i, column=3, value=d); ws.cell(row=i, column=4, value=0)
-        ws.cell(row=i, column=5, value=f'=IF(C{i}="","",MAX(1,DATEDIF($B$2,C{i},"m")))')
-        ws.cell(row=i, column=6, value=f'=IF(OR(B{i}="",E{i}=""),"",MAX(0,(B{i}-D{i})/E{i}))')
-        ws.cell(row=i, column=7, value=f'=IF(OR(B{i}="",B{i}=0),"",MIN(1,D{i}/B{i}))')
+            ws.cell(row=i, column=3, value=d)
+        ws.cell(row=i, column=4, value=f'=IF(A{i}="","",SUMIF(Log!$B$2:$B$500,A{i},Log!$C$2:$C$500)'
+                                       f'-SUMIF(Log!$B$2:$B$500,A{i},Log!$D$2:$D$500))')
+        # DATEDIF fails when the due date has passed, so a past date counts as 1 month
+        ws.cell(row=i, column=5, value=f'=IF(C{i}="","",IF(C{i}<=$B$2,1,MAX(1,DATEDIF($B$2,C{i},"m"))))')
+        ws.cell(row=i, column=6, value=f'=IF(OR(B{i}="",E{i}=""),"",MAX(0,(B{i}-N(D{i}))/E{i}))')
+        ws.cell(row=i, column=7, value=f'=IF(OR(B{i}="",B{i}=0),"",MAX(0,MIN(1,N(D{i})/B{i})))')
         ws.cell(row=i, column=2).number_format = '$#,##0.00'; ws.cell(row=i, column=4).number_format = '$#,##0.00'
         ws.cell(row=i, column=6).number_format = '$#,##0.00'; ws.cell(row=i, column=7).number_format = '0%'
         ws.cell(row=i, column=3).number_format = 'mm/dd/yyyy'
     ws['E25'] = 'Monthly total'; ws['E25'].font = Font(bold=True); ws['F25'] = '=SUM(F4:F23)'; ws['F25'].number_format = '$#,##0.00'
-    ws['A27'] = 'Saved so far updates from the Log sheet if you prefer: =SUMIF(Log!B:B,A4,Log!C:C)-SUMIF(Log!B:B,A4,Log!D:D)'
+    ws['A27'] = 'Saved so far comes from the Log sheet. Already have money saved? Add it in the Log as the first deposit for that fund.'
     for col, w in zip('ABCDEFG', [28, 12, 14, 14, 12, 16, 10]):
         ws.column_dimensions[col].width = w
     from openpyxl.formatting.rule import DataBarRule
@@ -726,7 +787,8 @@ def build_sinking():
         lg[f'A{r}'].number_format = 'mm/dd/yyyy'; lg[f'C{r}'].number_format = '$#,##0.00'; lg[f'D{r}'].number_format = '$#,##0.00'
     for col, w in zip('ABCDE', [12, 28, 12, 12, 30]):
         lg.column_dimensions[col].width = w
-    wb.save(XL / 'sinking-funds-tracker.xlsx')
+    print_setup(ws, 3); print_setup(lg, 1)
+    save_calculated(wb, XL / 'sinking-funds-tracker.xlsx')
 
 
 # ---------- yard sale ----------

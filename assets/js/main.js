@@ -371,7 +371,7 @@ var posts = [
     "img": "/images/journal/lot-number-format-examples-20261222.jpg",
     "alt": "Product labels showing different lot number formats such as 270115-01 and CND-27015-A with a Julian date chart",
     "tag": "Planning Guides",
-    "date": "Dec 22, 2026"
+    "date": "Updated Dec 23, 2026"
   },
   {
     "url": "/journal/yard-sale-pricing-guide/",
