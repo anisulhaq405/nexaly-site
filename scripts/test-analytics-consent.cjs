@@ -102,3 +102,25 @@ assert(!JSON.stringify(expanded.events()).includes('secret'));
 assert(!expanded.events().some(x=>x[0]==='purchase'));
 expanded.choices[0].listener();assert.equal(expanded.events().filter(x=>x[0]==='page_view').length,1);
 console.log('PASS expanded resources, one consented pageview, referring domain only, demo/checkout intent and no purchase fabrication.');
+
+// Homepage clicks report the section and destination only, and stay consent-gated.
+const homeAnchor = (href, section, goal) => ({href, getAttribute: name => name === 'data-goal' ? goal || null : null,
+  closest: () => section && {tagName: 'SECTION', getAttribute: () => section}});
+function homeClicks(choice, pathname = '/') {
+  let listener;
+  const ctx = {location:{protocol:'https:',hostname:'nexalyplanner.com',origin:'https://nexalyplanner.com',pathname},localStorage:{getItem:()=>choice,setItem(){}},URL,Date,
+    document:{getElementById:()=>null,cookie:'',referrer:'',title:'Home',createElement:()=>({style:{},setAttribute(){},addEventListener(){},querySelectorAll:()=>[]}),head:{appendChild(){}},body:{appendChild(){}},addEventListener:(type,fn)=>{if(type==='click')listener=fn;}}};
+  ctx.window = ctx; vm.runInNewContext(source, ctx);
+  const click = anchor => listener({target:{closest:selector=>selector==='a[href]'?anchor:null}});
+  click(homeAnchor('https://nexalyplanner.com/tools/#cashflow','goal-tiles','money'));
+  click(homeAnchor('https://nexalyplanner.com/planners/consignclear-os/?private=secret','paid'));
+  click(homeAnchor('https://nexalyplanner.com/about/',null));
+  return Array.from(ctx.dataLayer||[]).filter(x=>x[0]==='event'&&x[1]==='home_click').map(x=>x[2]);
+}
+const homeEvents = homeClicks('accepted');
+assert.deepEqual(homeEvents.map(x=>[x.link_id,x.link_url]),[['tile-money','https://nexalyplanner.com/tools/'],['paid','https://nexalyplanner.com/planners/consignclear-os/']]);
+assert(!JSON.stringify(homeEvents).includes('secret'));
+assert.equal(homeClicks('rejected').length,0);
+assert.equal(homeClicks(null).length,0);
+assert.equal(homeClicks('accepted','/journal/').length,0);
+console.log('PASS homepage clicks: section and destination only, consent-gated, homepage only.');

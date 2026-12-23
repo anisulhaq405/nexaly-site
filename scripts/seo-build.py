@@ -8,6 +8,7 @@ from urllib.parse import urlsplit, unquote
 from seo_validate import validate
 from journal_header import normalize_journal_header
 from journal_topics import render as render_journal_topics
+from home_goals import build as build_home_goals
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -361,12 +362,18 @@ def build(check=False, updated_on=None, updated_pages=()):
                 free_tools.add(href)
     home_products = [p for p in products if not p.get('directoryOnly')]
     homepage = files['index.html']
+    # Homepage goals and planner search are generated from the same hub cards.
+    goal_section, files['assets/home-planners.json'] = build_home_goals(directory)
+    homepage = replace_inner(homepage, 'home-goal-list', goal_section)
     for ident, count, noun in (
         ('home-free-planner-count', len(free_tools), 'planner'),
         ('home-product-count', len(home_products), 'product'),
     ):
         label = f'View all {count} {noun}{"s" if count != 1 else ""}'
         homepage = replace_inner(homepage, ident, label)
+    for name in ('home-discovery.js', 'analytics.js'):
+        script_version = hashlib.sha256((ROOT/'assets/js'/name).read_bytes()).hexdigest()[:12]
+        homepage = re.sub(r'(/assets/js/'+re.escape(name)+r')(?:\?[^"\s>]*)?', lambda m:m[1]+'?v='+script_version, homepage)
     files['index.html'] = homepage
     tools = files['tools/index.html']
     files['tools/index.html'] = replace_inner(
