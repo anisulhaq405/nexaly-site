@@ -2,10 +2,11 @@
 """Check topic matching and the generated Journal "Explore by topic" section."""
 import html, re
 from pathlib import Path
-from journal_topics import FALLBACK, RULES, TOPICS, render, slug_of, topic_for, words
+from journal_topics import FALLBACK, GOALS, RULES, TOPICS, render, slug_of, topic_for, words
 
 ids = [topic['id'] for topic in TOPICS]
 assert len(ids) == len(set(ids)) and {ident for ident, _ in RULES} == set(ids)
+assert sorted(ident for goal in GOALS for ident in goal['topics']) == sorted(ids), 'each topic needs one goal'
 
 # The rules alone must agree with every hand-picked placement.
 for topic in TOPICS:
@@ -38,9 +39,9 @@ else:
 
 # Removed lead articles are replaced; unmatched ones stay visible and escaped.
 section, unassigned = render([
-    {'url': '/journal/crm-for-solopreneurs/', 'title': 'CRM for Solopreneurs'},
-    {'url': '/journal/something-unrelated/', 'title': 'Odd & Ends'}])
-assert 'Start with <a href="/journal/crm-for-solopreneurs/">' in section
+    {'url': '/journal/crm-for-solopreneurs/', 'title': 'CRM for Solopreneurs', 'img': '/a.jpg'},
+    {'url': '/journal/something-unrelated/', 'title': 'Odd & Ends', 'img': '/b.jpg'}])
+assert re.search(r'href="/journal/crm-for-solopreneurs/">.*?<small>Start here</small>', section)
 assert 'crm-software-small-business' not in section and 'id="cash-flow"' not in section
 assert unassigned == ['/journal/something-unrelated/'] and 'Odd &amp; Ends' in section and f'id="{FALLBACK}"' in section
 
@@ -50,6 +51,9 @@ topics, listing = page.split('id="journal-topic-list"', 1)[1].split('id="all-jou
 linked = re.findall(r'href="(/journal/[^"]+/)"', topics)
 cards = re.findall(r'class="pcard journal-card" href="(/journal/[^"]+/)"', listing)
 assert cards and sorted(linked) == sorted(cards), set(linked) ^ set(cards)
-labels = [html.unescape(text) for text in re.findall(r'<a href="/journal/[^"]+/">(.*?)</a>', topics)]
+labels = [html.unescape(re.sub(r'<small>.*?</small>|<[^>]+>', '', text))
+          for text in re.findall(r'<a href="/journal/[^"]+/">(.*?)</a>', topics)]
+anchors = set(re.findall(r'href="#([^"]+)"', topics))
+assert anchors == set(re.findall(r'<section class="journal-topic"[^>]* id="([^"]+)"', topics)), 'a goal or tab points nowhere'
 assert len(labels) == len(set(labels)), 'two topic links share the same text'
 print(f'PASS: {len(cards)} articles, each linked from one of {topics.count("<h3 ")} topics')

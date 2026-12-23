@@ -395,7 +395,7 @@ def build(check=False, updated_on=None, updated_pages=()):
     journal_cards=jsdata(js,journal_covers=journal_covers)
     files['journal/index.html']=replace_inner(files['journal/index.html'],'journalPosts','\n'.join(journal_cards)).rstrip('\n')+'\n'
     topic_sections,unassigned=render_journal_topics([
-        {'url':p['url'],'title':p['title'],
+        {'url':p['url'],'title':p['title'],'img':html.unescape(journal_covers.get(p['url'],{}).get('img',p['img'])),
          'topic':Document(files[p['url'].strip('/')+'/index.html']).meta('nexaly:topic')} for p in posts])
     files['journal/index.html']=replace_inner(files['journal/index.html'],'journal-topic-list',topic_sections)
     # Bust the cache on pages that render changing catalogues on load.
