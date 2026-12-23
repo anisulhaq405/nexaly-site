@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from seo_validate import validate
 from journal_header import normalize_journal_header
+from journal_topics import render as render_journal_topics
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -393,6 +394,10 @@ def build(check=False, updated_on=None, updated_pages=()):
                 break
     journal_cards=jsdata(js,journal_covers=journal_covers)
     files['journal/index.html']=replace_inner(files['journal/index.html'],'journalPosts','\n'.join(journal_cards)).rstrip('\n')+'\n'
+    topic_sections,unassigned=render_journal_topics([
+        {'url':p['url'],'title':p['title'],
+         'topic':Document(files[p['url'].strip('/')+'/index.html']).meta('nexaly:topic')} for p in posts])
+    files['journal/index.html']=replace_inner(files['journal/index.html'],'journal-topic-list',topic_sections)
     # Bust the cache on pages that render changing catalogues on load.
     # Other pages receive shared script updates through normal JS revalidation.
     version=hashlib.sha256(js.encode()).hexdigest()[:12]
@@ -468,7 +473,7 @@ def build(check=False, updated_on=None, updated_pages=()):
     if check and changes:raise ValueError('SEO output is stale: '+', '.join(changes))
     if not check:
         for p in changes:(ROOT/p).write_text(files[p])
-    print(json.dumps({'pages':len(public),'products':len(products),'journals':len(posts),'updated':changes,'warnings':warnings},indent=2))
+    print(json.dumps({'pages':len(public),'products':len(products),'journals':len(posts),'updated':changes,'journals_without_topic':unassigned,'warnings':warnings},indent=2))
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
