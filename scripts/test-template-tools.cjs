@@ -69,8 +69,31 @@ assert(p.hits({ ...e, repeat: 'no', end: '2027-02-02' }, '2027-02-02'));
 // Budget proposal
 p = tools['budget-proposal-template']; const c = p.calc(p.example()); assert.deepStrictEqual([c.sub, c.cont, c.total], [14850, 1485, 16335]);
 
-// User manual, pasted cells and CSV
-p = tools['user-manual-template']; assert.deepStrictEqual(p.lines('1. Tap A\n\n- Tap B\n2.5 mm key'), ['Tap A', 'Tap B', '2.5 mm key']);
+// Wheel of life: the page example
+p = tools['wheel-of-life-worksheet']; let r = p.result(p.example());
+assert.deepStrictEqual([r.average, r.lowScore, r.low.map(a => a.name), r.change], [6, 4, ['Rest'], 1]);
+
+// Project timeline: the page schedule, then the delay described under it
+p = tools['project-timeline-template']; s = p.example(); let t = p.plan(s);
+assert.deepStrictEqual(t.rows.map(x => [x.start, x.finish, x.slack]), [['2026-12-07', '2026-12-08', 0], ['2026-12-09', '2026-12-11', 0], ['2026-12-09', '2026-12-10', 1], ['2026-12-14', '2026-12-14', 0]]);
+s.tasks[1].days = '5'; assert.equal(p.plan(s).finish, '2026-12-16');
+s.tasks[0].after = 'D'; assert(/circle/.test(p.plan(s).errors[0]));
+s = p.example(); s.tasks[1].after = 'Z'; assert(/no task has that ID/.test(p.plan(s).errors[0]));
+s = p.example(); s.tasks[3].from = '2026-12-19'; assert.equal(p.plan(s).finish, '2026-12-21', 'a weekend date moves to Monday');
+s.week = '7'; assert.equal(p.plan(s).finish, '2026-12-19');
+
+// Purchase order: the $78 example, then discount before tax
+p = tools['purchase-order-template']; s = p.example(); assert.equal(p.totals(s).total, 78);
+s.discount = '10'; s.tax = '10'; assert.deepStrictEqual({ ...p.totals(s) }, { sub: 70, discount: 10, tax: 6, shipping: 8, total: 74 });
+s.discount = ''; s.lines[0].price = ''; assert.equal(p.problems(s).length, 1);
+
+// Packing slip: 12 of 20 leaves 8, and the next slip starts with those 8
+p = tools['packing-slip-template']; s = p.example(); assert.deepStrictEqual(s.lines.map(p.open), [8, 0]);
+global.confirm = () => true; p.actions.next(s, '', { say() {} });
+assert.deepStrictEqual(s.lines.map(l => [l.item, l.prior, l.now, p.open(l)]), [['Replacement filter', '12', '8', 0]]);
+assert.equal(p.open({ ordered: '20', prior: '12', cancelled: '3', now: '6' }), null);
+
+// Pasted cells and CSV
 assert.deepStrictEqual(T.parseCells('a,"b, ""c""",3\r\n\r\nd,e,f'), [['a', 'b, "c"', '3'], ['d', 'e', 'f']]);
 assert.equal(T.csv([['=1+1', '-5', 'a,b']]), '\ufeff\'=1+1,-5,"a,b"\r\n');
 console.log('Template tools: all checks passed.');
