@@ -23,6 +23,8 @@ jobs:
         run: python3 scripts/check-empty-images.py
       - name: Verify committed SEO output
         run: python3 scripts/seo-build.py --check
+      - name: Verify Journal topics link every article
+        run: python3 scripts/test-journal-topics.py
       - name: Test publishing and protected storefront
         run: python3 scripts/test-seo.py
       - name: Verify free tool calculations and backups

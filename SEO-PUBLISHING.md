@@ -46,3 +46,9 @@ The publisher renders the date on the page and in the sitemap. When a page suppl
 ### FAQ structured data
 
 The publisher adds FAQPage JSON-LD automatically when a page has a visible question section (a heading containing "questions" or "FAQ" with details/summary pairs, question sub-headings, bold questions, or question sentences) and no hand-written FAQPage. Questions and answers are copied from the visible text only, so keep the visible FAQ accurate.
+
+### Journal "Explore by topic"
+
+The publisher rebuilds this section of /journal/ on every run, so never edit it in journal/index.html. A new article is linked under the topic that matches its URL slug, then its title; a removed or noindex article drops out. Topics, hand-written link text and matching rules live in `scripts/journal_topics.py`.
+
+To choose the topic yourself, add `<meta name="nexaly:topic" content="topic-id">` to the article. An article that fits no topic is listed under "More guides" and reported as `journals_without_topic` in the build output: give it the meta tag, extend a rule, or add a topic once a few related articles exist.
