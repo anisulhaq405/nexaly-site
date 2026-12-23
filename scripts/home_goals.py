@@ -1,4 +1,4 @@
-"""Build the homepage "What do you want to do?" section from the /tools/ hub.
+"""Build the homepage "Find the right free planner" section from the /tools/ hub.
 
 seo-build.py calls build() on every run, so counts, covers and the search data
 always match the cards on /tools/. To change which planners a goal shows, edit
@@ -6,27 +6,28 @@ always match the cards on /tools/. To change which planners a goal shows, edit
 """
 import html, json, re
 
+# Keep these labels different from the goal labels on /journal/.
 # Every hub category must belong to exactly one goal.
 GOALS = [
-    {'id': 'money', 'title': 'Manage money', 'color': '#0B7F56', 'categories': ['cashflow'],
+    {'id': 'money', 'title': 'Money and cash flow', 'color': '#0B7F56', 'categories': ['cashflow'],
      'picks': ['weekly-cash-commitments-planner', 'sinking-funds-tracker', 'software-renewal-decision-planner', 'income-statement-template'],
      'icon': '<rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>'},
-    {'id': 'stock', 'title': 'Track stock and buying', 'color': '#B4570A', 'categories': ['inventory'],
+    {'id': 'stock', 'title': 'Stock and buying', 'color': '#B4570A', 'categories': ['inventory'],
      'picks': ['craft-fair-stock-reconciliation', 'supplier-quote-comparison', 'purchase-order-template', 'price-tag-template'],
      'icon': '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.73a2 2 0 0 0 2 0L20.7 7"/>'},
-    {'id': 'operations', 'title': 'Run daily operations', 'color': '#2563EB', 'categories': ['operations'],
+    {'id': 'operations', 'title': 'Daily operations', 'color': '#2563EB', 'categories': ['operations'],
      'picks': ['equipment-maintenance-due-planner', 'repair-parts-labour-worksheet', 'project-timeline-template', 'customer-order-form'],
      'icon': '<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>'},
-    {'id': 'clients', 'title': 'Plan clients and content', 'color': '#C0317A', 'categories': ['agency', 'content'],
+    {'id': 'clients', 'title': 'Clients and content', 'color': '#C0317A', 'categories': ['agency', 'content'],
      'picks': ['freelancer-weekly-capacity-planner', 'retainer-overage-calculator', 'content-repurposing-planner', 'content-publishing-checklist'],
      'icon': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>'},
-    {'id': 'days', 'title': 'Plan my days and studies', 'color': '#06748C', 'categories': ['personal'],
+    {'id': 'days', 'title': 'Daily life and studies', 'color': '#06748C', 'categories': ['personal'],
      'picks': ['yearly-calendar-2027', 'assignment-deadline-planner', 'leave-on-time-routine-planner', 'meal-planning-worksheet'],
      'icon': '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'},
     {'id': 'family', 'title': 'Homeschool and family care', 'color': '#7147D8', 'categories': ['homeschool', 'caregiving'],
      'picks': ['homeschool-attendance-log', 'homeschool-subject-hours-log', 'caregiver-visit-coordination-planner', 'family-caregiver-handoff-sheet'],
      'icon': '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>'},
-    {'id': 'templates', 'title': 'Download a template', 'color': '#A16207', 'categories': ['templates'],
+    {'id': 'templates', 'title': 'Ready-made templates', 'color': '#A16207', 'categories': ['templates'],
      'picks': ['to-do-list-template', 'event-planning-template', 'password-log-printable', 'appointment-schedule-template'],
      'icon': '<path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/>'},
 ]
@@ -115,7 +116,7 @@ def build(document):
                       f'<p class="home-goal-more">{"".join(links)}</p></div>')
     tiles.append(f'<a class="home-goal-all" href="/tools/">{ICON.format(ALL_ICON)}'
                  '<span id="home-free-planner-count"></span></a>')
-    section = ('<nav class="home-goals" aria-label="Choose what you want to do" data-home-section="goal-tiles">' + '\n'.join(tiles) + '</nav>\n'
+    section = ('<nav class="home-goals" aria-label="Choose a planner type" data-home-section="goal-tiles">' + '\n'.join(tiles) + '</nav>\n'
                '<div class="home-goal-panel" id="goal-featured" data-home-section="goal-featured">'
                '<h3 class="home-goal-title">Good places to start</h3>' + grid(FEATURED, cards) + '</div>\n' + '\n'.join(panels))
     search = [{'url': c['url'], 'title': c['title'], 'text': c['text'], 'img': c['image']['src'], 'words': c['keywords']} for c in cards]
