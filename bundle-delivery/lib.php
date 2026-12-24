@@ -90,6 +90,12 @@ function bundle_find(string $token): ?array {
     if (!preg_match('/^[a-f0-9]{48}$/', $token) || !is_file(bundle_token_path($token))) return null;
     return bundle_update(trim((string)file_get_contents(bundle_token_path($token))), static fn($order) => $order);
 }
+/** After payment Polar sends the buyer back with the checkout id; it leads to the same private page as the email. */
+function bundle_checkout_token(string $checkoutId): string {
+    if (!preg_match('/^[a-f0-9-]{36}$/', $checkoutId) || !is_file(bundle_token_path($checkoutId))) return '';
+    $order = bundle_update(trim((string)file_get_contents(bundle_token_path($checkoutId))), static fn($order) => $order);
+    return $order['token'] ?? '';
+}
 /** Reads and rewrites one order under a lock, so retries and double clicks cannot race. */
 function bundle_update(string $orderId, callable $change): ?array {
     $handle = fopen(bundle_order_path($orderId), 'c+b');
@@ -112,7 +118,6 @@ function bundle_send_mail(array $order): bool {
         . ($names ? "Your bundle:\n" . implode("\n", $names) . "\n\nDownload your files here:\n" : "Choose your {$order['limit']} products and download them here:\n")
         . $link . "\n\nKeep this email. The link is private to your order and you can use it again.\n\nNeed help? Reply to this email.\nNexalyPlanner\n";
     if (getenv('NEXALY_BUNDLE_MAIL_LOG')) return file_put_contents(getenv('NEXALY_BUNDLE_MAIL_LOG'), $order['email'] . "\n" . $body, FILE_APPEND) !== false;
-    // Hostinger only sends mail from a mailbox that exists on the domain.
     return mail($order['email'], 'Your NexalyPlanner bundle downloads', $body, [
         'From' => 'NexalyPlanner <info@nexalyplanner.com>', 'Reply-To' => 'nexalyplanner@gmail.com', 'Content-Type' => 'text/plain; charset=UTF-8',
     ], '-finfo@nexalyplanner.com');
