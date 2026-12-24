@@ -556,11 +556,11 @@ var posts = [
   {
     "url": "/journal/catering-business-plan/",
     "title": "Catering Business Plan: Event Costs, Deposits and Capacity Example",
-    "excerpt": "Write a catering business plan around guest counts, event contribution, deposit timing and kitchen capacity, with an original base and downside model.",
+    "excerpt": "Free catering business plan template in Word and PDF, a filled sample plan, startup costs and a 12-month catering financial plan in Excel.",
     "img": "/images/journal/catering-business-plan-20261119.webp",
     "alt": "Catering Business Plan: Event Costs, Deposits and Capacity Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 16, 2026"
+    "date": "Updated Dec 24, 2026"
   },
   {
     "url": "/journal/marketing-agency-business-plan/",
