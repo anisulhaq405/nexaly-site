@@ -102,7 +102,12 @@ const products=[
 {id:"agency",title:"Agency Client Profitability & Capacity OS",type:"Agency operations"},
 {id:"renewguard",title:"RenewGuard OS — Offline Contract Renewal Operating System",type:"Contract management"},
 {id:"consignclear",title:"ConsignClear OS — Consignment Inventory & Payout Manager",type:"Consignment operations"},
-{id:"calibratrack",title:"CalibraTrack OS — Calibration & Instrument Service Manager",type:"Calibration management"}
+{id:"calibratrack",title:"CalibraTrack OS — Calibration & Instrument Service Manager",type:"Calibration management"},
+{id:"ownerpay",title:"Owner Pay Planner — Owner Draw & Profit Distribution",type:"Cash flow & forecasting"},
+{id:"clientcapacity",title:"Client Capacity & Revenue Planner",type:"Agency operations"},
+{id:"margin",title:"Contribution Margin & Product Mix Planner",type:"Profit planning"},
+{id:"arcollections",title:"AR Risk & Collections OS — Accounts Receivable Planner",type:"Accounts receivable"},
+{id:"saasaudit",title:"SaaS Expense Audit OS",type:"Expense management"}
 ];
 let limit=[3,5,10].includes(Number(new URLSearchParams(location.search).get("size")))?Number(new URLSearchParams(location.search).get("size")):3;
 const selected=new Set();
