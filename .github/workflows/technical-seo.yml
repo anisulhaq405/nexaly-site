@@ -76,6 +76,8 @@ jobs:
           node scripts/test-analytics-consent.cjs
       - name: Verify paid-product feedback routes and review privacy
         run: python3 scripts/test-review-products.py
+      - name: Verify bundle delivery
+        run: python3 scripts/test-bundle-delivery.py
       - name: Verify GSC journal refresh examples and date preservation
         run: python3 scripts/test-nov10-journals.py
       - name: Verify indexing recovery URLs
