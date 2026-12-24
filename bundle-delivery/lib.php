@@ -2,6 +2,7 @@
 declare(strict_types=1);
 // Delivers "Any 3 / 5 / 10" bundles: Polar webhook -> stored order -> emailed download page.
 // ZIP files and orders live in private-bundles/ (denied over HTTP) and are never committed.
+// private-bundles/.gitignore must stay: each deploy deletes untracked files that Git does not ignore.
 
 // Polar product id => how many products the buyer may take.
 const BUNDLE_LIMITS = [
@@ -111,7 +112,8 @@ function bundle_send_mail(array $order): bool {
         . ($names ? "Your bundle:\n" . implode("\n", $names) . "\n\nDownload your files here:\n" : "Choose your {$order['limit']} products and download them here:\n")
         . $link . "\n\nKeep this email. The link is private to your order and you can use it again.\n\nNeed help? Reply to this email.\nNexalyPlanner\n";
     if (getenv('NEXALY_BUNDLE_MAIL_LOG')) return file_put_contents(getenv('NEXALY_BUNDLE_MAIL_LOG'), $order['email'] . "\n" . $body, FILE_APPEND) !== false;
+    // Hostinger only sends mail from a mailbox that exists on the domain.
     return mail($order['email'], 'Your NexalyPlanner bundle downloads', $body, [
-        'From' => 'NexalyPlanner <orders@nexalyplanner.com>', 'Reply-To' => 'nexalyplanner@gmail.com', 'Content-Type' => 'text/plain; charset=UTF-8',
-    ]);
+        'From' => 'NexalyPlanner <info@nexalyplanner.com>', 'Reply-To' => 'nexalyplanner@gmail.com', 'Content-Type' => 'text/plain; charset=UTF-8',
+    ], '-finfo@nexalyplanner.com');
 }
