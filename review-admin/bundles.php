@@ -8,12 +8,7 @@ $message = '';
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     $secret = trim((string)($_POST['secret'] ?? ''));
     if (!hash_equals((string)($_SESSION['nexaly_review_csrf'] ?? ''), (string)($_POST['csrf'] ?? '')) || $_SESSION['nexaly_review_csrf'] === '') $message = 'Security check failed. Refresh and try again.';
-    elseif (!preg_match('/^whsec_[A-Za-z0-9+\/=_-]{16,200}$/', $secret)) $message = 'That does not look right. The secret starts with whsec_';
-    else {
-        $saved = file_put_contents(bundle_dir() . '/webhook-secret.php', '<?php return ' . var_export($secret, true) . ';', LOCK_EX);
-        if (function_exists('opcache_invalidate')) opcache_invalidate(bundle_dir() . '/webhook-secret.php', true);
-        $message = $saved === false ? 'It could not be saved.' : 'Saved.';
-    }
+    else $message = bundle_save_secret($secret) ?: 'Saved.';
 }
 $missing = array_filter(BUNDLE_PRODUCTS, static fn($id) => !is_file(bundle_file($id)), ARRAY_FILTER_USE_KEY);
 $h = static fn(string $text): string => htmlspecialchars($text, ENT_QUOTES, 'UTF-8');

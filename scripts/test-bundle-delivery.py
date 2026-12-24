@@ -39,10 +39,10 @@ with tempfile.TemporaryDirectory() as tmp:
     (tmp / 'files').mkdir()
     (tmp / 'files/student.zip').write_bytes(b'PK-student')
     (tmp / 'files/sales.zip').write_bytes(b'PK-sales')
-    (tmp / 'webhook-secret.php').write_text(f"<?php return '{SECRET}';")
     log = tmp / 'mail.txt'
     log.touch()
-    env = {**os.environ, 'NEXALY_BUNDLE_DIR': str(tmp), 'NEXALY_BUNDLE_MAIL_LOG': str(log)}
+    env = {**os.environ, 'NEXALY_BUNDLE_DIR': str(tmp), 'NEXALY_BUNDLE_MAIL_LOG': str(log),
+           'NEXALY_SETUP_HASH': hashlib.sha256(b'setup-code').hexdigest()}
     server = subprocess.Popen(['php', '-S', '127.0.0.1:8137', '-t', str(ROOT)], env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(50):
@@ -52,6 +52,14 @@ with tempfile.TemporaryDirectory() as tmp:
                 time.sleep(.1)
         mails = lambda: re.findall(r'\?t=([a-f0-9]{48})', log.read_text())
         good = order('o1', 'b3-student.adhd.sales')
+        # Nothing is accepted until the owner saves the secret through the one-time link.
+        assert send(good) == 403
+        setup = lambda code, secret: http(BASE + 'setup.php', urllib.parse.urlencode({'code': code, 'secret': secret}).encode())
+        assert setup('wrong', SECRET)[0] == 403
+        assert b'does not look right' in setup('setup-code', 'hello')[1]
+        assert send(good) == 403
+        assert b'Saved' in setup('setup-code', SECRET)[1]
+        assert setup('setup-code', SECRET)[0] == 404, 'the setup link must work only once'
         assert send(good, key=b'wrong') == 403
         assert send(good, age=900) == 403
         assert not mails()
