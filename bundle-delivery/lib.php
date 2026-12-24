@@ -48,6 +48,14 @@ function bundle_secret(): string {
     $file = bundle_dir() . '/webhook-secret.php';
     return is_file($file) ? (string)(include $file) : '';
 }
+/** Returns '' when saved, otherwise a message for the owner. */
+function bundle_save_secret(string $secret): string {
+    if (!preg_match('/^whsec_[A-Za-z0-9+\/=_-]{16,200}$/', $secret)) return 'That does not look right. The secret starts with whsec_';
+    $file = bundle_dir() . '/webhook-secret.php';
+    if (file_put_contents($file, '<?php return ' . var_export($secret, true) . ';', LOCK_EX) === false) return 'It could not be saved.';
+    if (function_exists('opcache_invalidate')) opcache_invalidate($file, true);
+    return '';
+}
 function bundle_file(string $id): string { return bundle_dir('files') . '/' . $id . '.zip'; }
 
 /** Polar signs with the Standard Webhooks scheme; older secrets use the raw secret string as the key. */
