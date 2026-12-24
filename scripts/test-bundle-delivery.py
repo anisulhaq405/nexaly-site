@@ -24,8 +24,8 @@ def send(event, key=KEY, age=0):
     return http(BASE + 'webhook.php', body, {'webhook-id': 'msg', 'webhook-timestamp': ts, 'webhook-signature': 'v1,' + sig, 'Content-Type': 'application/json'})[0]
 
 
-def order(oid, reference='', product=BUNDLE3, kind='order.paid', status='paid'):
-    return {'type': kind, 'data': {'id': oid, 'paid': True, 'status': status, 'product_id': product, 'customer': {'email': 'buyer@example.com'}, 'metadata': {'reference_id': reference}}}
+def order(oid, reference='', product=BUNDLE3, kind='order.paid', status='paid', checkout=None):
+    return {'type': kind, 'data': {'id': oid, 'paid': True, 'status': status, 'product_id': product, 'checkout_id': checkout, 'customer': {'email': 'buyer@example.com'}, 'metadata': {'reference_id': reference}}}
 
 
 page = (ROOT / 'bundles/index.html').read_text(encoding='utf-8')
@@ -73,6 +73,15 @@ with tempfile.TemporaryDirectory() as tmp:
         assert http(f'{BASE}?t={t}&f=adhd')[0] == 404      # chosen, file not uploaded
         assert http(f'{BASE}?t={t}&f=rentflow')[0] == 404  # not chosen
         assert http(BASE + '?t=' + '0' * 48)[0] == 404
+        # The buyer lands here from Polar, sometimes before the webhook does.
+        checkout = '11111111-2222-4333-8444-555555555555'
+        assert b'Preparing your downloads' in http(BASE + '?checkout_id=' + checkout)[1]
+        assert b'longer than usual' in http(BASE + '?n=20&checkout_id=' + checkout)[1]
+        saved = log.read_text(); log.unlink(); log.mkdir()  # the email fails, the order must not
+        assert send(order('o3', 'b3-student.adhd.sales', checkout=checkout)) == 200
+        log.rmdir(); log.write_text(saved)
+        assert b'bundle is ready' in http(BASE + '?checkout_id=' + checkout)[1]
+        assert http(BASE + '?checkout_id=../../etc')[0] == 404
         # A tampered or missing selection lets the buyer choose, once.
         assert send(order('o2', 'b3-student.adhd.sales.rentflow')) == 200
         t2 = mails()[1]

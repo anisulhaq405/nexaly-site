@@ -30,9 +30,12 @@ $order = bundle_update($orderId, static function (?array $order) use ($orderId, 
     ];
 });
 if (file_put_contents(bundle_token_path($order['token']), $orderId, LOCK_EX) === false) done(500, 'Token could not be saved');
+$checkoutId = (string)($data['checkout_id'] ?? '');
+if ($checkoutId !== '' && file_put_contents(bundle_token_path($checkoutId), $orderId, LOCK_EX) === false) done(500, 'Checkout could not be saved');
 if (!$order['mailed'] && !$order['refunded']) {
-    // A non-2xx answer makes Polar retry, so a failed email is tried again.
-    if (!bundle_send_mail($order)) done(500, 'Email could not be sent');
+    // The buyer already has the download page after checkout. An error here would make Polar
+    // switch the webhook off after repeated failures; use Redeliver in Polar to try the email again.
+    if (!bundle_send_mail($order)) done(200, 'Order saved, email not sent');
     bundle_update($orderId, static fn($saved) => ['mailed' => true] + $saved);
 }
 done(200, 'Delivered');
