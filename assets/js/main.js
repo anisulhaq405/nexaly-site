@@ -461,7 +461,7 @@ var posts = [
     "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
     "alt": "Hand marking progress in a paper checklist",
     "tag": "Planning Guides",
-    "date": "Updated Dec 11, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/planner-format-comparison/",
@@ -520,11 +520,11 @@ var posts = [
   {
     "url": "/journal/accounts-receivable-aging-report-example/",
     "title": "Accounts Receivable Aging Report Example",
-    "excerpt": "See a filled accounts receivable aging report sample with current, 1–30, 31–60, 61–90 and over-90-day buckets, partial payments and a collection review.",
+    "excerpt": "Free AR aging report example in Excel: a filled accounts receivable aging sample with current, 1-30, 31-60, 61-90 and 90+ day buckets and a customer summary.",
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 16, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-executive-summary-example/",
@@ -533,7 +533,7 @@ var posts = [
     "img": "/images/journal/business-plan-executive-summary-example-20261119.webp",
     "alt": "Business Plan Executive Summary Example: Write a Clear One-Page Case — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-market-analysis/",
@@ -542,7 +542,7 @@ var posts = [
     "img": "/images/journal/business-plan-market-analysis-20261119.webp",
     "alt": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-software-comparison/",
@@ -551,7 +551,7 @@ var posts = [
     "img": "/images/journal/business-plan-software-comparison-20261119.webp",
     "alt": "Business Plan Software Comparison: Forecasting, Exports and Practical Fit — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/catering-business-plan/",
@@ -664,11 +664,11 @@ var posts = [
   {
     "url": "/journal/hr-automation-guide/",
     "title": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions",
-    "excerpt": "Design an HR admin workflow with approval owners, duplicate checks, readiness measures and a worked effort model that includes exceptions.",
+    "excerpt": "How to automate onboarding approvals in 5 steps: approval routing rules, deadlines, a decision record and exception handling, with a worked example.",
     "img": "/images/journal/hr-automation-guide-20261117.webp",
     "alt": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/kpi-dashboard-guide/",
@@ -1159,11 +1159,11 @@ var posts = [
   {
     "tag": "Order Tracking",
     "title": "Small Business Order Tracking: Free Template and Worked Examples",
-    "date": "Updated Dec 9, 2026 · 5 min",
+    "date": "Updated Dec 26, 2026 · 5 min",
     "url": "/journal/track-small-business-orders/",
     "img": "/images/journal/track-small-business-orders-cover-20261015.webp",
     "alt": "Small business order tracker cover showing parcels, an order checklist and a packing workspace",
-    "excerpt": "Track customer orders with an Excel or CSV log, separate payment and fulfillment, and check duplicate requests across channels before reserving stock."
+    "excerpt": "How to track customer orders for a small business: a free Excel order tracker, the columns to use, order statuses and how to handle partial shipments."
   },
   {
     "url": "/journal/business-plan-financial-projections-service-example/",
@@ -1483,11 +1483,11 @@ var posts = [
   {
     "url": "/journal/small-business-budget-example/",
     "title": "Small Business Budget Example: Plan Costs, Then Compare Actuals",
-    "excerpt": "Build a small-business budget with a worked $8,000 sales example. Compare original budget, actual results and a forward reforecast without hiding variance.",
+    "excerpt": "Business budget example for a small business: a worked $8,000 monthly budget, budget vs actual, cash check and reforecast, with a free budget template.",
     "img": "/images/journal/small-business-budget-example-v2.jpg",
     "alt": "Owner comparing planned and actual costs on two budget sheets under Small Business Budget",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/weekly-digital-planner-small-business/",
