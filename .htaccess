@@ -34,6 +34,9 @@ AddType application/pdf .pdf
 # Printable PDFs credit their HTML page in search (rel=canonical HTTP header).
 # Each PDF basename is unique in the site; keep this map in sync when adding PDFs.
 <IfModule mod_headers.c>
+<FilesMatch "^executive-summary-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/business-plan-executive-summary-example/>; rel=\"canonical\""
+</FilesMatch>
 <FilesMatch "^catering-business-plan-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/journal/catering-business-plan/>; rel=\"canonical\""
 </FilesMatch>
