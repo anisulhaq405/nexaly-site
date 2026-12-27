@@ -1097,10 +1097,10 @@ var posts = [
     "url": "/journal/planner-sizes-chart-printable-inserts/",
     "title": "Planner Sizes Chart: A5, Half Letter, A4 & Inserts",
     "excerpt": "Compare printable planner sizes and choose practical margins for punched or bound inserts. Test a single page before printing the full planner.",
-    "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
-    "alt": "A5 planner example beside a tablet, illustrating one format in a full planner sizes comparison",
+    "img": "/images/journal/planner-sizes-chart-printable-inserts-cover-20261227.webp",
+    "alt": "US Letter, 7 by 9, A5 and A6 planner pages drawn to scale inside each other",
     "tag": "Planning Guides",
-    "date": "Updated Dec 12, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/small-business-balance-sheet-template/",
