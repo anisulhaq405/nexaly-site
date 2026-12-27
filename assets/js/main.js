@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/catering-pricing-per-person/",
+    "title": "Catering Pricing per Person: How to Price a Menu (With Example)",
+    "excerpt": "How to price catering per person: the cost-plus formula, a worked buffet example, how to cost a menu, 2026 price ranges by service style and what to put in a quote.",
+    "img": "/images/journal/catering-pricing-per-person-20261227.jpg",
+    "alt": "Catering price per guest worked out line by line for a buffet for 80, with typical prices for drop-off, buffet, plated and food truck service",
+    "tag": "Planning Guides",
+    "date": "Dec 27, 2026"
+  },
+  {
     "url": "/journal/chore-chart-for-adults/",
     "title": "Chore Chart for Adults: A Free Printable and a Fair Way to Split Chores",
     "excerpt": "Free printable chore chart for adults, roommates and couples, with chore lists by frequency, a minutes-based fair split worksheet and a filled example for a two-person home.",

@@ -52,6 +52,12 @@ AddType application/pdf .pdf
 # Printable PDFs credit their HTML page in search (rel=canonical HTTP header).
 # Each PDF basename is unique in the site; keep this map in sync when adding PDFs.
 <IfModule mod_headers.c>
+<FilesMatch "^adhd-visual-calendar-printable\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/adhd-visual-calendar-printable/>; rel=\"canonical\""
+</FilesMatch>
+<FilesMatch "^event-logistics-checklist\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/event-logistics-checklist/>; rel=\"canonical\""
+</FilesMatch>
 <FilesMatch "^executive-summary-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/journal/business-plan-executive-summary-example/>; rel=\"canonical\""
 </FilesMatch>
