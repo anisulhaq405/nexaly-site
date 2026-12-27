@@ -438,12 +438,12 @@ var posts = [
   },
   {
     "url": "/journal/personal-mission-statement-examples/",
-    "title": "Personal Mission Statement Examples for Work and Life",
-    "excerpt": "Write a personal mission statement using three practical examples, a short drafting exercise and a weekly test.",
+    "title": "30 Personal Mission Statement Examples for Work and Life",
+    "excerpt": "Read 30 personal mission statement examples for work, leaders, students and life. Then write your own with three fill-in templates and a one-week test.",
     "img": "/images/journal/personal-mission-statement-examples-20261206.webp",
     "alt": "Hands drafting a statement in a notebook",
     "tag": "Planning Guides",
-    "date": "Dec 6, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/measurable-goal-setting-examples/",
@@ -470,7 +470,7 @@ var posts = [
     "img": "/images/journal/customer-acquisition-plan-example-20261204.webp",
     "alt": "Owner comparing two groups of customer inquiry cards",
     "tag": "Planning Guides",
-    "date": "Dec 4, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/revenue-growth-plan-example/",
@@ -479,7 +479,7 @@ var posts = [
     "img": "/images/journal/revenue-growth-plan-example-20261204.webp",
     "alt": "Owner comparing invoices and order quantities with a calculator",
     "tag": "Planning Guides",
-    "date": "Dec 4, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/cornell-notes-example/",
@@ -488,7 +488,7 @@ var posts = [
     "img": "/images/journal/cornell-notes-example-20261203.webp",
     "alt": "Illustrated Cornell notes example with a recall cue and a model answer about osmosis",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/memorization-review-schedule-example/",
@@ -497,7 +497,7 @@ var posts = [
     "img": "/images/journal/memorization-review-schedule-example-20261203.webp",
     "alt": "Illustrated seven-day review plan with recall on days 1, 2, 4 and 7",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/procrastination-task-start-plan/",
@@ -506,7 +506,7 @@ var posts = [
     "img": "/images/journal/procrastination-task-start-plan-20261203.webp",
     "alt": "Illustrated five-minute task-start checklist showing a first action and a restart cue",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/accounts-receivable-aging-report-example/",
