@@ -419,15 +419,6 @@ var posts = [
     "date": "Dec 20, 2026"
   },
   {
-    "url": "/journal/2026-monthly-planner-free-layouts/",
-    "title": "2026 Monthly Planner: Free Layouts and Where to Get One",
-    "excerpt": "Find a 2026 monthly planner layout, compare free and paid formats, and learn how to set up a realistic month with a worked example.",
-    "img": "/images/journal/2026-monthly-planner-free-layouts-20260918.jpg",
-    "alt": "Open 2026 monthly planner showing a dated calendar grid, priorities, deadlines, and notes on a desk",
-    "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
-  },
-  {
     "url": "/journal/monthly-planner-2027/",
     "title": "2027 Monthly Planner: Free Printable PDF with US Holidays",
     "excerpt": "Free 2027 monthly planner PDF: 12 dated months with Sunday or Monday start, a year-at-a-glance page and US federal holidays marked, plus a worked January setup.",
@@ -465,12 +456,12 @@ var posts = [
   },
   {
     "url": "/journal/planner-format-comparison/",
-    "title": "Planner Format Comparison: Paper, PDF and Browser",
-    "excerpt": "Compare paper, fillable PDFs and browser planners by editing, portability, reminders and backups, using the same weekly planning task.",
+    "title": "Planner Format Comparison for 2027: Paper, PDF or Digital",
+    "excerpt": "Compare paper, printable PDF and digital planners for 2027, and daily, weekly and monthly pages. Includes a table by routine, a one-week test and a checklist.",
     "img": "/images/journal/planner-format-comparison-20261205.webp",
     "alt": "Paper planner, tablet and laptop side by side",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/customer-acquisition-plan-example/",
@@ -1509,21 +1500,12 @@ var posts = [
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
-    "title": "Best Digital Planner for iPad: Choose the Right Format",
-    "excerpt": "Choose an iPad planner format for handwriting, typed projects or reminders. Compare dated and undated PDFs, workspaces and local files with a practical test.",
+    "title": "Best Digital Planner and App for iPad: Formats Compared",
+    "excerpt": "Compare iPad planner formats and apps for handwriting, reminders and projects. Includes a table for each job, a three-year cost example and a buying checklist.",
     "img": "/images/journal/best-digital-planner-for-ipad-20260919.jpg",
     "alt": "iPad beside an Apple Pencil showing a digital planner with monthly, weekly, and daily layouts",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/best-planner-app-for-ipad-2026/",
-    "title": "Best Planner App for iPad in 2026: Formats Compared",
-    "excerpt": "Compare iPad planner apps by appointments, reminders, PDF handwriting and project records. Includes official sources, offline checks and a free daily PDF.",
-    "img": "/images/journal/best-planner-app-for-ipad-2026-20260919.jpg",
-    "alt": "iPad displaying a weekly digital planner beside an Apple Pencil and handwritten planning notes",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/digital-planner-app-how-it-works/",
@@ -1541,7 +1523,7 @@ var posts = [
     "img": "/images/journal/digital-planner-for-ipad-setup-20260919.jpg",
     "alt": "iPad showing a linked digital planner weekly layout beside an Apple Pencil and Files app",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/free-digital-planner-for-ipad/",
@@ -1549,33 +1531,6 @@ var posts = [
     "excerpt": "Find a free digital planner for iPad and choose between PDF, Goodnotes, Notion, and offline HTML with practical setup and backup tips.",
     "img": "/images/journal/free-digital-planner-for-ipad-20260919.jpg",
     "alt": "iPad showing a handwritten weekly digital planner beside an Apple Pencil",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/ipad-digital-planner-setup-guide/",
-    "title": "iPad Digital Planner: Complete Setup Guide",
-    "excerpt": "Set up a PDF planner on iPad: preserve the source, import a working copy, test navigation and check annotated exports. Includes a free sample PDF.",
-    "img": "/images/journal/ipad-digital-planner-setup-guide-20260919.jpg",
-    "alt": "iPad with Apple Pencil beside a digital weekly planner, Files folder, and notes for an offline setup",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/ipad-planner-app-buying-guide/",
-    "title": "iPad Planner App Buying Checklist: Files, Costs & Backup",
-    "excerpt": "Before buying an iPad planner, verify the file or app, device compatibility, separate charges and backup/export. Use a practical evidence checklist.",
-    "img": "/images/journal/ipad-planner-app-buying-guide-20260919.jpg",
-    "alt": "iPad showing a digital planner comparison with Apple Pencil, PDF, Goodnotes, Notion, and offline HTML options",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/best-2026-planners-digital-printable-options/",
-    "title": "2026 Planner Formats: Digital, Printable or Paper?",
-    "excerpt": "Compare paper, printable PDF, annotated PDF and browser planner formats for 2026. Use a one-week test to check editing, offline access and backups.",
-    "img": "/images/journal/best-2026-planners-digital-printable-options-20260918.jpg",
-    "alt": "2026 digital and printable planner options arranged on a desk with monthly, weekly, and daily layouts",
     "tag": "Planning Guides",
     "date": "Updated Nov 10, 2026"
   },
@@ -1595,25 +1550,7 @@ var posts = [
     "img": "/images/journal/monthly-planner-2026-best-layouts-20260918.jpg",
     "alt": "Open monthly planner 2026 showing a calendar grid, priorities, and notes for a realistic March planning example",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
-  },
-  {
-    "url": "/journal/planner-2026-what-to-look-for/",
-    "title": "2026 Planner Buying Checklist: Dates, Files and Backups",
-    "excerpt": "Check a 2026 planner before buying: remaining date coverage, file type, device requirements, sample pages, exports and backup limits.",
-    "img": "/images/journal/planner-2026-what-to-look-for-20260918.jpg",
-    "alt": "Open 2026 planner beside a tablet and handwritten weekly schedule",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/planners-2026-full-comparison/",
-    "title": "Daily vs Weekly vs Monthly Planners for 2026",
-    "excerpt": "Choose daily, weekly or monthly planner layouts for 2026. Compare planning horizons and use one deadline across three views without duplicating task lists.",
-    "img": "/images/journal/planners-2026-full-comparison-20260918.jpg",
-    "alt": "Open 2026 planner with monthly, weekly, and daily planning pages for work, study, and home life",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/weekly-planner-2026-free-templates/",

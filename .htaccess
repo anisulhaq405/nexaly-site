@@ -2,6 +2,24 @@
 # Applies only when Apache serves this file from the website document root.
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Merged pages (Dec 27, 2026): send old addresses to the page that now holds their content.
+RewriteRule ^guides/free-repair-job-handoff-planner(?:/index\.html|/)?$ https://nexalyplanner.com/tools/repair-job-handoff-planner/ [R=301,L]
+RewriteRule ^guides/free-seasonal-stock-clearance-planner(?:/index\.html|/)?$ https://nexalyplanner.com/tools/seasonal-stock-clearance-planner/ [R=301,L]
+RewriteRule ^guides/free-boutique-return-to-stock-log(?:/index\.html|/)?$ https://nexalyplanner.com/tools/boutique-return-to-stock-log/ [R=301,L]
+RewriteRule ^guides/free-dead-stock-review-planner(?:/index\.html|/)?$ https://nexalyplanner.com/tools/dead-stock-review-planner/ [R=301,L]
+RewriteRule ^guides/free-batch-expiry-review-planner(?:/index\.html|/)?$ https://nexalyplanner.com/tools/batch-expiry-review-planner/ [R=301,L]
+RewriteRule ^guides/free-calibration-due-date-planner(?:/index\.html|/)?$ https://nexalyplanner.com/tools/calibration-due-date-planner/ [R=301,L]
+RewriteRule ^guides/free-rental-dispatch-return-checklist(?:/index\.html|/)?$ https://nexalyplanner.com/tools/rental-dispatch-return-checklist/ [R=301,L]
+RewriteRule ^guides/free-executive-function-task-breakdown(?:/index\.html|/)?$ https://nexalyplanner.com/tools/executive-function-task-breakdown/ [R=301,L]
+RewriteRule ^guides/free-shipment-cost-allocation-tool(?:/index\.html|/)?$ https://nexalyplanner.com/tools/shipment-cost-allocation-tool/ [R=301,L]
+RewriteRule ^guides/free-trial-cancellation-calendar(?:/index\.html|/)?$ https://nexalyplanner.com/tools/free-trial-cancellation-calendar/ [R=301,L]
+RewriteRule ^journal/best-planner-app-for-ipad-2026(?:/index\.html|/)?$ https://nexalyplanner.com/journal/best-digital-planner-for-ipad/ [R=301,L]
+RewriteRule ^journal/ipad-planner-app-buying-guide(?:/index\.html|/)?$ https://nexalyplanner.com/journal/best-digital-planner-for-ipad/ [R=301,L]
+RewriteRule ^journal/ipad-digital-planner-setup-guide(?:/index\.html|/)?$ https://nexalyplanner.com/journal/digital-planner-for-ipad-setup/ [R=301,L]
+RewriteRule ^journal/best-2026-planners-digital-printable-options(?:/index\.html|/)?$ https://nexalyplanner.com/journal/planner-format-comparison/ [R=301,L]
+RewriteRule ^journal/planner-2026-what-to-look-for(?:/index\.html|/)?$ https://nexalyplanner.com/journal/planner-format-comparison/ [R=301,L]
+RewriteRule ^journal/planners-2026-full-comparison(?:/index\.html|/)?$ https://nexalyplanner.com/journal/planner-format-comparison/ [R=301,L]
+RewriteRule ^journal/2026-monthly-planner-free-layouts(?:/index\.html|/)?$ https://nexalyplanner.com/journal/monthly-planner-2026-best-layouts/ [R=301,L]
 RewriteRule ^planners/owner-pay-planner(?:/index\.html|/)?$ https://nexalyplanner.com/planners/owner-pay-and-draw-planner/ [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.nexalyplanner\.com$ [NC]
 RewriteRule ^ https://nexalyplanner.com%{REQUEST_URI} [R=301,L,NE]
