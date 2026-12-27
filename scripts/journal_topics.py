@@ -124,8 +124,8 @@ TOPICS = [
      'intro': 'Choose a format based on your device, printing needs and how you keep records.',
      'start': ('offline-digital-planners-guide', 'Offline Digital Planner Guide'),
      'guides': {
-         'ipad-planner-app-buying-guide': 'Compare iPad planner formats',
-         'ipad-digital-planner-setup-guide': 'Set up a digital planner on iPad',
+         'best-digital-planner-for-ipad': 'Compare iPad planner formats and apps',
+         'digital-planner-for-ipad-setup': 'Set up a digital planner on iPad',
          'planner-sizes-chart-printable-inserts': 'Check printable insert sizes',
          'a5-planner-sizes-layouts-digital-options': 'Choose an A5 layout',
          'create-your-own-printable-planner': 'Make a printable planner'}},

@@ -31,6 +31,13 @@ while q:
 observations=json.loads((ROOT/'docs/verification/2026-11-14-indexing-observations.json').read_text())
 targets=[x['url'] for x in observations['urls'] if x['issue']=='Discovered - currently not indexed' or x['issue']=='Crawled - currently not indexed' and urlsplit(x['url']).path.startswith(('/journal/','/tools/'))]
 assert len(targets)==58 and len(set(targets))==58
+# Pages merged later must be gone and 301 to a live page in one hop.
+merged=json.loads((ROOT/'docs/verification/merged-pages.json').read_text());htaccess=(ROOT/'.htaccess').read_text()
+for old,new in merged.items():
+ assert SITE+old not in docs and SITE+new in docs and new not in merged,old
+ assert f'RewriteRule ^{old.strip("/")}(?:/index\\.html|/)?$ {SITE}{new} [R=301,L]' in htaccess,old
+ assert not any(SITE+old in e for e in edges.values()),old
+targets=[u for u in targets if u.removeprefix(SITE) not in merged]
 sitemap=(ROOT/'sitemap.xml').read_text()
 for u in targets:
  d=docs[u];assert not any('noindex'in r or 'none'in r for r in d.robots),u
@@ -62,4 +69,4 @@ for u in [x['url'] for x in observations['urls'] if x['issue'].startswith('Exclu
  assert 'noindex' in path.read_text(),u
  assert '<loc>'+u+'</loc>' not in sitemap,u
 assert '<loc>'+SITE+'/images/products/rentflow-os/</loc>' not in sitemap
-print('PASS indexing recovery: 58 self-canonical public URLs, crawlable robots, sitemap, depth<=2, links, original dates, current directory count, intentional exclusions and worked arithmetic')
+print('PASS indexing recovery: '+str(len(targets))+' self-canonical public URLs, '+str(len(merged))+' merged pages redirected, crawlable robots, sitemap, depth<=2, links, original dates, current directory count, intentional exclusions and worked arithmetic')
