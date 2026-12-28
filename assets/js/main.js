@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/best-digital-planner-for-adhd-adults/",
+    "title": "Best Digital Planner for ADHD Adults: Free and Paid Apps Compared",
+    "excerpt": "Best digital planners for ADHD adults compared: Tiimo, Structured, Todoist, Goblin Tools, Sunsama, Motion and an offline one-time option, with prices and which fits which struggle.",
+    "img": "/images/journal/best-digital-planner-for-adhd-adults-20261228.jpg",
+    "alt": "Table matching ADHD struggles such as time blindness and overplanning to planner features like a visual timeline and task breakdown",
+    "tag": "Planning Guides",
+    "date": "Dec 28, 2026"
+  },
+  {
     "url": "/journal/catering-pricing-per-person/",
     "title": "Catering Pricing per Person: How to Price a Menu (With Example)",
     "excerpt": "How to price catering per person: the cost-plus formula, a worked buffet example, how to cost a menu, 2026 price ranges by service style and what to put in a quote.",
