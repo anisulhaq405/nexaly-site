@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/sales-tracking-system-small-business/",
+    "title": "Sales Tracking System for Small Business: What to Monitor and How",
+    "excerpt": "How to set up a sales tracking and monitoring system for a small business: the numbers to watch, tools compared, a worked week of sales and a free Excel template.",
+    "img": "/images/journal/sales-tracking-system-small-business-20261229.jpg",
+    "alt": "Sales tracking summary showing one week of sales by channel and product with gross margin for a small shop",
+    "tag": "Planning Guides",
+    "date": "Dec 29, 2026"
+  },
+  {
     "url": "/journal/best-digital-planner-for-adhd-adults/",
     "title": "Best Digital Planner for ADHD Adults: Free and Paid Apps Compared",
     "excerpt": "Best digital planners for ADHD adults compared: Tiimo, Structured, Todoist, Goblin Tools, Sunsama, Motion and an offline one-time option, with prices and which fits which struggle.",
@@ -564,10 +573,10 @@ var posts = [
   },
   {
     "url": "/journal/catering-business-plan/",
-    "title": "Catering Business Plan: Event Costs, Deposits and Capacity Example",
+    "title": "Catering Business Plan: Template, Full Sample and 50-Guest Event Example",
     "excerpt": "Free catering business plan template in Word and PDF, a filled sample plan, startup costs and a 12-month catering financial plan in Excel.",
     "img": "/images/journal/catering-business-plan-20261119.webp",
-    "alt": "Catering Business Plan: Event Costs, Deposits and Capacity Example — conceptual planning scene",
+    "alt": "Catering Business Plan: Template, Full Sample and 50-Guest Event Example — conceptual planning scene",
     "tag": "Planning Guides",
     "date": "Updated Dec 24, 2026"
   },
