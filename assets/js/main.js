@@ -356,6 +356,42 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/consignment-software-by-store-type/",
+    "title": "Consignment Software by Store Type: What Each Shop Needs",
+    "excerpt": "Consignment software features by shop type: clothing boutiques, bakeries, jewelers on memo, pop-ups, online stores and antique malls, plus a payout example.",
+    "img": "/images/journal/consignment-software-by-store-type-20261230.jpg",
+    "alt": "Table matching consignment store types such as boutique, bakery, jeweler and pop-up to the software features each one needs",
+    "tag": "Planning Guides",
+    "date": "Dec 30, 2026"
+  },
+  {
+    "url": "/journal/homeschool-co-op-management/",
+    "title": "Homeschool Co-op Management: Enrollment, Tuition, Schedules and Volunteers",
+    "excerpt": "How to run a homeschool co-op: enrollment, class schedules, tuition and fees, volunteers, co-op software vs spreadsheets, plus a free Excel tracker.",
+    "img": "/images/journal/homeschool-co-op-management-20261230.jpg",
+    "alt": "Homeschool co-op class schedule grid with rooms and time blocks next to a family fee balance",
+    "tag": "Planning Guides",
+    "date": "Dec 30, 2026"
+  },
+  {
+    "url": "/journal/laundromat-profit-and-loss-statement/",
+    "title": "Laundromat Profit and Loss Statement: How Much a Laundromat Makes a Month",
+    "excerpt": "Laundromat profit and loss statement: every revenue and expense line, a full monthly P&L example, what stores make, and how to check a seller's P&L.",
+    "img": "/images/journal/laundromat-profit-and-loss-statement-20261230.jpg",
+    "alt": "Monthly laundromat profit and loss statement with washer and dryer income, utilities, rent and labor, and owner earnings",
+    "tag": "Planning Guides",
+    "date": "Dec 30, 2026"
+  },
+  {
+    "url": "/journal/compare-software-quotes/",
+    "title": "How to Compare Software Quotes: Contracts, Overages and Add-Ons",
+    "excerpt": "Compare software quotes on 3-year cost: base price, overages, add-ons, setup fees and renewals, with a worked example and a free Excel template.",
+    "img": "/images/journal/compare-software-quotes-20261230.jpg",
+    "alt": "Three software quotes compared by 3-year total cost, showing the cheapest headline price is not the cheapest overall",
+    "tag": "Planning Guides",
+    "date": "Dec 30, 2026"
+  },
+  {
     "url": "/journal/sales-tracking-system-small-business/",
     "title": "Sales Tracking System for Small Business: What to Monitor and How",
     "excerpt": "How to set up a sales tracking and monitoring system for a small business: the numbers to watch, tools compared, a worked week of sales and a free Excel template.",
