@@ -52,163 +52,172 @@ AddType application/pdf .pdf
 # Printable PDFs credit their HTML page in search (rel=canonical HTTP header).
 # Each PDF basename is unique in the site; keep this map in sync when adding PDFs.
 <IfModule mod_headers.c>
+<FilesMatch "^ecommerce-business-plan-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/ecommerce-business-plan/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^52-week-savings-challenge-2027\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/52-week-savings-challenge-printable/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^calibration-certificate-template\.docx$">
+Header set Link "<https://nexalyplanner.com/tools/calibration-certificate-template/>; rel=canonical"
+</FilesMatch>
 <FilesMatch "^adhd-visual-calendar-printable\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/adhd-visual-calendar-printable/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/adhd-visual-calendar-printable/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^event-logistics-checklist\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/event-logistics-checklist/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/event-logistics-checklist/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^executive-summary-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/business-plan-executive-summary-example/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/business-plan-executive-summary-example/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^catering-business-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/catering-business-plan/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/catering-business-plan/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^kanban-board-printable\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/free-kanban-board/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/free-kanban-board/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^user-manual-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/user-manual-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/user-manual-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^user-manual-example\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/user-manual-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/user-manual-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^assignment-timeline-worksheet\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/assignment-deadline-planner/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/assignment-deadline-planner/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2027-monthly-planner-monday-start\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2027/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2027/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2027-weekly-planner-monday-start\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2027/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2027/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2027-round-calendar\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/yearly-calendar-2027/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/yearly-calendar-2027/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2027-monthly-planner\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2027/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2027/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2027-weekly-planner\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2027/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2027/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^2026-monthly-planner\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2026-best-layouts/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/monthly-planner-2026-best-layouts/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^adhd-cleaning-planner\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/adhd-cleaning-planner/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/adhd-cleaning-planner/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^adhd-daily-planning-layout\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/adhd-planner-for-adults/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/adhd-planner-for-adults/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^business-idea-comparison\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/business-idea-comparison/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/business-idea-comparison/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^business-plan-cover-page\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/business-plan-cover-page/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/business-plan-cover-page/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^business-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/business-plan-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/business-plan-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^business-proposal-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/business-proposal-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/business-proposal-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^business-startup-checklist\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/business-startup-checklist/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/business-startup-checklist/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^caregiver-daily-handoff-A4\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/caregiver-daily-log-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/caregiver-daily-log-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^caregiver-daily-handoff-US-Letter\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/caregiver-daily-log-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/caregiver-daily-log-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^cash-flow-statement-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/cash-flow-statement-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/cash-flow-statement-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^cost-benefit-analysis-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/cost-benefit-analysis-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/cost-benefit-analysis-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^customer-order-form\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/customer-order-form/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/customer-order-form/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^daily-planner-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/daily-planner-complete-guide/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/daily-planner-complete-guide/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^daily-schedule-builder\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/daily-schedule-builder/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/daily-schedule-builder/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^equipment-maintenance-log-A4\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/rental-equipment-maintenance-log/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/rental-equipment-maintenance-log/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^equipment-maintenance-log-US-Letter\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/rental-equipment-maintenance-log/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/rental-equipment-maintenance-log/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^expense-report-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/expense-report-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/expense-report-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^homeschool-attendance-sheet-a4\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/homeschool-attendance-tracker/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/homeschool-attendance-tracker/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^homeschool-attendance-sheet-letter\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/homeschool-attendance-tracker/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/homeschool-attendance-tracker/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^homeschool-budget-planner\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/homeschool-budget-planner/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/homeschool-budget-planner/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^homeschool-weekly-pack-A4\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/homeschool-planner-multiple-children/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/homeschool-planner-multiple-children/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^homeschool-weekly-pack-US-Letter\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/homeschool-planner-multiple-children/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/homeschool-planner-multiple-children/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^income-statement-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/income-statement-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/income-statement-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^meal-planning-worksheet\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/meal-planning-worksheet/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/meal-planning-worksheet/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^packing-slip-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/packing-slip-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/packing-slip-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^project-budget-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/project-budget-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/project-budget-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^purchase-order-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/purchase-order-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/purchase-order-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^purchase-requisition-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/purchase-requisition-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/purchase-requisition-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^small-business-balance-sheet-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/small-business-balance-sheet-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/small-business-balance-sheet-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^staffing-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/staffing-plan-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/staffing-plan-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^startup-budget-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/startup-budget-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/startup-budget-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^strategic-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/strategic-plan-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/strategic-plan-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^study-guide-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/study-guide-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/study-guide-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^time-blocking-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/tools/time-blocking-template/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/tools/time-blocking-template/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^recruitment-agency-business-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/recruitment-company-business-plan/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/recruitment-company-business-plan/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^saas-business-plan-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/saas-business-plan-template-example/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/saas-business-plan-template-example/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^inventory-count-sheet\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/inventory-count-sheet/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/inventory-count-sheet/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^undated-monthly-planner-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/monthly-planner-free-templates/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/monthly-planner-free-templates/>; rel=canonical"
 </FilesMatch>
 <FilesMatch "^weekly-planner-template\.pdf$">
-Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2026-free-templates/>; rel=\"canonical\""
+Header set Link "<https://nexalyplanner.com/journal/weekly-planner-2026-free-templates/>; rel=canonical"
 </FilesMatch>
 </IfModule>

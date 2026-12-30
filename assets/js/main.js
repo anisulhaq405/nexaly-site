@@ -1068,8 +1068,8 @@ var posts = [
   },
   {
     "url": "/journal/ecommerce-business-plan/",
-    "title": "Ecommerce Business Plan: Orders, Returns & Cash Example",
-    "excerpt": "Build an ecommerce business plan with a worked sales and returns scenario, inventory assumptions and cash planning.",
+    "title": "Ecommerce Business Plan: Free Template, Sample and Worked Example",
+    "excerpt": "Free ecommerce business plan template (Word and PDF) with a section-by-section sample, startup costs, unit economics per order and a worked returns and cash example.",
     "img": "/images/journal/ecommerce-business-plan-20261104.webp?v=ba274c6d4283",
     "alt": "Ecommerce owner inspecting a returned garment beside separate stock and shipping containers",
     "tag": "Planning Guides",
