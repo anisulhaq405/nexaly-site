@@ -9,62 +9,23 @@ var $ = function(id){return document.getElementById(id);};
    Leave img/video/buyUrl as "" and a styled placeholder is shown until you add them. */
 var products = [
   {
-    "title": "Contribution Margin & Product Mix Planner",
-    "cat": "Digital Planners",
-    "desc": "Calculate contribution margin and break-even, compare pricing scenarios, and plan a product mix around limited capacity. Try the interactive demo.",
-    "price": 11.99,
-    "img": "/images/products/contribution-margin-and-product-mix-planner/feature.jpg",
-    "thumb": "/images/products/contribution-margin-and-product-mix-planner/feature-thumb.webp",
+    "title": "ConsignClear OS — Consignment Inventory & Payout Manager",
+    "cat": "Business Operating Systems",
+    "desc": "Track consignors, agreements, consigned inventory, fees, commission splits, refund adjustments and payouts in a private offline browser app.",
+    "price": 4.99,
+    "img": "/images/products/consignclear-os.webp",
+    "thumb": "/images/products/thumbs/consignclear-os-v3.webp?v=20260928g",
     "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7",
-    "url": "/planners/contribution-margin-and-product-mix-planner/",
-    "m1": "#ebdff1",
-    "m2": "#cce6db"
-  },
-  {
-    "title": "Client Capacity & Revenue Planner — Team Workload & Utilization",
-    "cat": "Digital Planners",
-    "desc": "Plan billable hours, spot overbooked weeks and estimate client slots and revenue. Test hiring and pricing scenarios in the live demo.",
-    "price": 11.99,
-    "img": "/images/products/client-capacity-and-revenue-planner/feature.jpg",
-    "thumb": "/images/products/client-capacity-and-revenue-planner/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S",
-    "url": "/planners/client-capacity-and-revenue-planner/",
-    "m1": "#e3efe5",
-    "m2": "#c5ded0"
-  },
-  {
-    "title": "AR Risk & Collections OS — Accounts Receivable Planner",
-    "cat": "Digital Planners",
-    "desc": "Track invoice aging, prioritize collections, record promises to pay and forecast expected receipts in an offline accounts receivable planner.",
-    "price": 11.99,
-    "img": "/images/products/accounts-receivable-risk-and-collections-os/feature.jpg",
-    "thumb": "/images/products/accounts-receivable-risk-and-collections-os/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9",
-    "url": "/planners/accounts-receivable-risk-and-collections-os/",
-    "m1": "#EEE5ED",
-    "m2": "#D9C5D5"
-  },
-  {
-    "title": "Owner Pay Planner — Owner Draw & Profit Distribution",
-    "cat": "Digital Planners",
-    "desc": "Plan owner draws, protect cash reserves and compare profit distributions in an offline HTML planner.",
-    "price": 11.99,
-    "img": "/images/products/owner-pay-planner/feature.jpg",
-    "thumb": "/images/products/owner-pay-planner/feature-thumb.webp",
-    "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx",
-    "url": "/planners/owner-pay-and-draw-planner/",
-    "m1": "#E9E3F6",
-    "m2": "#D5C8EB"
+    "buyUrl": "https://buy.polar.sh/polar_cl_D85h1GBWaERI0fcegEhl8vY6snPNJmMpzA5Yp1Nvl1Y",
+    "url": "/planners/consignclear-os/",
+    "m1": "#E9E8DB",
+    "m2": "#D6E9E4"
   },
   {
     "title": "Business Runway & Burn Rate OS — Offline Cash Runway Planner",
     "cat": "Business Operating Systems",
     "desc": "Forecast business cash runway, analyze burn and compare hiring or funding scenarios in a private offline app.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/business-runway-burn-rate-os.jpg?v=actual-os-1",
     "thumb": "/images/products/thumbs/business-runway-burn-rate-os.webp?v=20260928e",
     "video": "",
@@ -77,7 +38,7 @@ var products = [
     "title": "CashFlow 13 OS — Offline 13-Week Cash Flow Planner",
     "cat": "Business Operating Systems",
     "desc": "Plan weekly cash balances, receipts and payments with scenarios and cash alerts in a private offline app.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/cashflow-13-os.jpg?v=real-os-1",
     "thumb": "/images/products/thumbs/cashflow-13-os.webp?v=20260928e",
     "video": "",
@@ -87,10 +48,50 @@ var products = [
     "m2": "#CDE8E3"
   },
   {
+    "title": "ADHD Digital Planner for Adults",
+    "cat": "Digital Planners",
+    "desc": "Plan your day with a brain dump, top-three tasks, time blocks and routines. Try this offline ADHD digital planner for adults. One-time $4.99.",
+    "price": 4.99,
+    "img": "/images/products/adhd-digital-planner.png",
+    "thumb": "/images/products/thumbs/adhd-digital-planner.webp?v=20260928b",
+    "fit": "contain",
+    "video": "",
+    "buyUrl": "",
+    "url": "/planners/adhd-digital-planner/",
+    "m1": "#EEEAFB",
+    "m2": "#DCE8F8"
+  },
+  {
+    "title": "Contribution Margin & Product Mix Planner",
+    "cat": "Digital Planners",
+    "desc": "Calculate contribution margin and break-even, compare pricing scenarios, and plan a product mix around limited capacity. Try the interactive demo.",
+    "price": 4.99,
+    "img": "/images/products/contribution-margin-and-product-mix-planner/feature.jpg",
+    "thumb": "/images/products/contribution-margin-and-product-mix-planner/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_U9imgpiCVWX1uuWITaOh2Z8mO8lLMqNllNLuM2BApW7",
+    "url": "/planners/contribution-margin-and-product-mix-planner/",
+    "m1": "#ebdff1",
+    "m2": "#cce6db"
+  },
+  {
+    "title": "Owner Pay Planner — Owner Draw & Profit Distribution",
+    "cat": "Digital Planners",
+    "desc": "Plan owner draws, protect cash reserves and compare profit distributions in an offline HTML planner.",
+    "price": 4.99,
+    "img": "/images/products/owner-pay-planner/feature.jpg",
+    "thumb": "/images/products/owner-pay-planner/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_7Kj6pyzi2GgCa95dWpONlSL5keK507atQcAP42i8cJx",
+    "url": "/planners/owner-pay-and-draw-planner/",
+    "m1": "#E9E3F6",
+    "m2": "#D5C8EB"
+  },
+  {
     "title": "Agency Client Profitability & Capacity OS",
     "cat": "Business Operating Systems",
     "desc": "Track client margin, loaded delivery costs, team capacity, retainers and project fees in a private offline browser app.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/agency-client-profitability-capacity-os.jpg?v=real-os-1",
     "thumb": "/images/products/thumbs/agency-client-profitability-capacity-os.webp?v=20260928e",
     "video": "",
@@ -103,7 +104,7 @@ var products = [
     "title": "RenewGuard OS — Offline Contract Renewal Operating System",
     "cat": "Business Operating Systems",
     "desc": "Track vendor contracts, renewal dates, cancellation notice windows and annualized costs in a private offline app. Review commitments before they roll over.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/renewguard-os.jpg",
     "thumb": "/images/products/thumbs/renewguard-os.jpg?v=20260928g",
     "video": "",
@@ -113,23 +114,36 @@ var products = [
     "m2": "#D7E7EE"
   },
   {
-    "title": "ConsignClear OS — Consignment Inventory & Payout Manager",
-    "cat": "Business Operating Systems",
-    "desc": "Track consignors, agreements, consigned inventory, fees, commission splits, refund adjustments and payouts in a private offline browser app.",
-    "price": 11.99,
-    "img": "/images/products/consignclear-os.webp",
-    "thumb": "/images/products/thumbs/consignclear-os-v3.webp?v=20260928g",
+    "title": "Client Capacity & Revenue Planner — Team Workload & Utilization",
+    "cat": "Digital Planners",
+    "desc": "Plan billable hours, spot overbooked weeks and estimate client slots and revenue. Test hiring and pricing scenarios in the live demo.",
+    "price": 4.99,
+    "img": "/images/products/client-capacity-and-revenue-planner/feature.jpg",
+    "thumb": "/images/products/client-capacity-and-revenue-planner/feature-thumb.webp",
     "video": "",
-    "buyUrl": "https://buy.polar.sh/polar_cl_D85h1GBWaERI0fcegEhl8vY6snPNJmMpzA5Yp1Nvl1Y",
-    "url": "/planners/consignclear-os/",
-    "m1": "#E9E8DB",
-    "m2": "#D6E9E4"
+    "buyUrl": "https://buy.polar.sh/polar_cl_jpZU67Dy1J3INclC4aZmJUCHVPqbAhwq59EGk4K8m6S",
+    "url": "/planners/client-capacity-and-revenue-planner/",
+    "m1": "#e3efe5",
+    "m2": "#c5ded0"
+  },
+  {
+    "title": "AR Risk & Collections OS — Accounts Receivable Planner",
+    "cat": "Digital Planners",
+    "desc": "Track invoice aging, prioritize collections, record promises to pay and forecast expected receipts in an offline accounts receivable planner.",
+    "price": 4.99,
+    "img": "/images/products/accounts-receivable-risk-and-collections-os/feature.jpg",
+    "thumb": "/images/products/accounts-receivable-risk-and-collections-os/feature-thumb.webp",
+    "video": "",
+    "buyUrl": "https://buy.polar.sh/polar_cl_otjNasxRxhT14I6GwqmmCrDYjvCJ9qCTv1JFp1z2pa9",
+    "url": "/planners/accounts-receivable-risk-and-collections-os/",
+    "m1": "#EEE5ED",
+    "m2": "#D9C5D5"
   },
   {
     "title": "CalibraTrack OS — Calibration & Instrument Service Manager",
     "cat": "Business Operating Systems",
     "desc": "Track calibration due dates, certificate references, out-of-tolerance actions, service work, downtime and vendor performance in a private offline browser app.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/calibratrack-os.webp",
     "thumb": "/images/products/thumbs/calibratrack-os-v3.webp?v=20260928g",
     "video": "",
@@ -142,7 +156,7 @@ var products = [
     "title": "RepairBench OS — Small Engine Repair Shop Manager",
     "cat": "Business Operating Systems",
     "desc": "Run a small engine repair shop from one private offline system. Manage work orders, repair jobs, customers, machines, parts inventory, reorder needs, invoices, payments, profit and branded business reports with no account or subscription.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/repairbench-os.jpg",
     "thumb": "/images/products/thumbs/repairbench-os.webp?v=20260928d",
     "video": "",
@@ -155,7 +169,7 @@ var products = [
     "title": "AI Student Planner — Offline Study Planner, Assignment Tracker & Exam Planner",
     "cat": "Digital Planners",
     "desc": "Plan school or college in one private offline study system with 16 connected modules for timetables, subjects, assignments, exams, revision, goals, habits, focus sessions, notes, grades, analytics and a built-in AI assistant.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/ai-student-planner.jpg",
     "thumb": "/images/products/thumbs/ai-student-planner.webp?v=20260928g",
     "video": "",
@@ -167,8 +181,8 @@ var products = [
   {
     "title": "Digital Homeschool Planner for Multiple Children",
     "cat": "Digital Planners",
-    "desc": "Plan lessons, attendance and grades for multiple children in an offline homeschool planner app. Try the demo. One-time $11.99; no subscription.",
-    "price": 11.99,
+    "desc": "Plan lessons, attendance and grades for multiple children in an offline homeschool planner app. Try the demo. One-time $4.99; no subscription.",
+    "price": 4.99,
     "img": "/images/products/digital-homeschool-planner.jpg",
     "thumb": "/images/products/thumbs/digital-homeschool-planner.webp?v=20260928g",
     "video": "",
@@ -178,24 +192,10 @@ var products = [
     "m2": "#D5E5F0"
   },
   {
-    "title": "ADHD Digital Planner for Adults",
-    "cat": "Digital Planners",
-    "desc": "Plan your day with a brain dump, top-three tasks, time blocks and routines. Try this offline ADHD digital planner for adults. One-time $11.99.",
-    "price": 11.99,
-    "img": "/images/products/adhd-digital-planner.png",
-    "thumb": "/images/products/thumbs/adhd-digital-planner.webp?v=20260928b",
-    "fit": "contain",
-    "video": "",
-    "buyUrl": "",
-    "url": "/planners/adhd-digital-planner/",
-    "m1": "#EEEAFB",
-    "m2": "#DCE8F8"
-  },
-  {
     "title": "Boutique Business Planner — Orders, Inventory, Pricing & Profit Dashboard",
     "cat": "Digital Planners",
     "desc": "Manage a boutique or small product business with connected tools for products, pricing, inventory, orders, sales, customers, income, expenses, profit, marketing, goals, notes and key dates in one private browser-based planner.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/boutique-business-planner.png",
     "thumb": "/images/products/thumbs/boutique-business-planner.webp?v=20260928c",
     "fit": "contain",
@@ -209,7 +209,7 @@ var products = [
     "title": "2026–2028 Small Business Planner — Goals, Tasks, Habits & Finance Tracker",
     "cat": "Digital Planners",
     "desc": "Plan and manage a small business across 2026, 2027 and 2028 with calendars, goals, tasks, Kanban projects, habits, bills, finance, orders, inventory, suppliers, advertising ROAS, returns, profit and loss, reports and live analytics.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/small-business-planner-2026-2028.png",
     "thumb": "/images/products/thumbs/small-business-planner-2026-2028.webp?v=20260928b",
     "fit": "contain",
@@ -223,7 +223,7 @@ var products = [
     "title": "Caregiver Planner for Aging Parents — Family Care, Medications & Appointments",
     "cat": "Digital Planners",
     "desc": "Coordinate family care for aging parents with 24 connected modules for care plans, routines, medications, appointments, care teams, tasks, calendars, daily logs, expenses, transportation, emergency information, family handoffs, documents and printable reports.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/caregiver-planner-aging-parents.png",
     "thumb": "/images/products/thumbs/caregiver-planner-aging-parents.webp?v=20260928d",
     "fit": "contain",
@@ -237,7 +237,7 @@ var products = [
     "title": "Offline Inventory & Procurement Planner — Standalone HTML Business System",
     "cat": "Business Operating Systems",
     "desc": "Control inventory and procurement offline with products and SKUs, suppliers, warehouses, stock movements, adjustments, transfers, purchase requests, approvals, purchase orders, partial receiving, GRNs, low-stock alerts, reorder planning, invoices and reports.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/inventory-procurement-planner-v2.png",
     "thumb": "/images/products/thumbs/inventory-procurement-planner.webp?v=20260928d",
     "fit": "contain",
@@ -251,7 +251,7 @@ var products = [
     "title": "OwnerOS Core: Ultimate Offline Inventory & E-Commerce Manager",
     "cat": "Business Operating Systems",
     "desc": "Run e-commerce operations from one private offline command center for products, inventory, orders, sales, contribution profit, marketing campaigns, ROAS, customers, suppliers, purchasing, goals, projects, tasks, decisions, SOPs and reports.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/owneros-core.jpg",
     "thumb": "/images/products/thumbs/owneros-core.webp?v=20260928c",
     "fit": "contain",
@@ -265,7 +265,7 @@ var products = [
     "title": "Batch & Lot Traceability Software for Small Makers | Offline Inventory, Production and Recall Manager",
     "cat": "Business Operating Systems",
     "desc": "Trace supplier lots through recipes, production batches, quality checks, finished inventory, customer orders and destinations. Run forward and backward traces, mock recalls, cost and yield analysis, and branded reports in a private offline system for small makers.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/batchtrace-os.png",
     "thumb": "/images/products/thumbs/batchtrace-os.webp?v=20260928f",
     "fit": "contain",
@@ -279,7 +279,7 @@ var products = [
     "title": "Content Marketing Planner — for Fashion & E-Commerce Brands",
     "cat": "Digital Planners",
     "desc": "Plan and measure content for fashion and e-commerce brands with 20 connected offline tools, including a visual calendar, Content Hub, Idea Bank, drops and campaigns, sales tracking, AI prompt library, link-in-bio planning and analytics.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/content-marketing-planner.jpg",
     "thumb": "/images/products/thumbs/content-marketing-planner.webp?v=20260928f",
     "video": "",
@@ -292,7 +292,7 @@ var products = [
     "title": "VendorPulse OS — Offline Supplier Management, Purchase Orders & Landed Cost",
     "cat": "Business Operating Systems",
     "desc": "Manage suppliers, materials, quote comparisons, true landed cost, purchase orders, deposits, partial deliveries, backorders, rejects, quality, supplier invoices, payments and scorecards in a private offline purchasing system.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/vendorpulse-os.png",
     "thumb": "/images/products/thumbs/vendorpulse-os.webp?v=20260928f",
     "video": "",
@@ -305,7 +305,7 @@ var products = [
     "title": "Sales Management System — Offline Inventory, Orders & Profit Dashboard",
     "cat": "Business Operating Systems",
     "desc": "Manage sales, FIFO inventory, orders, purchases, suppliers, returns, expenses, cash, customer balances, invoices, profit and loss, advertising ROAS, CRM, employees, payroll, commissions and tasks in one private offline business system.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/sales-management-system.png",
     "thumb": "/images/products/thumbs/sales-management-system.webp?v=20260928f",
     "fit": "contain",
@@ -319,7 +319,7 @@ var products = [
     "title": "RentFlow OS — Offline Equipment Rental Manager",
     "cat": "Business Operating Systems",
     "desc": "Run an equipment, party or event rental business offline with booking and availability tracking, deposits, returns, maintenance schedules, double-booking risk checks, quote-to-profit workflows and asset profitability insights.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/rentflow-os.jpg?v=2",
     "thumb": "/images/products/thumbs/rentflow-os.webp?v=20260928e",
     "video": "",
@@ -332,7 +332,7 @@ var products = [
     "title": "Offline AI Business Copilot",
     "cat": "Business Operating Systems",
     "desc": "Use a private offline business dashboard to monitor sales, cash, net position, overdue invoices, marketing ROAS and CAC, a 13-week cash outlook and business goals, then create structured decision briefs with the built-in offline AI copilot.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/offline-ai-business-copilot.jpg?v=2",
     "thumb": "/images/products/thumbs/offline-ai-business-copilot.webp?v=20260928e",
     "video": "",
@@ -344,7 +344,7 @@ var products = [
   {
     "title": "SaaS Expense Audit OS",
     "desc": "Track software subscriptions, unused seats, renewal deadlines and SaaS budgets in an offline planner. Try the sample workspace before checkout opens.",
-    "price": 11.99,
+    "price": 4.99,
     "img": "/images/products/saas-expense-audit-os/feature.webp",
     "url": "/planners/saas-expense-audit-os/",
     "cat": "Digital Planners",
@@ -355,6 +355,60 @@ var products = [
   }
 ];
 var posts = [
+  {
+    "url": "/journal/sales-tracking-system-small-business/",
+    "title": "Sales Tracking System for Small Business: What to Monitor and How",
+    "excerpt": "How to set up a sales tracking and monitoring system for a small business: the numbers to watch, tools compared, a worked week of sales and a free Excel template.",
+    "img": "/images/journal/sales-tracking-system-small-business-20261229.jpg",
+    "alt": "Sales tracking summary showing one week of sales by channel and product with gross margin for a small shop",
+    "tag": "Planning Guides",
+    "date": "Dec 29, 2026"
+  },
+  {
+    "url": "/journal/best-digital-planner-for-adhd-adults/",
+    "title": "Best Digital Planner for ADHD Adults: Free and Paid Apps Compared",
+    "excerpt": "Best digital planners for ADHD adults compared: Tiimo, Structured, Todoist, Goblin Tools, Sunsama, Motion and an offline one-time option, with prices and which fits which struggle.",
+    "img": "/images/journal/best-digital-planner-for-adhd-adults-20261228.jpg",
+    "alt": "Table matching ADHD struggles such as time blindness and overplanning to planner features like a visual timeline and task breakdown",
+    "tag": "Planning Guides",
+    "date": "Dec 28, 2026"
+  },
+  {
+    "url": "/journal/catering-pricing-per-person/",
+    "title": "Catering Pricing per Person: How to Price a Menu (With Example)",
+    "excerpt": "How to price catering per person: the cost-plus formula, a worked buffet example, how to cost a menu, 2026 price ranges by service style and what to put in a quote.",
+    "img": "/images/journal/catering-pricing-per-person-20261227.jpg",
+    "alt": "Catering price per guest worked out line by line for a buffet for 80, with typical prices for drop-off, buffet, plated and food truck service",
+    "tag": "Planning Guides",
+    "date": "Dec 27, 2026"
+  },
+  {
+    "url": "/journal/chore-chart-for-adults/",
+    "title": "Chore Chart for Adults: A Free Printable and a Fair Way to Split Chores",
+    "excerpt": "Free printable chore chart for adults, roommates and couples, with chore lists by frequency, a minutes-based fair split worksheet and a filled example for a two-person home.",
+    "img": "/images/journal/chore-chart-for-adults-20261222.jpg",
+    "alt": "Weekly chore chart for adults with names, daily tick boxes and minutes per chore for a two-person home",
+    "tag": "Planning Guides",
+    "date": "Dec 22, 2026"
+  },
+  {
+    "url": "/journal/lot-number-format-examples/",
+    "title": "Lot Number Format: 8 Examples and How to Create Your Own",
+    "excerpt": "Lot number format examples for small makers and food, cosmetic and supplement brands: date codes, Julian codes, product plus date plus sequence, and the rules that keep them traceable.",
+    "img": "/images/journal/lot-number-format-examples-20261222.jpg",
+    "alt": "Product labels showing different lot number formats such as 270115-01 and CND-27015-A with a Julian date chart",
+    "tag": "Planning Guides",
+    "date": "Updated Dec 23, 2026"
+  },
+  {
+    "url": "/journal/yard-sale-pricing-guide/",
+    "title": "Yard Sale Pricing Guide: What to Charge for 15 Common Items",
+    "excerpt": "Yard sale pricing guide with a price chart for 15 common items, the 10 to 30 percent rule, how to price fast, haggling and end-of-day discounts, plus free printable price signs.",
+    "img": "/images/journal/yard-sale-pricing-guide-20261222.jpg",
+    "alt": "Yard sale table with clothes, books and kitchenware labeled with colored price stickers and a printed price chart",
+    "tag": "Planning Guides",
+    "date": "Dec 22, 2026"
+  },
   {
     "url": "/journal/brain-dump-template/",
     "title": "Brain Dump: How to Do One (Free Printable Template)",
@@ -392,15 +446,6 @@ var posts = [
     "date": "Dec 20, 2026"
   },
   {
-    "url": "/journal/2026-monthly-planner-free-layouts/",
-    "title": "2026 Monthly Planner: Free Layouts and Where to Get One",
-    "excerpt": "Find a 2026 monthly planner layout, compare free and paid formats, and learn how to set up a realistic month with a worked example.",
-    "img": "/images/journal/2026-monthly-planner-free-layouts-20260918.jpg",
-    "alt": "Open 2026 monthly planner showing a dated calendar grid, priorities, deadlines, and notes on a desk",
-    "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
-  },
-  {
     "url": "/journal/monthly-planner-2027/",
     "title": "2027 Monthly Planner: Free Printable PDF with US Holidays",
     "excerpt": "Free 2027 monthly planner PDF: 12 dated months with Sunday or Monday start, a year-at-a-glance page and US federal holidays marked, plus a worked January setup.",
@@ -420,12 +465,12 @@ var posts = [
   },
   {
     "url": "/journal/personal-mission-statement-examples/",
-    "title": "Personal Mission Statement Examples for Work and Life",
-    "excerpt": "Write a personal mission statement using three practical examples, a short drafting exercise and a weekly test.",
+    "title": "30 Personal Mission Statement Examples for Work and Life",
+    "excerpt": "Read 30 personal mission statement examples for work, leaders, students and life. Then write your own with three fill-in templates and a one-week test.",
     "img": "/images/journal/personal-mission-statement-examples-20261206.webp",
     "alt": "Hands drafting a statement in a notebook",
     "tag": "Planning Guides",
-    "date": "Dec 6, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/measurable-goal-setting-examples/",
@@ -434,16 +479,16 @@ var posts = [
     "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
     "alt": "Hand marking progress in a paper checklist",
     "tag": "Planning Guides",
-    "date": "Updated Dec 11, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/planner-format-comparison/",
-    "title": "Planner Format Comparison: Paper, PDF and Browser",
-    "excerpt": "Compare paper, fillable PDFs and browser planners by editing, portability, reminders and backups, using the same weekly planning task.",
+    "title": "Planner Format Comparison for 2027: Paper, PDF or Digital",
+    "excerpt": "Compare paper, printable PDF and digital planners for 2027, and daily, weekly and monthly pages. Includes a table by routine, a one-week test and a checklist.",
     "img": "/images/journal/planner-format-comparison-20261205.webp",
     "alt": "Paper planner, tablet and laptop side by side",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/customer-acquisition-plan-example/",
@@ -452,7 +497,7 @@ var posts = [
     "img": "/images/journal/customer-acquisition-plan-example-20261204.webp",
     "alt": "Owner comparing two groups of customer inquiry cards",
     "tag": "Planning Guides",
-    "date": "Dec 4, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/revenue-growth-plan-example/",
@@ -461,7 +506,7 @@ var posts = [
     "img": "/images/journal/revenue-growth-plan-example-20261204.webp",
     "alt": "Owner comparing invoices and order quantities with a calculator",
     "tag": "Planning Guides",
-    "date": "Dec 4, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/cornell-notes-example/",
@@ -470,7 +515,7 @@ var posts = [
     "img": "/images/journal/cornell-notes-example-20261203.webp",
     "alt": "Illustrated Cornell notes example with a recall cue and a model answer about osmosis",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/memorization-review-schedule-example/",
@@ -479,7 +524,7 @@ var posts = [
     "img": "/images/journal/memorization-review-schedule-example-20261203.webp",
     "alt": "Illustrated seven-day review plan with recall on days 1, 2, 4 and 7",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/procrastination-task-start-plan/",
@@ -488,16 +533,16 @@ var posts = [
     "img": "/images/journal/procrastination-task-start-plan-20261203.webp",
     "alt": "Illustrated five-minute task-start checklist showing a first action and a restart cue",
     "tag": "Planning Guides",
-    "date": "Updated Dec 3, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/accounts-receivable-aging-report-example/",
     "title": "Accounts Receivable Aging Report Example",
-    "excerpt": "See a filled accounts receivable aging report sample with current, 1–30, 31–60, 61–90 and over-90-day buckets, partial payments and a collection review.",
+    "excerpt": "Free AR aging report example in Excel: a filled accounts receivable aging sample with current, 1-30, 31-60, 61-90 and 90+ day buckets and a customer summary.",
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 16, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-executive-summary-example/",
@@ -506,7 +551,7 @@ var posts = [
     "img": "/images/journal/business-plan-executive-summary-example-20261119.webp",
     "alt": "Business Plan Executive Summary Example: Write a Clear One-Page Case — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-market-analysis/",
@@ -515,7 +560,7 @@ var posts = [
     "img": "/images/journal/business-plan-market-analysis-20261119.webp",
     "alt": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/business-plan-software-comparison/",
@@ -524,16 +569,16 @@ var posts = [
     "img": "/images/journal/business-plan-software-comparison-20261119.webp",
     "alt": "Business Plan Software Comparison: Forecasting, Exports and Practical Fit — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 4, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/catering-business-plan/",
-    "title": "Catering Business Plan: Event Costs, Deposits and Capacity Example",
-    "excerpt": "Write a catering business plan around guest counts, event contribution, deposit timing and kitchen capacity, with an original base and downside model.",
+    "title": "Catering Business Plan: Template, Full Sample and 50-Guest Event Example",
+    "excerpt": "Free catering business plan template in Word and PDF, a filled sample plan, startup costs and a 12-month catering financial plan in Excel.",
     "img": "/images/journal/catering-business-plan-20261119.webp",
-    "alt": "Catering Business Plan: Event Costs, Deposits and Capacity Example — conceptual planning scene",
+    "alt": "Catering Business Plan: Template, Full Sample and 50-Guest Event Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 16, 2026"
+    "date": "Updated Dec 24, 2026"
   },
   {
     "url": "/journal/marketing-agency-business-plan/",
@@ -637,11 +682,11 @@ var posts = [
   {
     "url": "/journal/hr-automation-guide/",
     "title": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions",
-    "excerpt": "Design an HR admin workflow with approval owners, duplicate checks, readiness measures and a worked effort model that includes exceptions.",
+    "excerpt": "How to automate onboarding approvals in 5 steps: approval routing rules, deadlines, a decision record and exception handling, with a worked example.",
     "img": "/images/journal/hr-automation-guide-20261117.webp",
     "alt": "HR Automation Guide: Onboarding Tasks, Approvals and Exceptions — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/kpi-dashboard-guide/",
@@ -1079,10 +1124,10 @@ var posts = [
     "url": "/journal/planner-sizes-chart-printable-inserts/",
     "title": "Planner Sizes Chart: A5, Half Letter, A4 & Inserts",
     "excerpt": "Compare printable planner sizes and choose practical margins for punched or bound inserts. Test a single page before printing the full planner.",
-    "img": "/assets/img/journal-responsive/a5-planner-sizes-layouts-digital-options-1280.webp",
-    "alt": "A5 planner example beside a tablet, illustrating one format in a full planner sizes comparison",
+    "img": "/images/journal/planner-sizes-chart-printable-inserts-cover-20261227.webp",
+    "alt": "US Letter, 7 by 9, A5 and A6 planner pages drawn to scale inside each other",
     "tag": "Planning Guides",
-    "date": "Updated Dec 12, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/small-business-balance-sheet-template/",
@@ -1132,11 +1177,11 @@ var posts = [
   {
     "tag": "Order Tracking",
     "title": "Small Business Order Tracking: Free Template and Worked Examples",
-    "date": "Updated Dec 9, 2026 · 5 min",
+    "date": "Updated Dec 26, 2026 · 5 min",
     "url": "/journal/track-small-business-orders/",
     "img": "/images/journal/track-small-business-orders-cover-20261015.webp",
     "alt": "Small business order tracker cover showing parcels, an order checklist and a packing workspace",
-    "excerpt": "Track customer orders with an Excel or CSV log, separate payment and fulfillment, and check duplicate requests across channels before reserving stock."
+    "excerpt": "How to track customer orders for a small business: a free Excel order tracker, the columns to use, order statuses and how to handle partial shipments."
   },
   {
     "url": "/journal/business-plan-financial-projections-service-example/",
@@ -1456,11 +1501,11 @@ var posts = [
   {
     "url": "/journal/small-business-budget-example/",
     "title": "Small Business Budget Example: Plan Costs, Then Compare Actuals",
-    "excerpt": "Build a small-business budget with a worked $8,000 sales example. Compare original budget, actual results and a forward reforecast without hiding variance.",
+    "excerpt": "Business budget example for a small business: a worked $8,000 monthly budget, budget vs actual, cash check and reforecast, with a free budget template.",
     "img": "/images/journal/small-business-budget-example-v2.jpg",
     "alt": "Owner comparing planned and actual costs on two budget sheets under Small Business Budget",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 26, 2026"
   },
   {
     "url": "/journal/weekly-digital-planner-small-business/",
@@ -1482,21 +1527,12 @@ var posts = [
   },
   {
     "url": "/journal/best-digital-planner-for-ipad/",
-    "title": "Best Digital Planner for iPad: Choose the Right Format",
-    "excerpt": "Choose an iPad planner format for handwriting, typed projects or reminders. Compare dated and undated PDFs, workspaces and local files with a practical test.",
+    "title": "Best Digital Planner and App for iPad: Formats Compared",
+    "excerpt": "Compare iPad planner formats and apps for handwriting, reminders and projects. Includes a table for each job, a three-year cost example and a buying checklist.",
     "img": "/images/journal/best-digital-planner-for-ipad-20260919.jpg",
     "alt": "iPad beside an Apple Pencil showing a digital planner with monthly, weekly, and daily layouts",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/best-planner-app-for-ipad-2026/",
-    "title": "Best Planner App for iPad in 2026: Formats Compared",
-    "excerpt": "Compare iPad planner apps by appointments, reminders, PDF handwriting and project records. Includes official sources, offline checks and a free daily PDF.",
-    "img": "/images/journal/best-planner-app-for-ipad-2026-20260919.jpg",
-    "alt": "iPad displaying a weekly digital planner beside an Apple Pencil and handwritten planning notes",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/digital-planner-app-how-it-works/",
@@ -1514,7 +1550,7 @@ var posts = [
     "img": "/images/journal/digital-planner-for-ipad-setup-20260919.jpg",
     "alt": "iPad showing a linked digital planner weekly layout beside an Apple Pencil and Files app",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/free-digital-planner-for-ipad/",
@@ -1522,33 +1558,6 @@ var posts = [
     "excerpt": "Find a free digital planner for iPad and choose between PDF, Goodnotes, Notion, and offline HTML with practical setup and backup tips.",
     "img": "/images/journal/free-digital-planner-for-ipad-20260919.jpg",
     "alt": "iPad showing a handwritten weekly digital planner beside an Apple Pencil",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/ipad-digital-planner-setup-guide/",
-    "title": "iPad Digital Planner: Complete Setup Guide",
-    "excerpt": "Set up a PDF planner on iPad: preserve the source, import a working copy, test navigation and check annotated exports. Includes a free sample PDF.",
-    "img": "/images/journal/ipad-digital-planner-setup-guide-20260919.jpg",
-    "alt": "iPad with Apple Pencil beside a digital weekly planner, Files folder, and notes for an offline setup",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/ipad-planner-app-buying-guide/",
-    "title": "iPad Planner App Buying Checklist: Files, Costs & Backup",
-    "excerpt": "Before buying an iPad planner, verify the file or app, device compatibility, separate charges and backup/export. Use a practical evidence checklist.",
-    "img": "/images/journal/ipad-planner-app-buying-guide-20260919.jpg",
-    "alt": "iPad showing a digital planner comparison with Apple Pencil, PDF, Goodnotes, Notion, and offline HTML options",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/best-2026-planners-digital-printable-options/",
-    "title": "2026 Planner Formats: Digital, Printable or Paper?",
-    "excerpt": "Compare paper, printable PDF, annotated PDF and browser planner formats for 2026. Use a one-week test to check editing, offline access and backups.",
-    "img": "/images/journal/best-2026-planners-digital-printable-options-20260918.jpg",
-    "alt": "2026 digital and printable planner options arranged on a desk with monthly, weekly, and daily layouts",
     "tag": "Planning Guides",
     "date": "Updated Nov 10, 2026"
   },
@@ -1568,25 +1577,7 @@ var posts = [
     "img": "/images/journal/monthly-planner-2026-best-layouts-20260918.jpg",
     "alt": "Open monthly planner 2026 showing a calendar grid, priorities, and notes for a realistic March planning example",
     "tag": "Planning Guides",
-    "date": "Updated Dec 9, 2026"
-  },
-  {
-    "url": "/journal/planner-2026-what-to-look-for/",
-    "title": "2026 Planner Buying Checklist: Dates, Files and Backups",
-    "excerpt": "Check a 2026 planner before buying: remaining date coverage, file type, device requirements, sample pages, exports and backup limits.",
-    "img": "/images/journal/planner-2026-what-to-look-for-20260918.jpg",
-    "alt": "Open 2026 planner beside a tablet and handwritten weekly schedule",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
-  },
-  {
-    "url": "/journal/planners-2026-full-comparison/",
-    "title": "Daily vs Weekly vs Monthly Planners for 2026",
-    "excerpt": "Choose daily, weekly or monthly planner layouts for 2026. Compare planning horizons and use one deadline across three views without duplicating task lists.",
-    "img": "/images/journal/planners-2026-full-comparison-20260918.jpg",
-    "alt": "Open 2026 planner with monthly, weekly, and daily planning pages for work, study, and home life",
-    "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Dec 27, 2026"
   },
   {
     "url": "/journal/weekly-planner-2026-free-templates/",

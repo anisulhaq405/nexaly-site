@@ -39,5 +39,5 @@ cards=re.findall(r'<article\b[^>]*\bdirectory-tool\b.*?</article>',s,re.S)
 for m in re.finditer(r'data-filter="([^"]+)"[^>]*>.*?<span class="filter-count">(\d+)</span>',s,re.S):
  key=m[1];n=sum(1 for c in cards if key=='all' or(key=='latest'and 'data-latest="true"'in c)or('data-category="'+key+'"'in c));assert n==int(m[2])
 for m in re.finditer(r'<section class="tool-category".*?</section>',s,re.S):
- p=m[0];n=len(re.findall(r'<article\b',p));assert f'data-visible-count="{n}"'in p and f'class="category-count">{n} planners'in p
+ p=m[0];n=len(re.findall(r'<article\b',p));assert f'data-visible-count="{n}"'in p and re.search(rf'class="category-count">{n} (planners|templates)<',p)
 print('PASS Day2 original arithmetic,15-owner scope,9 images, links,3 static PDFs, publication dates and directory card counts.')

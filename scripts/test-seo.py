@@ -48,8 +48,14 @@ with tempfile.TemporaryDirectory(prefix='nexaly-seo-test-') as directory:
     assert '/tools/seo-test-tool/' in cash_section.split('</article>',1)[0]
     assert 'https://nexalyplanner.com/journal/seo-test-article/' in article.read_text()
     assert '/journal/seo-test-article/' in (target/'index.html').read_text()
-    article.write_text(page('Updated article','<meta property="og:image:alt" content="Accurate new image description">'))
+    # A new article is linked under its Journal topic without editing the hub.
+    def topic_block(ident):
+        found=re.search(r'<section class="journal-topic"[^>]* id="'+ident+r'">.*?</section>',(target/'journal/index.html').read_text(),re.S)
+        return found[0] if found else ''
+    assert '/journal/seo-test-article/' in topic_block('marketing-content')
+    article.write_text(page('Updated article','<meta property="og:image:alt" content="Accurate new image description"><meta name="nexaly:topic" content="cash-flow">'))
     run();run(True,'--check')
+    assert '/journal/seo-test-article/' in topic_block('cash-flow') and '/journal/seo-test-article/' not in topic_block('marketing-content')
     catalog=(target/'assets/js/main.js').read_text()
     assert '"title": "Updated article"' in catalog and '"alt": "Accurate new image description"' in catalog
     # New and refreshed journal cards must derive dates without inventing them.

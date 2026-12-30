@@ -270,7 +270,7 @@ td.over{color:#b23a2a;font-weight:700}td.under{color:#2f7a4f;font-weight:700}td.
     marks = "".join(f'<div class="m" style="left:{x}%"><div class="d">{d}</div><div class="dot"></div><b>{t}</b><span>{n}</span></div>' for x, d, t, n in ms)
     marks += '<div class="m ev" style="left:92%"><div class="d">Event day</div><div class="dot"></div><b>Doors open</b><span>work back from here</span></div>'
     body = f"""
-<div class="left"><div class="kick">Free template · CSV + print</div>
+<div class="left"><div class="kick">Free template · Excel + PDF</div>
 <h1>Event <span>Planning</span> Template</h1>
 <p class="lead">Every task with an owner and due date, supplier deadlines, and estimated vs actual cost.</p></div>
 <div class="card"><h2>Filled example · budget check</h2>
@@ -324,7 +324,7 @@ h1 span{color:#2c6e8f}
 .note span.bad{background:#fbecea;color:#a3301f}
 """
     body = f"""
-<div class="top"><div class="kick">Free template · CSV + print</div>
+<div class="top"><div class="kick">Free template · Excel + PDF</div>
 <h1>Appointment <span>Schedule</span> Template</h1>
 <p class="lead">Start, end, buffer, location and status for every booking, so gaps and double bookings are easy to spot.</p></div>
 <div class="board"><h2>Filled example · Room A · December 7</h2>

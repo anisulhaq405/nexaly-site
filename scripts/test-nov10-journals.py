@@ -19,8 +19,11 @@ def main():
     research = json.loads((AUDIT / 'competitors.json').read_text())
     assert len(scope) == 38 and len(research) == 38
     sections = {}
+    merged = json.loads((ROOT / 'docs/verification/merged-pages.json').read_text())
     for row in scope:
         slug = row['slug']
+        if f'/journal/{slug}/' in merged:
+            continue
         source = (ROOT / 'journal' / slug / 'index.html').read_text()
         marker = 'id="nov10-' + slug + '"'
         assert source.count(marker) == 1, slug
@@ -91,7 +94,7 @@ def main():
         assert result==expected
     assert 160//16==10 and 160//20==8 and (10-8)*630==1260
     shown('trucking-company-business-plan-trip-cost', '$1,260')
-    print('PASS 38 scoped updates, preserved publication dates, 114 competitor entries, worked arithmetic and date scenarios' + ('; release title/description/date/link audit' if release_audit else ''))
+    print(f'PASS {len(sections)} scoped updates, preserved publication dates, 114 competitor entries, worked arithmetic and date scenarios' + ('; release title/description/date/link audit' if release_audit else ''))
 
 
 if __name__ == '__main__':

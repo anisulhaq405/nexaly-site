@@ -23,6 +23,8 @@ jobs:
         run: python3 scripts/check-empty-images.py
       - name: Verify committed SEO output
         run: python3 scripts/seo-build.py --check
+      - name: Verify Journal topics link every article
+        run: python3 scripts/test-journal-topics.py
       - name: Test publishing and protected storefront
         run: python3 scripts/test-seo.py
       - name: Verify free tool calculations and backups
@@ -37,6 +39,8 @@ jobs:
           node scripts/test-clearance.cjs
           node scripts/test-business-forms.cjs
           node scripts/test-laundromat-calculator.cjs
+          node scripts/test-template-tools.cjs
+          node scripts/build-template-tools.cjs --check
       - name: Verify new worksheet controls in a DOM environment
         run: |
           npm install --prefix "$RUNNER_TEMP/nexaly-ui-tests" jsdom@26.1.0 --no-audit --no-fund --ignore-scripts
@@ -72,6 +76,8 @@ jobs:
           node scripts/test-analytics-consent.cjs
       - name: Verify paid-product feedback routes and review privacy
         run: python3 scripts/test-review-products.py
+      - name: Verify bundle delivery
+        run: python3 scripts/test-bundle-delivery.py
       - name: Verify GSC journal refresh examples and date preservation
         run: python3 scripts/test-nov10-journals.py
       - name: Verify indexing recovery URLs

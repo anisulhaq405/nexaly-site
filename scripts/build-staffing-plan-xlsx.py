@@ -1,4 +1,4 @@
-"""Build the free staffing plan Excel template (matrix + role gap) with the fictional cafe example."""
+"""Build the free staffing plan Excel template (matrix + role gap + annual headcount plan) with the fictional cafe example."""
 from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -41,5 +41,24 @@ g['A14'] = 'Total'; g['A14'].font = BOLD
 g['B14'] = '=SUM(B4:B13)'; g['C14'] = '=SUM(C4:C13)'; g['D14'] = '=C14-B14'
 g['A16'] = 'Read the gap by role first: a surplus in one role does not always cover a shortage in another.'
 for col, w in zip('ABCDE', (18, 16, 16, 10, 12)): g.column_dimensions[col].width = w
+a = wb.create_sheet('Annual headcount plan')
+a['A1'] = 'Annual staffing plan: headcount needed by the end of each quarter (fictional cafe example)'; a['A1'].font = Font(bold=True, size=13, color='193D48')
+a['A2'] = 'New hires = end-of-year need minus current headcount. Cost = full-year pay for each new role (a hire later in the year costs less in year one).'
+heads = ['Department', 'Role', 'Current headcount', 'Q1', 'Q2', 'Q3', 'Q4', 'New hires needed', 'Hire by', 'Yearly pay per hire', 'Full-year cost of new roles']
+for i, h in enumerate(heads, 1):
+    cell = a.cell(row=4, column=i, value=h); cell.font = BOLD; cell.fill = HEAD; cell.border = BOX; cell.alignment = Alignment(wrap_text=True)
+plan = [('Front of house', 'Barista', 4, 4, 5, 5, 6, 'Apr 1 and Oct 1', 32000), ('Kitchen', 'Cook', 3, 3, 3, 4, 4, 'Jul 1', 36000),
+        ('Management', 'Shift lead', 0, 1, 1, 1, 1, 'Jan 15', 42000)] + [('', '', None, None, None, None, None, '', None)] * 7
+for r, row in enumerate(plan, 5):
+    for col, v in enumerate(row[:8], 1):
+        cell = a.cell(row=r, column=col, value=v); cell.fill = INPUT; cell.border = BOX
+    c = a.cell(row=r, column=8, value=f'=IF(C{r}="","",MAX(G{r}-C{r},0))'); c.border = BOX; c.fill = PatternFill(fill_type=None)
+    c = a.cell(row=r, column=9, value=row[7]); c.fill = INPUT; c.border = BOX
+    c = a.cell(row=r, column=10, value=row[8]); c.fill = INPUT; c.border = BOX; c.number_format = '"$"#,##0'
+    c = a.cell(row=r, column=11, value=f'=IF(OR(H{r}="",J{r}=""),"",H{r}*J{r})'); c.border = BOX; c.number_format = '"$"#,##0'
+a['A15'] = 'Total'; a['A15'].font = BOLD
+a['C15'] = '=SUM(C5:C14)'; a['G15'] = '=SUM(G5:G14)'; a['H15'] = '=SUM(H5:H14)'; a['K15'] = '=SUM(K5:K14)'; a['K15'].number_format = '"$"#,##0'
+for c in ('C15', 'G15', 'H15', 'K15'): a[c].font = BOLD
+for col, w in zip('ABCDEFGHIJK', (16, 14, 11, 7, 7, 7, 7, 11, 16, 13, 16)): a.column_dimensions[col].width = w
 OUT.parent.mkdir(exist_ok=True)
 wb.save(OUT); print(OUT)
