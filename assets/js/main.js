@@ -474,8 +474,8 @@ var posts = [
   },
   {
     "url": "/journal/measurable-goal-setting-examples/",
-    "title": "SMART Goal Examples: Measurable Goals for Work and Study",
-    "excerpt": "SMART goal examples for students, employees and small businesses, each with a baseline, target, deadline and weekly check, plus a free SMART goal worksheet.",
+    "title": "SMART Goal and Measurable Outcome Examples for Work and Study",
+    "excerpt": "SMART goal and measurable outcome examples for students, employees and small businesses, each with a baseline, target, deadline and weekly check, plus a free worksheet.",
     "img": "/images/journal/measurable-goal-setting-examples-20261205.webp",
     "alt": "Hand marking progress in a paper checklist",
     "tag": "Planning Guides",
