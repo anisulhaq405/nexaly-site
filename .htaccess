@@ -67,6 +67,57 @@ Header set Link "<https://nexalyplanner.com/tools/adhd-visual-calendar-printable
 <FilesMatch "^event-logistics-checklist\.pdf$">
 Header set Link "<https://nexalyplanner.com/tools/event-logistics-checklist/>; rel=canonical"
 </FilesMatch>
+<FilesMatch "^2027-monthly-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^2027-monthly-calendar-monday-start\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^grocery-list-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/grocery-list-template/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^staffing-matrix-one-page\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/staffing-plan-template/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^ar-aging-report-sample\.pdf$">
+Header set Link "<https://nexalyplanner.com/journal/accounts-receivable-aging-report-example/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^january-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^february-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^march-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^april-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^may-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^june-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^july-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^august-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^september-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^october-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^november-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^december-2027-calendar\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=canonical"
+</FilesMatch>
 <FilesMatch "^executive-summary-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/journal/business-plan-executive-summary-example/>; rel=canonical"
 </FilesMatch>
