@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/batch-manufacturing-software-small-business/",
+    "title": "Batch Manufacturing Software for Small Business: What You Need and What It Costs",
+    "excerpt": "Batch manufacturing software for small makers compared: lot tracking, recalls, FDA records and prices for MRPeasy, Stocksmith, inFlow, Katana and a free log.",
+    "img": "/images/journal/batch-manufacturing-software-small-business-20261231.jpg",
+    "alt": "Batch record linking supplier material lots to a production batch and customer shipments, beside a software price comparison",
+    "tag": "Planning Guides",
+    "date": "Dec 31, 2026"
+  },
+  {
     "url": "/journal/consignment-software-by-store-type/",
     "title": "Consignment Software by Store Type: What Each Shop Needs",
     "excerpt": "Consignment software features by shop type: clothing boutiques, bakeries, jewelers on memo, pop-ups, online stores and antique malls, plus a payout example.",
@@ -578,7 +587,7 @@ var posts = [
     "img": "/assets/img/logo-light.png",
     "alt": "Nexaly Planner",
     "tag": "Planning Guides",
-    "date": "Updated Dec 26, 2026"
+    "date": "Updated Dec 31, 2026"
   },
   {
     "url": "/journal/business-plan-executive-summary-example/",
@@ -596,7 +605,7 @@ var posts = [
     "img": "/images/journal/business-plan-market-analysis-20261119.webp",
     "alt": "Business Plan Market Analysis: Buyers, Competitors and a Worked Example — conceptual planning scene",
     "tag": "Planning Guides",
-    "date": "Updated Dec 26, 2026"
+    "date": "Updated Dec 31, 2026"
   },
   {
     "url": "/journal/business-plan-software-comparison/",
