@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/catering-menu-planning-operating-costs/",
+    "title": "Catering Menu Planning and Operating Costs: A 100-Guest Example",
+    "excerpt": "Plan a catering menu and its costs: portions per guest, a 100-guest buffet costed line by line, monthly operating costs, equipment list and a free Excel sheet.",
+    "img": "/images/journal/catering-menu-planning-operating-costs-20270101.jpg",
+    "alt": "Catering buffet menu for 100 guests costed line by line beside a monthly operating cost table",
+    "tag": "Planning Guides",
+    "date": "Jan 1, 2027"
+  },
+  {
     "url": "/journal/batch-manufacturing-software-small-business/",
     "title": "Batch Manufacturing Software for Small Business: What You Need and What It Costs",
     "excerpt": "Batch manufacturing software for small makers compared: lot tracking, recalls, FDA records and prices for MRPeasy, Stocksmith, inFlow, Katana and a free log.",
