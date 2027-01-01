@@ -29,7 +29,18 @@ def ts():
     return css, body
 
 
+def catering():
+    css = HEAD + theme('#f6efe6', '#b5653f', '#3a2616') + TABLE + ".head{width:470px}h1{font-size:58px}td:last-child{text-align:right}"
+    rows = [('Herb roast chicken', '$161.00'), ('Vegetable lasagna', '$96.00'), ('Sides + salad', '$156.70'), ('Rolls + brownies', '$120.00'),
+            ('Drinks + disposables', '$136.64'), ('100 guests · $6.70 each', '$670.34')]
+    body = head('Catering guide', 'Catering menu', 'and operating costs', 'Portions per guest, a costed 100-guest buffet and the monthly costs behind it.',
+                ['Free Excel costing sheet', 'Equipment list']) + \
+        f"<div class='card'><div class='bar' style='background:#3a2616'>100-guest buffet · ingredient cost</div><table>{table(rows)}</table></div>"
+    return css, body
+
+
 if __name__ == '__main__':
-    for fn, path in [(clean, 'images/tools/cleaning-schedule-template-20270101.jpg'), (ts, 'images/tools/timesheet-template-20270101.jpg')]:
+    for fn, path in [(clean, 'images/tools/cleaning-schedule-template-20270101.jpg'), (ts, 'images/tools/timesheet-template-20270101.jpg'),
+                     (catering, 'images/journal/catering-menu-planning-operating-costs-20270101.jpg')]:
         css, body = fn()
         cv.render(css, body, path, (1600, 900))
