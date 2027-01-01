@@ -1559,7 +1559,7 @@ var posts = [
     "img": "/images/journal/weekly-digital-planner-small-business-v2.jpg",
     "alt": "Tablet weekly calendar beside small-business parcels and task notes under Weekly Digital Plan",
     "tag": "Planning Guides",
-    "date": "Updated Oct 30, 2026"
+    "date": "Updated Jan 1, 2027"
   },
   {
     "url": "/journal/academic-planner-school-year/",
@@ -1667,7 +1667,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/day-planner-vs-daily-planner-1280.webp",
     "alt": "Open day planner beside a calendar with hourly schedule blocks and a digital tablet planner",
     "tag": "Planning Guides",
-    "date": "Updated Nov 10, 2026"
+    "date": "Updated Jan 1, 2027"
   },
   {
     "url": "/journal/hourly-planner-best-free-digital-layouts/",
@@ -1676,7 +1676,7 @@ var posts = [
     "img": "/assets/img/journal-responsive/hourly-planner-best-free-digital-layouts-1280.webp",
     "alt": "Open hourly planner showing time blocks, priorities, and buffer space on a desk",
     "tag": "Planning Guides",
-    "date": "Updated Dec 7, 2026"
+    "date": "Updated Jan 1, 2027"
   },
   {
     "url": "/journal/monthly-planner-free-templates/",
