@@ -28,9 +28,9 @@ WEEKLY = [('Monday', 'Kitchen: wipe appliances, clean sink, mop floor'), ('Tuesd
           ('Friday', 'Laundry: wash, dry, fold, put away; take out recycling'), ('Saturday', 'Floors in the rest of the house; entry and stairs'),
           ('Sunday', 'Rest day: plan meals, shop, reset for the week')]
 MONTHLY = ['Clean inside microwave and oven', 'Wipe cabinet fronts and handles', 'Vacuum sofa and under cushions', 'Clean baseboards and door frames',
-           'Wash trash cans', 'Dust ceiling fans and light fixtures', 'Clean windows and mirrors', 'Clean out the fridge', 'Descale kettle / coffee maker']
-SEASONAL = ['Wash curtains and pillows', 'Flip or rotate mattress', 'Clean behind appliances', 'Wash walls and switches', 'Clear gutters and clean outdoor areas',
-            'Replace HVAC filter (check the label, often 1-3 months)', 'Test smoke and CO alarms', 'Declutter closets and donate']
+           'Wash trash cans', 'Dust ceiling fans and light fixtures', 'Clean windows and mirrors', 'Clean out the fridge', 'Descale kettle / coffee maker',
+           'Test smoke and CO alarms', 'Check HVAC filter (replace per label, often 1-3 months)']
+SEASONAL = ['Wash curtains and pillows', 'Flip or rotate mattress', 'Clean behind appliances', 'Wash walls and switches', 'Clear gutters and clean outdoor areas', 'Declutter closets and donate']
 ROOMS = {'Kitchen': ['Counters and backsplash', 'Sink and faucet', 'Stove top', 'Microwave', 'Fridge handles', 'Floor'],
          'Bathroom': ['Toilet', 'Sink and faucet', 'Shower / tub', 'Mirror', 'Towels', 'Floor'],
          'Living room': ['Dust surfaces', 'Tidy cushions and throws', 'Vacuum or mop', 'Empty trash', 'Wipe remotes and switches'],
