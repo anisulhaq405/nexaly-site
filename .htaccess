@@ -76,6 +76,15 @@ Header set Link "<https://nexalyplanner.com/tools/monthly-calendar-2027/>; rel=c
 <FilesMatch "^grocery-list-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/tools/grocery-list-template/>; rel=canonical"
 </FilesMatch>
+<FilesMatch "^homeschool-transcript-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/homeschool-transcript-template/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^consignment-agreement-template\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/consignment-agreement-template/>; rel=canonical"
+</FilesMatch>
+<FilesMatch "^smart-objectives-handout\.pdf$">
+Header set Link "<https://nexalyplanner.com/tools/goal-planning-worksheet/>; rel=canonical"
+</FilesMatch>
 <FilesMatch "^cleaning-schedule-template\.pdf$">
 Header set Link "<https://nexalyplanner.com/tools/cleaning-schedule-template/>; rel=canonical"
 </FilesMatch>
