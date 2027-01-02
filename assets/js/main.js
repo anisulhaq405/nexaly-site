@@ -356,6 +356,15 @@ var products = [
 ];
 var posts = [
   {
+    "url": "/journal/calibration-tracking-software/",
+    "title": "Calibration Tracking Software for Small Shops and Labs: What to Use in 2027",
+    "excerpt": "Calibration tracking software compared for small shops and labs: what to record, January 2027 prices, ISO 9001 basics, a due-date example and free options.",
+    "img": "/images/journal/calibration-tracking-software-20270102.jpg",
+    "alt": "Calibration register with torque wrench, caliper, pressure gauge and micrometer due dates, one marked overdue, next to a software comparison",
+    "tag": "Planning Guides",
+    "date": "Jan 2, 2027"
+  },
+  {
     "url": "/journal/catering-menu-planning-operating-costs/",
     "title": "Catering Menu Planning and Operating Costs: A 100-Guest Example",
     "excerpt": "Plan a catering menu and its costs: portions per guest, a 100-guest buffet costed line by line, monthly operating costs, equipment list and a free Excel sheet.",

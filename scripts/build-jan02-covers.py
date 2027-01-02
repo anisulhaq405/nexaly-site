@@ -30,8 +30,19 @@ def consign():
     return css, body
 
 
+def calib():
+    css = HEAD + theme('#edf2f1', '#2f6f6a', '#17302e') + TABLE + ".head{width:470px}h1{font-size:58px}td:last-child{text-align:right}"
+    rows = [('TW-04 torque wrench', 'Oct 15, 2027'), ('CAL-11 caliper', 'Due soon · Feb 3'), ('PG-02 pressure gauge', 'Feb 20, 2027'),
+            ('MIC-07 micrometer', 'Overdue · Jan 1'), ('Spreadsheet · $4.99 app · $79/mo', 'Compared')]
+    body = head('Software guide · 2027', 'Calibration tracking', 'software', 'What to record, prices compared, ISO 9001 basics and a due-date example.',
+                ['Small shops + labs', 'Free options']) + \
+        f"<div class='card'><div class='bar' style='background:#17302e'>Calibration register · next due</div><table>{table(rows)}</table></div>"
+    return css, body
+
+
 if __name__ == '__main__':
     for fn, path in [(transcript, 'images/tools/homeschool-transcript-template-20270102.jpg'),
-                     (consign, 'images/tools/consignment-agreement-template-20270102.jpg')]:
+                     (consign, 'images/tools/consignment-agreement-template-20270102.jpg'),
+                     (calib, 'images/journal/calibration-tracking-software-20270102.jpg')]:
         css, body = fn()
         cv.render(css, body, path, (1600, 900))
